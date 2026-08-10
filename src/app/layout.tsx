@@ -29,6 +29,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable}`}
     >
       <head>
+        <link rel="icon" href="/images/favicon-light-mode-removebg-preview.png" media="(prefers-color-scheme: light)" />
+        <link rel="icon" href="/images/favicon_dark-mode-removebg-preview.png" media="(prefers-color-scheme: dark)" />
         {/* Webfont loader preconnect */}
         <link href="https://fonts.googleapis.com" rel="preconnect" />
         <link href="https://fonts.gstatic.com" rel="preconnect" crossOrigin="anonymous" />
