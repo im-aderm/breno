@@ -18,8 +18,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Arvix",
-  description: "Arvix AI marketing platform",
+  title: "Breno",
+  description: "Breno AI marketing platform",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
