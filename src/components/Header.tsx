@@ -1,4 +1,5 @@
 import React from 'react';
+import HeaderDropdownController from './HeaderDropdownController';
 
 export default function Header() {
   return (
@@ -17,7 +18,7 @@ export default function Header() {
 </defs>
 </svg></div></div></div><div className="nav-25_component"><div className="page-padding z-index-2"><div className="nav-25_container is-container_large"><div className="nav-25_left-wrap"><a id="nav-brand-link" data-event="nav_glean_logo_click" data-category="Navbar" href="/?r=0" aria-current="page" className="brand-link w-inline-block w--current"><img width="145" height="36" alt="SynaX Logo" src="/images/header-logo-removebg-preview.png" loading="lazy" className="brand_link_logo"/></a><div className="nav-25_middle_wrap"><div className="nav-25_list"><div className="nav-25_list_item"><div className="nav-25_dpdown-toggle"><div>Product</div><div className="nav-25_dpdown-toggle_icon w-embed"><svg width="100%" height="100%" viewBox="0 0 11 7" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M6.24304 6.13828C5.92321 6.52178 5.33408 6.52178 5.01426 6.13828L1.09394 1.43737C0.659441 0.916364 1.02992 0.125 1.70833 0.125L9.54897 0.124999C10.2274 0.124999 10.5979 0.916362 10.1634 1.43737L6.24304 6.13828Z" fill="currentColor"/>
-</svg></div></div><div className="nav-25_dpdown"><div className="nav_product_dpdown_v2"><div className="page-padding is-mobile-0rem"><div className="container-large"><div className="nav_product_dpdown_v2_wrap"><div className="nav_product_dpdown_v2_left-wrap"><a id="platform-overview-click" data-event="nav25_product_platform-overview_click" data-category="Navbar" href="/platform" className="nav_product_dpdown_v2_hero w-inline-block"><div><div className="nav_product_dpdown_v2_hero_title">Platform Overview</div><div className="nav_product_dpdown_v2_hero_subtitle">See how Breno works.</div></div><div className="nav_product_dpdown_v2_hero_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></a><div className="nav_product_dpdown_v2_sidelist"><a data-category="Navbar" data-event="nav25_product_connectors_click" href="/platform/connectors" className="nav_product_dpdown_v2_sidelist_item w-inline-block"><div className="nav_product_dpdown_v2_sidelist_itemicon_wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+</svg></div></div><div className="nav-25_dpdown"><div className="nav_product_dpdown_v2"><div className="page-padding is-mobile-0rem"><div className="container-large"><div className="nav_product_dpdown_v2_wrap"><div className="nav_product_dpdown_v2_left-wrap"><a id="platform-overview-click" data-event="nav25_product_platform-overview_click" data-category="Navbar" href="/platform" className="nav_product_dpdown_v2_hero w-inline-block"><div><div className="nav_product_dpdown_v2_hero_title">Platform Overview</div><div className="nav_product_dpdown_v2_hero_subtitle">AI-native intelligence for people &amp; teams</div></div><div className="nav_product_dpdown_v2_hero_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></a><div className="nav_product_dpdown_v2_sidelist"><a data-category="Navbar" data-event="nav25_product_connectors_click" href="/platform/connectors" className="nav_product_dpdown_v2_sidelist_item w-inline-block"><div className="nav_product_dpdown_v2_sidelist_itemicon_wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clipPath="url(#clip0_286_1670)">
 <path d="M11.8891 7.44451L11.6113 7.16672L13.278 5.49997L12.7225 4.94438L11.0557 6.61114L9.38896 4.94438L11.0557 3.27763L10.5001 2.72205L8.83337 4.3888L8.55558 4.11101C8.40823 3.96366 8.20838 3.88088 8 3.88088C7.79161 3.88088 7.59176 3.96366 7.44441 4.11101L5.77766 5.77776C5.23768 6.31949 4.91359 7.0394 4.866 7.8028C4.81841 8.5662 5.0506 9.32079 5.51912 9.92539L3.83312 11.6114L4.3887 12.167L6.0747 10.481C6.6793 10.9495 7.43389 11.1817 8.19729 11.1341C8.96069 11.0865 9.6806 10.7624 10.2223 10.2224L11.8891 8.55568C12.0364 8.40833 12.1192 8.20848 12.1192 8.00009C12.1192 7.79171 12.0364 7.59186 11.8891 7.44451ZM9.66675 9.66685C9.2247 10.1089 8.62515 10.3572 8 10.3572C7.37484 10.3572 6.7753 10.1089 6.33325 9.66685C5.89119 9.2248 5.64285 8.62525 5.64285 8.00009C5.64285 7.37494 5.89119 6.77539 6.33324 6.33334L8 4.66659L11.3335 8.00009L9.66675 9.66685Z" fill="currentColor"/>
 </g>
@@ -100,7 +101,7 @@ export default function Header() {
 <rect width="31" height="32" rx="6" fill="black"/>
 <path d="M20.356 9.20143C21.4288 9.20143 22.2984 10.0711 22.2984 11.1438V14.8069C22.2369 14.7763 22.1729 14.7483 22.107 14.7219L21.2964 14.3967V11.1438C21.2964 10.6246 20.8752 10.2034 20.356 10.2034H10.6441C10.1249 10.2034 9.70368 10.6246 9.70367 11.1438V20.8557C9.70367 21.3749 10.1249 21.7961 10.6441 21.7962H13.3726L13.6519 22.719C13.6601 22.7459 13.6704 22.7719 13.6793 22.7981H10.6441C9.57135 22.7981 8.70172 21.9285 8.70172 20.8557V11.1438C8.70173 10.0711 9.57136 9.20144 10.6441 9.20143H20.356ZM12.5015 13.6399C12.3995 12.9577 13.0835 12.3848 13.7564 12.6536L21.4918 15.7483C22.3026 16.0728 22.2503 17.2387 21.4136 17.4885L17.8375 18.554L16.7554 21.9153C16.4781 22.7748 15.2572 22.7637 14.9947 21.8997L12.5328 13.7776L12.5015 13.6399ZM15.8785 21.3635L16.898 18.2063L16.939 18.1008C17.0337 17.8968 17.1997 17.7339 17.4058 17.6438L17.5123 17.6048L20.9048 16.594L13.5396 13.6458L15.8785 21.3635Z" fill="white"/>
 </svg>
-</div><div className="nav_product_dpdown_v2_heading_text"><div className="nav_product_dpdown_v2_heading_title">Breno Agents</div><div className="nav_product_dpdown_v2_heading_subtitle">Build and manage agents</div></div></a><a data-category="Navbar" data-event="nav25_product_agent-builder_click" href="/ai-agents/agent-builder" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+</div><div className="nav_product_dpdown_v2_heading_text"><div className="nav_product_dpdown_v2_heading_title">Breno Agents</div><div className="nav_product_dpdown_v2_heading_subtitle">Automate work &amp; workflows</div></div></a><a data-category="Navbar" data-event="nav25_product_agent-builder_click" href="/ai-agents/agent-builder" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clipPath="url(#clip0_286_1807)">
 <path d="M8.33063 6.01636H7.66942V7.66936H6.01642V8.33057H7.66942V9.98357H8.33063V8.33057H9.98363V7.66936H8.33063V6.01636Z" fill="currentColor"/>
 <path d="M12.6284 5.35519V3.37158H10.6448V4.03278H5.35519V3.37158H3.37158V5.35519H4.03278V10.6448H3.37158V12.6284H5.35519V11.9672H10.6448V12.6284H12.6284V10.6448H11.9672V5.35519H12.6284ZM11.306 4.03278H11.9672V4.69399H11.306V4.03278ZM4.03278 4.03278H4.69399V4.69399H4.03278V4.03278ZM4.69399 11.9672H4.03278V11.306H4.69399V11.9672ZM11.9672 11.9672H11.306V11.306H11.9672V11.9672ZM11.306 10.6448H10.6448V11.306H5.35519V10.6448H4.69399V5.35519H5.35519V4.69399H10.6448V5.35519H11.306V10.6448Z" fill="currentColor"/>
@@ -140,7 +141,7 @@ export default function Header() {
 </clipPath>
 </defs>
 </svg>
-</div><div className="nav_text_link_v2_label"><div className="nav_text_link_v2_wrapper"><div className="nav_text_link_v2_label">Agent Harness</div><div className="nav_text_link_v2_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></div><div className="nav_text_link_v2_sub">Plan and adapt intelligently</div></div></div></a></div><div className="nav_product_dpdown_v2_col"><div id="glean-context-click" data-event="nav25_product_enterprise-context_click" data-category="Navbar" className="nav_product_dpdown_v2_heading-wrap"><div className="nav_product_dpdown_v2_heading_text"><div className="nav_product_dpdown_v2_heading_title">Breno Enterprise Context</div><div className="nav_product_dpdown_v2_heading_subtitle">Context for it all.</div></div></div><a data-category="Navbar" data-event="nav25_product_glean-search_click" href="/enterprise-search" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+</div><div className="nav_text_link_v2_label"><div className="nav_text_link_v2_wrapper"><div className="nav_text_link_v2_label">Agent Harness</div><div className="nav_text_link_v2_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></div><div className="nav_text_link_v2_sub">Plan and adapt intelligently</div></div></div></a></div><div className="nav_product_dpdown_v2_col"><div id="glean-context-click" data-event="nav25_product_enterprise-context_click" data-category="Navbar" className="nav_product_dpdown_v2_heading-wrap"><div className="nav_product_dpdown_v2_heading_text"><div className="nav_product_dpdown_v2_heading_title">Breno Enterprise Context</div><div className="nav_product_dpdown_v2_heading_subtitle">Portable context across tools &amp; models</div></div></div><a data-category="Navbar" data-event="nav25_product_glean-search_click" href="/enterprise-search" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clipPath="url(#clip0_540_2316)">
 <path d="M7.875 3.75C10.35 3.75 12.375 5.775 12.375 8.25C12.375 9.2625 12.0371 10.2002 11.4746 10.9502L14.25 13.7246L13.7246 14.25L10.9873 11.5127C10.1623 12.2626 9.0749 12.75 7.875 12.75C6.52501 12.75 5.2498 12.1502 4.4248 11.1377L4.9873 10.6504C5.6998 11.5128 6.75006 12 7.875 12C9.9375 12 11.625 10.3125 11.625 8.25C11.625 6.1875 9.9375 4.5 7.875 4.5C6.825 4.5 5.8498 4.9127 5.1748 5.7002L4.6123 5.1748C5.4748 4.23731 6.63751 3.75 7.875 3.75ZM4.125 9.375C4.33211 9.375 4.5 9.54289 4.5 9.75C4.49998 9.95709 4.3321 10.125 4.125 10.125C3.9179 10.125 3.75002 9.95709 3.75 9.75C3.75 9.54289 3.91789 9.375 4.125 9.375ZM8.25 10.125H5.25V9.375H8.25V10.125ZM6.75 8.625H3.75V7.875H6.75V8.625ZM7.875 7.875C8.0821 7.875 8.24999 8.0429 8.25 8.25C8.25 8.45711 8.08211 8.625 7.875 8.625C7.66795 8.62493 7.5 8.45706 7.5 8.25C7.50001 8.04294 7.66796 7.87507 7.875 7.875ZM4.125 6.375C4.33211 6.375 4.5 6.54289 4.5 6.75C4.5 6.95711 4.33211 7.125 4.125 7.125C3.91789 7.125 3.75 6.95711 3.75 6.75C3.75 6.54289 3.91789 6.375 4.125 6.375ZM8.25 7.125H5.25V6.375H8.25V7.125Z" fill="currentColor"/>
 </g>
@@ -159,7 +160,7 @@ export default function Header() {
 </div><div className="nav_text_link_v2_label"><div className="nav_text_link_v2_wrapper"><div className="nav_text_link_v2_label">Enterprise Graph</div><div className="nav_text_link_v2_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></div><div className="nav_text_link_v2_sub">Understand how your company works</div></div></div></a><a data-category="Navbar" data-event="nav25_product_system-of-context_click" href="/enterprise-context" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M3.70606 13.1753C3.46379 13.1753 3.25641 13.0891 3.08393 12.9166C2.91144 12.7441 2.8252 12.5367 2.8252 12.2944C2.8252 12.0522 2.91144 11.8448 3.08393 11.6723C3.25641 11.4998 3.46379 11.4136 3.70606 11.4136C3.94833 11.4136 4.15571 11.4998 4.3282 11.6723C4.50069 11.8448 4.58693 12.0522 4.58693 12.2944C4.58693 12.5367 4.50069 12.7441 4.3282 12.9166C4.15571 13.0891 3.94833 13.1753 3.70606 13.1753ZM8.00037 13.1753C7.7581 13.1753 7.55072 13.0891 7.37823 12.9166C7.20574 12.7441 7.1195 12.5367 7.1195 12.2944C7.1195 12.0522 7.20574 11.8448 7.37823 11.6723C7.55072 11.4998 7.7581 11.4136 8.00037 11.4136C8.24264 11.4136 8.45002 11.4998 8.62251 11.6723C8.79499 11.8448 8.88124 12.0522 8.88124 12.2944C8.88124 12.5367 8.79499 12.7441 8.62251 12.9166C8.45002 13.0891 8.24264 13.1753 8.00037 13.1753ZM12.2947 13.1753C12.0524 13.1753 11.845 13.0891 11.6725 12.9166C11.5 12.7441 11.4138 12.5367 11.4138 12.2944C11.4138 12.0522 11.5 11.8448 11.6725 11.6723C11.845 11.4998 12.0524 11.4136 12.2947 11.4136C12.5369 11.4136 12.7443 11.4998 12.9168 11.6723C13.0893 11.8448 13.1755 12.0522 13.1755 12.2944C13.1755 12.5367 13.0893 12.7441 12.9168 12.9166C12.7443 13.0891 12.5369 13.1753 12.2947 13.1753ZM3.70606 8.88099C3.46379 8.88099 3.25641 8.79475 3.08393 8.62226C2.91144 8.44977 2.8252 8.24239 2.8252 8.00012C2.8252 7.75785 2.91144 7.55047 3.08393 7.37799C3.25641 7.2055 3.46379 7.11926 3.70606 7.11926C3.94833 7.11926 4.15571 7.2055 4.3282 7.37799C4.50069 7.55047 4.58693 7.75785 4.58693 8.00012C4.58693 8.24239 4.50069 8.44977 4.3282 8.62226C4.15571 8.79475 3.94833 8.88099 3.70606 8.88099ZM8.00037 8.88099C7.7581 8.88099 7.55072 8.79475 7.37823 8.62226C7.20574 8.44977 7.1195 8.24239 7.1195 8.00012C7.1195 7.75785 7.20574 7.55047 7.37823 7.37799C7.55072 7.2055 7.7581 7.11926 8.00037 7.11926C8.24264 7.11926 8.45002 7.2055 8.62251 7.37799C8.79499 7.55047 8.88124 7.75785 8.88124 8.00012C8.88124 8.24239 8.79499 8.44977 8.62251 8.62226C8.45002 8.79475 8.24264 8.88099 8.00037 8.88099ZM12.2947 8.88099C12.0524 8.88099 11.845 8.79475 11.6725 8.62226C11.5 8.44977 11.4138 8.24239 11.4138 8.00012C11.4138 7.75785 11.5 7.55047 11.6725 7.37799C11.845 7.2055 12.0524 7.11926 12.2947 7.11926C12.5369 7.11926 12.7443 7.2055 12.9168 7.37799C13.0893 7.55047 13.1755 7.75785 13.1755 8.00012C13.1755 8.24239 13.0893 8.44977 12.9168 8.62226C12.7443 8.79475 12.5369 8.88099 12.2947 8.88099ZM3.70606 4.58669C3.46379 4.58669 3.25641 4.50045 3.08393 4.32796C2.91144 4.15547 2.8252 3.94809 2.8252 3.70582C2.8252 3.46355 2.91144 3.25617 3.08393 3.08368C3.25641 2.91119 3.46379 2.82495 3.70606 2.82495C3.94833 2.82495 4.15571 2.91119 4.3282 3.08368C4.50069 3.25617 4.58693 3.46355 4.58693 3.70582C4.58693 3.94809 4.50069 4.15547 4.3282 4.32796C4.15571 4.50045 3.94833 4.58669 3.70606 4.58669ZM8.00037 4.58669C7.7581 4.58669 7.55072 4.50045 7.37823 4.32796C7.20574 4.15547 7.1195 3.94809 7.1195 3.70582C7.1195 3.46355 7.20574 3.25617 7.37823 3.08368C7.55072 2.91119 7.7581 2.82495 8.00037 2.82495C8.24264 2.82495 8.45002 2.91119 8.62251 3.08368C8.79499 3.25617 8.88124 3.46355 8.88124 3.70582C8.88124 3.94809 8.79499 4.15547 8.62251 4.32796C8.45002 4.50045 8.24264 4.58669 8.00037 4.58669ZM12.2947 4.58669C12.0524 4.58669 11.845 4.50045 11.6725 4.32796C11.5 4.15547 11.4138 3.94809 11.4138 3.70582C11.4138 3.46355 11.5 3.25617 11.6725 3.08368C11.845 2.91119 12.0524 2.82495 12.2947 2.82495C12.5369 2.82495 12.7443 2.91119 12.9168 3.08368C13.0893 3.25617 13.1755 3.46355 13.1755 3.70582C13.1755 3.94809 13.0893 4.15547 12.9168 4.32796C12.7443 4.50045 12.5369 4.58669 12.2947 4.58669Z" fill="currentColor"/>
 </svg>
-</div><div className="nav_text_link_v2_label"><div className="nav_text_link_v2_wrapper"><div className="nav_text_link_v2_label">System of Context</div><div className="nav_text_link_v2_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></div><div className="nav_text_link_v2_sub">Context that boosts productivity</div></div></div></a><a data-category="Navbar" data-event="nav25_product_hybrid-search_click" href="/enterprise-search#hybrid-search" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+</div><div className="nav_text_link_v2_label"><div className="nav_text_link_v2_wrapper"><div className="nav_text_link_v2_label">System of Context</div><div className="nav_text_link_v2_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></div><div className="nav_text_link_v2_sub">Turn scattered info into context</div></div></div></a><a data-category="Navbar" data-event="nav25_product_hybrid-search_click" href="/enterprise-search#hybrid-search" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M4.13879 13.1651V9.58231H7.72158V13.1651H4.13879ZM6.42063 7.34303L8.7026 3.5896L10.9846 7.34303H6.42063ZM14.4597 14.4595L13.0116 13.0115C12.8388 13.148 12.6463 13.254 12.4341 13.3294C12.222 13.4047 11.9947 13.4423 11.7523 13.4423C11.1729 13.4423 10.6833 13.2424 10.2834 12.8425C9.88356 12.4427 9.68362 11.953 9.68362 11.3737C9.68362 10.7944 9.88356 10.3048 10.2834 9.90488C10.6833 9.50501 11.1729 9.30507 11.7523 9.30507C12.3316 9.30507 12.8212 9.50501 13.2211 9.90488C13.621 10.3048 13.8209 10.7944 13.8209 11.3737C13.8209 11.614 13.7832 11.8385 13.7079 12.0471C13.6325 12.2557 13.5312 12.4464 13.4039 12.6192L14.8521 14.0672L14.4597 14.4595ZM11.7523 12.8879C12.176 12.8879 12.5343 12.7414 12.8271 12.4486C13.12 12.1557 13.2664 11.7974 13.2664 11.3737C13.2664 10.95 13.12 10.5917 12.8271 10.2988C12.5343 10.006 12.176 9.85955 11.7523 9.85955C11.3285 9.85955 10.9703 10.006 10.6774 10.2988C10.3845 10.5917 10.2381 10.95 10.2381 11.3737C10.2381 11.7974 10.3845 12.1557 10.6774 12.4486C10.9703 12.7414 11.3285 12.8879 11.7523 12.8879Z" fill="currentColor"/>
 </svg>
 </div><div className="nav_text_link_v2_label"><div className="nav_text_link_v2_wrapper"><div className="nav_text_link_v2_label">Hybrid Search</div><div className="nav_text_link_v2_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></div><div className="nav_text_link_v2_sub">Search grounded in context</div></div></div></a></div></div><div className="nav_product_dpdown_v2_bottom-strip"><div className="hide-above-mob-landscape"><div className="horizontal-line-product"><div><div className="nav26_solutions_dpdow_divider"></div></div></div></div><a href="/platform/browser-extension" className="nav_product_dpdown_v2_bottom-link is-left-paddingextra w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap is-center-align"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -724,126 +725,88 @@ export default function Header() {
 ` }} /></div></div></div><div className="nav-25_right-wrap"><div className="navbar-buttons"><div id="glean_search_component" data-event="nav25_search_component" data-category="Navbar" className="search_component"><div className="search_modal_form w-form"><form id="wf-form-search-box" name="wf-form-search-box" data-name="search-box" method="get" data-wf-page-id="66aa20b1490d471f6dcb2ea3" data-wf-element-id="53aa33e2-1b0b-06df-e250-eab398d7f934"><input className="search_modal is-icon-black w-input" maxLength={256} name="name" data-name="Name" placeholder="Search" type="text" id="search-box"/></form><div className="w-form-done"><div>Thank you! Your submission has been received!</div></div><div className="w-form-fail"><div>Oops! Something went wrong while submitting the form.</div></div></div><div id="search-results" className="search_results-wrapper"></div></div><div className="hide-tablet"><div className="sign-in-btn_control"><a id="nav-sign-in-desktop" aria-label="Sign into Glean" data-event="nav_signin_desktop-click" data-category="Navbar" data-label="" href="https://app.glean.com/login?redirect=%2F" className="button-24 is-secondary is-text-signinblack w-button">Sign in </a></div></div><div className="hide-tablet"><div className="nav-demo-cta-wrapper"><a id="nav-get-demo-desktop" aria-label="" data-event="navbar_get-demo_desktop-click" data-category="Navbar" href="/get-a-demo" className="button-24 is-nav-primary w-inline-block"><div className="z-index-1">Get a demo</div></a><div className="hide w-embed"><style dangerouslySetInnerHTML={{ __html: `
 .nav-demo-cta-wrapper {
   position: relative;
-  display: flex;
+  display: inline-flex;
   justify-content: center;
   align-items: center;
-  border-radius: 4rem; /* Match card’s border radius */
-  padding: 0.25rem;
+  border-radius: 9px;
+  padding: 1px;
   overflow: hidden;
-  transition: all 300ms ease;
+  background: transparent;
+  transition: all 0.2s ease;
 }
-#nav-get-demo-desktop, #nav-get-demo-mobile {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 0.625rem 2rem;
-  background: #343bed;
-  color: white;
-  border-radius: 4rem;
-  line-height: 160%;
-  overflow: hidden;
-  transition: all 300ms ease;
-}
-/* Gradient Border */
-.nav-demo-cta-wrapper::after {
-  content: "";
-  width: 40%;
-  height: 500%;
-  position: absolute;
-  z-index: -2;
-  padding: 0.25rem;
-  border-radius: 4rem;
-  background: linear-gradient(180deg, #d8fd49, #dcbb9b, #e16bff);
-  animation: 4s spin linear infinite;
-  transition: all 300ms ease;
-}
-/* White Border Blinks */
+
+/* Rotating Minimalist Border Beam */
 .nav-demo-cta-wrapper::before {
   content: "";
-  width: 100%;
-  height: 100%;
   position: absolute;
-  z-index: -1;
-  padding: 0.25rem;
-  border-radius: 4rem;
-  background: white;
-  animation: blink 4s ease-in-out infinite;
-  transition: all 300ms ease;
+  width: 250%;
+  height: 250%;
+  top: -75%;
+  left: -75%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 70deg,
+    rgba(171, 169, 173, 0.25) 120deg,
+    rgba(250, 250, 250, 0.95) 180deg,
+    rgba(171, 169, 173, 0.45) 230deg,
+    transparent 280deg,
+    transparent 360deg
+  );
+  animation: nav-border-beam 3.5s linear infinite;
+  z-index: 0;
+  pointer-events: none;
 }
-/* Inside Arrow */
-#nav-get-demo-desktop::before, #nav-get-demo-mobile::before {
-  content: "";
-  width: 100%;
-  height: 100%;
-  position: absolute;
+
+.nav-demo-cta-wrapper::after {
+  content: none !important;
+}
+
+#nav-get-demo-desktop, #nav-get-demo-mobile {
+  position: relative;
   z-index: 1;
-  background-image: url("https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/67dbd452d5406b3628313edc_CTA%20BG.svg");
-  background-size: cover;
-  background-position: center;
-  animation: move 4s ease-in-out infinite;
-  transition: all 300ms ease;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.55rem 1.35rem;
+  background: var(--charcoal, #0F0F10) !important;
+  color: var(--ivory, #FAFAFA) !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(171, 169, 173, 0.38) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 1px 3px rgba(0, 0, 0, 0.22) !important;
+  font-size: 0.9rem;
+  font-weight: 550;
+  letter-spacing: -0.015em;
+  line-height: 1.4;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
 }
-@keyframes spin {
+
+#nav-get-demo-desktop:hover, #nav-get-demo-mobile:hover {
+  background: #1A1A1C !important;
+  color: #FFFFFF !important;
+  border-color: rgba(171, 169, 173, 0.65) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 4px 14px rgba(15, 15, 16, 0.28) !important;
+  transform: translateY(-1px);
+}
+
+#nav-get-demo-desktop:active, #nav-get-demo-mobile:active {
+  transform: translateY(0px);
+}
+
+#nav-get-demo-desktop::before, #nav-get-demo-mobile::before {
+  content: none !important;
+}
+
+@keyframes nav-border-beam {
   0% {
     transform: rotate(0deg);
-    background: linear-gradient(180deg, #d8fd49, #dcbb9b, #e16bff);
-    opacity: 0;
-  }
-  10% {
-    transform: rotate(0deg);
-    background: linear-gradient(180deg, #d8fd49, #dcbb9b, #e16bff);
-    opacity: 1;
-  }
-  50% {
-    transform: rotate(270deg);
-    background: linear-gradient(180deg, #d8fd49, #dcbb9b, #e16bff);
-    opacity: 1;
-  }
-  51%,
-  99% {
-    transform: rotate(270deg);
-    background: linear-gradient(180deg, #e16bff, #e16bff, #e16bff);
-    opacity: 1;
   }
   100% {
-    transform: rotate(270deg);
-    background: linear-gradient(180deg, #e16bff, #e16bff, #e16bff);
-    opacity: 0;
+    transform: rotate(360deg);
   }
-}
-@keyframes blink {
-  0%,
-  50% {
-    opacity: 0;
-  }
-  60% {
-    opacity: 1;
-  }
-  70% {
-    opacity: 0;
-  }
-  80% {
-    opacity: 1;
-  }
-  90% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 1;
-  }
-}
-@keyframes move {
-  0%,
-  80% {
-    transform: translateX(-100%);
-  }
-  81% {
-    transform: translateX(-100%);
-  } /* Animation happens here */
-  100% {
-    transform: translateX(100%);
-  } /* Holds position for the remaining time */
 }
 ` }} /></div></div></div><div className="hide-desktop"><div className="nav-demo-cta-wrapper"><a id="nav-get-demo-mobile" aria-label="" data-event="navbar_get-demo_mobile-click" data-category="Navbar" href="/get-a-demo" className="button-24 w-inline-block"><div className="z-index-1">Get a demo</div></a></div></div></div><div id="nav-mobile-menu-icon" className="nav-25_mobile_menu-icon"><div className="mobile-nav_icon_line-top"></div><div className="mobile-nav_icon_line-middle"><div className="menu-icon_line-middle-inner"></div></div><div className="mobile-nav_icon_line-bottom"></div></div></div></div></div><div id="nav-mobile-menu" className="nav26_mobile-menu"><div className="page-padding hide-desktop"><div className="nav-25_container"><div className="nav-25_left-wrap"><a id="nav-brand-link" href="/?r=0" aria-current="page" className="brand-link w-inline-block w--current"><img width="36" height="36" alt="SynaX Logo" src="/images/favicon_dark-mode-removebg-preview.png" loading="lazy"/></a></div><div className="nav-25_right-wrap"><div className="navbar-buttons is-mobile-list"><div className="hide-tablet"><a id="nav-sign-in-desktop" aria-label="Sign into Glean" data-event="" data-category="" data-label="" href="https://app.glean.com/login?redirect=%2F" target="_blank" className="button-24 is-secondary w-button">Sign in </a></div><div className="hide-tablet"><a id="nav-get-demo-desktop" aria-label="" data-event="" data-wf--button-24---blue-bg--variant="base" href="/get-a-demo" className="button-24 w-button">Get a demo</a></div><div className="hide-desktop"><a id="nav-get-demo-mobile" aria-label="" data-event="" data-wf--button-24---blue-bg--variant="base" href="/get-a-demo" className="button-24 w-button">Get a demo</a></div></div><div className="nav-25_mobile-menu_close is-transparent-bg w-embed"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M6 18L18 6M6 6L18 18" stroke="black" strokeLinecap="round" strokeLinejoin="round"/>
@@ -870,7 +833,7 @@ export default function Header() {
 </svg></div></div></div></div><div className="nav-26_mobile-menu_top"><div id="nav-mobile-back-product" className="nav-26_mobile-menu_back"><div className="nav-25_mobile-menu_back-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M5.36172 8.61438C4.97822 8.29455 4.97822 7.70542 5.36172 7.38559L10.0626 3.46527C10.5836 3.03078 11.375 3.40126 11.375 4.07966L11.375 11.9203C11.375 12.5987 10.5836 12.9692 10.0626 12.5347L5.36172 8.61438Z" fill="black" fillOpacity="0.4"/>
 </svg>
-</div></div><div className="nav-26_mobile-menu_top-text">PRODUCT</div></div><div className="nav_product_dpdown_v2"><div className="page-padding is-mobile-0rem"><div className="container-large"><div className="nav_product_dpdown_v2_wrap"><div className="nav_product_dpdown_v2_left-wrap"><a id="platform-overview-click" data-event="nav25_product_platform-overview_click" data-category="Navbar" href="/platform" className="nav_product_dpdown_v2_hero w-inline-block"><div><div className="nav_product_dpdown_v2_hero_title">Platform Overview</div><div className="nav_product_dpdown_v2_hero_subtitle">See how Breno works.</div></div><div className="nav_product_dpdown_v2_hero_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></a><div className="nav_product_dpdown_v2_sidelist"><a data-category="Navbar" data-event="nav25_product_connectors_click" href="/platform/connectors" className="nav_product_dpdown_v2_sidelist_item w-inline-block"><div className="nav_product_dpdown_v2_sidelist_itemicon_wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+</div></div><div className="nav-26_mobile-menu_top-text">PRODUCT</div></div><div className="nav_product_dpdown_v2"><div className="page-padding is-mobile-0rem"><div className="container-large"><div className="nav_product_dpdown_v2_wrap"><div className="nav_product_dpdown_v2_left-wrap"><a id="platform-overview-click" data-event="nav25_product_platform-overview_click" data-category="Navbar" href="/platform" className="nav_product_dpdown_v2_hero w-inline-block"><div><div className="nav_product_dpdown_v2_hero_title">Platform Overview</div><div className="nav_product_dpdown_v2_hero_subtitle">AI-native intelligence for people &amp; teams</div></div><div className="nav_product_dpdown_v2_hero_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></a><div className="nav_product_dpdown_v2_sidelist"><a data-category="Navbar" data-event="nav25_product_connectors_click" href="/platform/connectors" className="nav_product_dpdown_v2_sidelist_item w-inline-block"><div className="nav_product_dpdown_v2_sidelist_itemicon_wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clipPath="url(#clip0_286_1670)">
 <path d="M11.8891 7.44451L11.6113 7.16672L13.278 5.49997L12.7225 4.94438L11.0557 6.61114L9.38896 4.94438L11.0557 3.27763L10.5001 2.72205L8.83337 4.3888L8.55558 4.11101C8.40823 3.96366 8.20838 3.88088 8 3.88088C7.79161 3.88088 7.59176 3.96366 7.44441 4.11101L5.77766 5.77776C5.23768 6.31949 4.91359 7.0394 4.866 7.8028C4.81841 8.5662 5.0506 9.32079 5.51912 9.92539L3.83312 11.6114L4.3887 12.167L6.0747 10.481C6.6793 10.9495 7.43389 11.1817 8.19729 11.1341C8.96069 11.0865 9.6806 10.7624 10.2223 10.2224L11.8891 8.55568C12.0364 8.40833 12.1192 8.20848 12.1192 8.00009C12.1192 7.79171 12.0364 7.59186 11.8891 7.44451ZM9.66675 9.66685C9.2247 10.1089 8.62515 10.3572 8 10.3572C7.37484 10.3572 6.7753 10.1089 6.33325 9.66685C5.89119 9.2248 5.64285 8.62525 5.64285 8.00009C5.64285 7.37494 5.89119 6.77539 6.33324 6.33334L8 4.66659L11.3335 8.00009L9.66675 9.66685Z" fill="currentColor"/>
 </g>
@@ -953,7 +916,7 @@ export default function Header() {
 <rect width="31" height="32" rx="6" fill="black"/>
 <path d="M20.356 9.20143C21.4288 9.20143 22.2984 10.0711 22.2984 11.1438V14.8069C22.2369 14.7763 22.1729 14.7483 22.107 14.7219L21.2964 14.3967V11.1438C21.2964 10.6246 20.8752 10.2034 20.356 10.2034H10.6441C10.1249 10.2034 9.70368 10.6246 9.70367 11.1438V20.8557C9.70367 21.3749 10.1249 21.7961 10.6441 21.7962H13.3726L13.6519 22.719C13.6601 22.7459 13.6704 22.7719 13.6793 22.7981H10.6441C9.57135 22.7981 8.70172 21.9285 8.70172 20.8557V11.1438C8.70173 10.0711 9.57136 9.20144 10.6441 9.20143H20.356ZM12.5015 13.6399C12.3995 12.9577 13.0835 12.3848 13.7564 12.6536L21.4918 15.7483C22.3026 16.0728 22.2503 17.2387 21.4136 17.4885L17.8375 18.554L16.7554 21.9153C16.4781 22.7748 15.2572 22.7637 14.9947 21.8997L12.5328 13.7776L12.5015 13.6399ZM15.8785 21.3635L16.898 18.2063L16.939 18.1008C17.0337 17.8968 17.1997 17.7339 17.4058 17.6438L17.5123 17.6048L20.9048 16.594L13.5396 13.6458L15.8785 21.3635Z" fill="white"/>
 </svg>
-</div><div className="nav_product_dpdown_v2_heading_text"><div className="nav_product_dpdown_v2_heading_title">Breno Agents</div><div className="nav_product_dpdown_v2_heading_subtitle">Build and manage agents</div></div></a><a data-category="Navbar" data-event="nav25_product_agent-builder_click" href="/ai-agents/agent-builder" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+</div><div className="nav_product_dpdown_v2_heading_text"><div className="nav_product_dpdown_v2_heading_title">Breno Agents</div><div className="nav_product_dpdown_v2_heading_subtitle">Automate work &amp; workflows</div></div></a><a data-category="Navbar" data-event="nav25_product_agent-builder_click" href="/ai-agents/agent-builder" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clipPath="url(#clip0_286_1807)">
 <path d="M8.33063 6.01636H7.66942V7.66936H6.01642V8.33057H7.66942V9.98357H8.33063V8.33057H9.98363V7.66936H8.33063V6.01636Z" fill="currentColor"/>
 <path d="M12.6284 5.35519V3.37158H10.6448V4.03278H5.35519V3.37158H3.37158V5.35519H4.03278V10.6448H3.37158V12.6284H5.35519V11.9672H10.6448V12.6284H12.6284V10.6448H11.9672V5.35519H12.6284ZM11.306 4.03278H11.9672V4.69399H11.306V4.03278ZM4.03278 4.03278H4.69399V4.69399H4.03278V4.03278ZM4.69399 11.9672H4.03278V11.306H4.69399V11.9672ZM11.9672 11.9672H11.306V11.306H11.9672V11.9672ZM11.306 10.6448H10.6448V11.306H5.35519V10.6448H4.69399V5.35519H5.35519V4.69399H10.6448V5.35519H11.306V10.6448Z" fill="currentColor"/>
@@ -993,7 +956,7 @@ export default function Header() {
 </clipPath>
 </defs>
 </svg>
-</div><div className="nav_text_link_v2_label"><div className="nav_text_link_v2_wrapper"><div className="nav_text_link_v2_label">Agent Harness</div><div className="nav_text_link_v2_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></div><div className="nav_text_link_v2_sub">Plan and adapt intelligently</div></div></div></a></div><div className="nav_product_dpdown_v2_col"><div id="glean-context-click" data-event="nav25_product_enterprise-context_click" data-category="Navbar" className="nav_product_dpdown_v2_heading-wrap"><div className="nav_product_dpdown_v2_heading_text"><div className="nav_product_dpdown_v2_heading_title">Breno Enterprise Context</div><div className="nav_product_dpdown_v2_heading_subtitle">Context for it all.</div></div></div><a data-category="Navbar" data-event="nav25_product_glean-search_click" href="/enterprise-search" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+</div><div className="nav_text_link_v2_label"><div className="nav_text_link_v2_wrapper"><div className="nav_text_link_v2_label">Agent Harness</div><div className="nav_text_link_v2_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></div><div className="nav_text_link_v2_sub">Plan and adapt intelligently</div></div></div></a></div><div className="nav_product_dpdown_v2_col"><div id="glean-context-click" data-event="nav25_product_enterprise-context_click" data-category="Navbar" className="nav_product_dpdown_v2_heading-wrap"><div className="nav_product_dpdown_v2_heading_text"><div className="nav_product_dpdown_v2_heading_title">Breno Enterprise Context</div><div className="nav_product_dpdown_v2_heading_subtitle">Portable context across tools &amp; models</div></div></div><a data-category="Navbar" data-event="nav25_product_glean-search_click" href="/enterprise-search" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clipPath="url(#clip0_540_2316)">
 <path d="M7.875 3.75C10.35 3.75 12.375 5.775 12.375 8.25C12.375 9.2625 12.0371 10.2002 11.4746 10.9502L14.25 13.7246L13.7246 14.25L10.9873 11.5127C10.1623 12.2626 9.0749 12.75 7.875 12.75C6.52501 12.75 5.2498 12.1502 4.4248 11.1377L4.9873 10.6504C5.6998 11.5128 6.75006 12 7.875 12C9.9375 12 11.625 10.3125 11.625 8.25C11.625 6.1875 9.9375 4.5 7.875 4.5C6.825 4.5 5.8498 4.9127 5.1748 5.7002L4.6123 5.1748C5.4748 4.23731 6.63751 3.75 7.875 3.75ZM4.125 9.375C4.33211 9.375 4.5 9.54289 4.5 9.75C4.49998 9.95709 4.3321 10.125 4.125 10.125C3.9179 10.125 3.75002 9.95709 3.75 9.75C3.75 9.54289 3.91789 9.375 4.125 9.375ZM8.25 10.125H5.25V9.375H8.25V10.125ZM6.75 8.625H3.75V7.875H6.75V8.625ZM7.875 7.875C8.0821 7.875 8.24999 8.0429 8.25 8.25C8.25 8.45711 8.08211 8.625 7.875 8.625C7.66795 8.62493 7.5 8.45706 7.5 8.25C7.50001 8.04294 7.66796 7.87507 7.875 7.875ZM4.125 6.375C4.33211 6.375 4.5 6.54289 4.5 6.75C4.5 6.95711 4.33211 7.125 4.125 7.125C3.91789 7.125 3.75 6.95711 3.75 6.75C3.75 6.54289 3.91789 6.375 4.125 6.375ZM8.25 7.125H5.25V6.375H8.25V7.125Z" fill="currentColor"/>
 </g>
@@ -1012,7 +975,7 @@ export default function Header() {
 </div><div className="nav_text_link_v2_label"><div className="nav_text_link_v2_wrapper"><div className="nav_text_link_v2_label">Enterprise Graph</div><div className="nav_text_link_v2_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></div><div className="nav_text_link_v2_sub">Understand how your company works</div></div></div></a><a data-category="Navbar" data-event="nav25_product_system-of-context_click" href="/enterprise-context" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M3.70606 13.1753C3.46379 13.1753 3.25641 13.0891 3.08393 12.9166C2.91144 12.7441 2.8252 12.5367 2.8252 12.2944C2.8252 12.0522 2.91144 11.8448 3.08393 11.6723C3.25641 11.4998 3.46379 11.4136 3.70606 11.4136C3.94833 11.4136 4.15571 11.4998 4.3282 11.6723C4.50069 11.8448 4.58693 12.0522 4.58693 12.2944C4.58693 12.5367 4.50069 12.7441 4.3282 12.9166C4.15571 13.0891 3.94833 13.1753 3.70606 13.1753ZM8.00037 13.1753C7.7581 13.1753 7.55072 13.0891 7.37823 12.9166C7.20574 12.7441 7.1195 12.5367 7.1195 12.2944C7.1195 12.0522 7.20574 11.8448 7.37823 11.6723C7.55072 11.4998 7.7581 11.4136 8.00037 11.4136C8.24264 11.4136 8.45002 11.4998 8.62251 11.6723C8.79499 11.8448 8.88124 12.0522 8.88124 12.2944C8.88124 12.5367 8.79499 12.7441 8.62251 12.9166C8.45002 13.0891 8.24264 13.1753 8.00037 13.1753ZM12.2947 13.1753C12.0524 13.1753 11.845 13.0891 11.6725 12.9166C11.5 12.7441 11.4138 12.5367 11.4138 12.2944C11.4138 12.0522 11.5 11.8448 11.6725 11.6723C11.845 11.4998 12.0524 11.4136 12.2947 11.4136C12.5369 11.4136 12.7443 11.4998 12.9168 11.6723C13.0893 11.8448 13.1755 12.0522 13.1755 12.2944C13.1755 12.5367 13.0893 12.7441 12.9168 12.9166C12.7443 13.0891 12.5369 13.1753 12.2947 13.1753ZM3.70606 8.88099C3.46379 8.88099 3.25641 8.79475 3.08393 8.62226C2.91144 8.44977 2.8252 8.24239 2.8252 8.00012C2.8252 7.75785 2.91144 7.55047 3.08393 7.37799C3.25641 7.2055 3.46379 7.11926 3.70606 7.11926C3.94833 7.11926 4.15571 7.2055 4.3282 7.37799C4.50069 7.55047 4.58693 7.75785 4.58693 8.00012C4.58693 8.24239 4.50069 8.44977 4.3282 8.62226C4.15571 8.79475 3.94833 8.88099 3.70606 8.88099ZM8.00037 8.88099C7.7581 8.88099 7.55072 8.79475 7.37823 8.62226C7.20574 8.44977 7.1195 8.24239 7.1195 8.00012C7.1195 7.75785 7.20574 7.55047 7.37823 7.37799C7.55072 7.2055 7.7581 7.11926 8.00037 7.11926C8.24264 7.11926 8.45002 7.2055 8.62251 7.37799C8.79499 7.55047 8.88124 7.75785 8.88124 8.00012C8.88124 8.24239 8.79499 8.44977 8.62251 8.62226C8.45002 8.79475 8.24264 8.88099 8.00037 8.88099ZM12.2947 8.88099C12.0524 8.88099 11.845 8.79475 11.6725 8.62226C11.5 8.44977 11.4138 8.24239 11.4138 8.00012C11.4138 7.75785 11.5 7.55047 11.6725 7.37799C11.845 7.2055 12.0524 7.11926 12.2947 7.11926C12.5369 7.11926 12.7443 7.2055 12.9168 7.37799C13.0893 7.55047 13.1755 7.75785 13.1755 8.00012C13.1755 8.24239 13.0893 8.44977 12.9168 8.62226C12.7443 8.79475 12.5369 8.88099 12.2947 8.88099ZM3.70606 4.58669C3.46379 4.58669 3.25641 4.50045 3.08393 4.32796C2.91144 4.15547 2.8252 3.94809 2.8252 3.70582C2.8252 3.46355 2.91144 3.25617 3.08393 3.08368C3.25641 2.91119 3.46379 2.82495 3.70606 2.82495C3.94833 2.82495 4.15571 2.91119 4.3282 3.08368C4.50069 3.25617 4.58693 3.46355 4.58693 3.70582C4.58693 3.94809 4.50069 4.15547 4.3282 4.32796C4.15571 4.50045 3.94833 4.58669 3.70606 4.58669ZM8.00037 4.58669C7.7581 4.58669 7.55072 4.50045 7.37823 4.32796C7.20574 4.15547 7.1195 3.94809 7.1195 3.70582C7.1195 3.46355 7.20574 3.25617 7.37823 3.08368C7.55072 2.91119 7.7581 2.82495 8.00037 2.82495C8.24264 2.82495 8.45002 2.91119 8.62251 3.08368C8.79499 3.25617 8.88124 3.46355 8.88124 3.70582C8.88124 3.94809 8.79499 4.15547 8.62251 4.32796C8.45002 4.50045 8.24264 4.58669 8.00037 4.58669ZM12.2947 4.58669C12.0524 4.58669 11.845 4.50045 11.6725 4.32796C11.5 4.15547 11.4138 3.94809 11.4138 3.70582C11.4138 3.46355 11.5 3.25617 11.6725 3.08368C11.845 2.91119 12.0524 2.82495 12.2947 2.82495C12.5369 2.82495 12.7443 2.91119 12.9168 3.08368C13.0893 3.25617 13.1755 3.46355 13.1755 3.70582C13.1755 3.94809 13.0893 4.15547 12.9168 4.32796C12.7443 4.50045 12.5369 4.58669 12.2947 4.58669Z" fill="currentColor"/>
 </svg>
-</div><div className="nav_text_link_v2_label"><div className="nav_text_link_v2_wrapper"><div className="nav_text_link_v2_label">System of Context</div><div className="nav_text_link_v2_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></div><div className="nav_text_link_v2_sub">Context that boosts productivity</div></div></div></a><a data-category="Navbar" data-event="nav25_product_hybrid-search_click" href="/enterprise-search#hybrid-search" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+</div><div className="nav_text_link_v2_label"><div className="nav_text_link_v2_wrapper"><div className="nav_text_link_v2_label">System of Context</div><div className="nav_text_link_v2_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></div><div className="nav_text_link_v2_sub">Turn scattered info into context</div></div></div></a><a data-category="Navbar" data-event="nav25_product_hybrid-search_click" href="/enterprise-search#hybrid-search" className="nav_text_link_v2 w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M4.13879 13.1651V9.58231H7.72158V13.1651H4.13879ZM6.42063 7.34303L8.7026 3.5896L10.9846 7.34303H6.42063ZM14.4597 14.4595L13.0116 13.0115C12.8388 13.148 12.6463 13.254 12.4341 13.3294C12.222 13.4047 11.9947 13.4423 11.7523 13.4423C11.1729 13.4423 10.6833 13.2424 10.2834 12.8425C9.88356 12.4427 9.68362 11.953 9.68362 11.3737C9.68362 10.7944 9.88356 10.3048 10.2834 9.90488C10.6833 9.50501 11.1729 9.30507 11.7523 9.30507C12.3316 9.30507 12.8212 9.50501 13.2211 9.90488C13.621 10.3048 13.8209 10.7944 13.8209 11.3737C13.8209 11.614 13.7832 11.8385 13.7079 12.0471C13.6325 12.2557 13.5312 12.4464 13.4039 12.6192L14.8521 14.0672L14.4597 14.4595ZM11.7523 12.8879C12.176 12.8879 12.5343 12.7414 12.8271 12.4486C13.12 12.1557 13.2664 11.7974 13.2664 11.3737C13.2664 10.95 13.12 10.5917 12.8271 10.2988C12.5343 10.006 12.176 9.85955 11.7523 9.85955C11.3285 9.85955 10.9703 10.006 10.6774 10.2988C10.3845 10.5917 10.2381 10.95 10.2381 11.3737C10.2381 11.7974 10.3845 12.1557 10.6774 12.4486C10.9703 12.7414 11.3285 12.8879 11.7523 12.8879Z" fill="currentColor"/>
 </svg>
 </div><div className="nav_text_link_v2_label"><div className="nav_text_link_v2_wrapper"><div className="nav_text_link_v2_label">Hybrid Search</div><div className="nav_text_link_v2_arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.23083 11.7692L8.52817 11.0462L11.0743 8.5H3V7.5H11.0743L8.52817 4.95384L9.23083 4.23083L13 8L9.23083 11.7692Z" fill="currentColor" /></svg></div></div><div className="nav_text_link_v2_sub">Search grounded in context</div></div></div></a></div></div><div className="nav_product_dpdown_v2_bottom-strip"><div className="hide-above-mob-landscape"><div className="horizontal-line-product"><div><div className="nav26_solutions_dpdow_divider"></div></div></div></div><a href="/platform/browser-extension" className="nav_product_dpdown_v2_bottom-link is-left-paddingextra w-inline-block"><div className="nav_product_dpdown_v2_linkicon-wrap is-center-align"><div className="nav_product_dpdown_v2_link-icon w-embed"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1548,6 +1511,22 @@ export default function Header() {
     .nav-25_dpdown-toggle.toggle-active{
       color: black;
     }
+    .trigger-enter .nav-25_dpdown {
+      display: block !important;
+    }
+    .trigger-enter-active .nav-25_dpdown {
+      opacity: 1 !important;
+      pointer-events: auto !important;
+    }
+    .icon-rotated {
+      transform: rotate(180deg) !important;
+    }
+    .nav-25_dpdown {
+      pointer-events: none;
+    }
+    .nav-25_dpdown:hover {
+      pointer-events: auto;
+    }
   }
 ` }} /></div><div className="hide w-embed"><style dangerouslySetInnerHTML={{ __html: `
   /* Hide search component on screens smaller than 1300px */
@@ -1557,6 +1536,7 @@ export default function Header() {
     }
   }
 ` }} /></div>
+      <HeaderDropdownController />
     </>
   );
 }

@@ -31,9 +31,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <link rel="icon" href="/images/favicon-light-mode-removebg-preview.png" media="(prefers-color-scheme: light)" />
         <link rel="icon" href="/images/favicon_dark-mode-removebg-preview.png" media="(prefers-color-scheme: dark)" />
-        {/* Webfont loader preconnect */}
+        {/* Webfont loader preconnect & modern typography */}
         <link href="https://fonts.googleapis.com" rel="preconnect" />
         <link href="https://fonts.gstatic.com" rel="preconnect" crossOrigin="anonymous" />
+        <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400,300&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
         <Script
           src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"
           type="text/javascript"

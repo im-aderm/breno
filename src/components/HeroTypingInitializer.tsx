@@ -11,11 +11,11 @@ export default function HeroTypingInitializer() {
     if (!viewport || !track || !textEl || !cursor) return;
 
     const prompts = [
-      'Which renewal is slipping where roadmap and reality diverged?',
-      "What changed last week that's hitting support, sales, and churn? ",
-      'Where are we promising one thing, shipping another, and documenting a third?',
-      'Which launch blocker is buried in legal edits, release notes, and field chatter?',
-      'Which security issue becomes a customer problem before the account team sees it?'
+      'Connect my scattered notes and meeting decisions into an automated workflow',
+      "What changed across Slack, Docs, and Git that affects our team roadmap?",
+      'Summarize key customer insights and sync action items to Jira and Salesforce',
+      'Find everything we decided on architecture across all docs, chats, and calls',
+      'Make my project research portable across any AI model or workspace'
     ];
 
     const TYPE_MS = 55;
