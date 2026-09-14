@@ -1,8 +1,6 @@
 import React from 'react';
 import HeroTypingInitializer from '../components/HeroTypingInitializer';
 import HeroWaitlistForm from '../components/HeroWaitlistForm';
-import EarlyAccessFAQ from '../components/EarlyAccessFAQ';
-import EnterpriseWaitlistSection from '../components/EnterpriseWaitlistSection';
 
 export default function Home() {
   return (
@@ -370,7 +368,7 @@ export default function Home() {
                       <h2 data-anim-end="bottom 55%" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.4" data-anim-start="top 65%" className="homeexp_whyitmatters-heading is-muted">
                         Built for real work from day one. AI only works when answers are grounded in memory, permissions are respected, and actions require your approval.
                       </h2>
-                      <a href="#enterprise-waitlist" className="button-24 is-black w-button">
+                      <a href="#waitlist" className="button-24 is-black w-button">
                         Join the Private Alpha
                       </a>
                     </div>
@@ -407,11 +405,24 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ================= FREQUENTLY ASKED QUESTIONS ================= */}
-        <EarlyAccessFAQ />
-
-        {/* ================= BOTTOM CONVERSION SECTION ================= */}
-        <EnterpriseWaitlistSection />
+        {/* ================= CLOSING CTA / WAITLIST SECTION ================= */}
+        <section id="waitlist" className="section_homeexp_cta">
+          <div className="page-padding">
+            <div className="container-large is-bordered-inline">
+              <div className="homeexp_cta-wrapper">
+                <div className="container-xmedium">
+                  <div className="homeexp_cta_heading-wrapper">
+                    <h2 className="homeexp_resources-heading">Be the first to experience Breno</h2>
+                    <p style={{ color: '#4B5563', fontSize: '1.15rem', lineHeight: 1.5, maxWidth: '620px', margin: '8px 0 20px 0' }}>
+                      We are onboarding engineering and operations teams into our Private Alpha in weekly batches. Reserve your priority spot today.
+                    </p>
+                    <HeroWaitlistForm />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
 
       {/* ================= SLICK SIDENAV RAIL ================= */}
@@ -468,20 +479,7 @@ export default function Home() {
             <div data-sidenav="label" className="sidenav_label">Security</div>
           </a>
 
-          <a href="#faq" className="sidenav_item w-inline-block">
-            <div data-sidenav="icon" className="sidenav_icon">
-              <div className="sidenav_icon-svg w-embed">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
-                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
-                </svg>
-              </div>
-            </div>
-            <div data-sidenav="label" className="sidenav_label">FAQ</div>
-          </a>
-
-          <a href="#enterprise-waitlist" className="sidenav_item w-inline-block">
+          <a href="#waitlist" className="sidenav_item w-inline-block">
             <div data-sidenav="icon" className="sidenav_icon">
               <div className="sidenav_icon-svg w-embed">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
