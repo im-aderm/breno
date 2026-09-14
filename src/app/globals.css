@@ -299,7 +299,7 @@ p, .body-regular-new, .medium_para, .homeexp-hero_eyebrow {
 .nav-25_outer-wrap,
 .nav-25_component,
 .navbar {
-  background-color: rgba(250, 250, 250, 0.94) !important;
+  background-color: #FAFAFA !important;
   backdrop-filter: blur(16px) !important;
   -webkit-backdrop-filter: blur(16px) !important;
   border-bottom: 1px solid rgba(171, 169, 173, 0.22) !important;

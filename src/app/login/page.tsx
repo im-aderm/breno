@@ -14,7 +14,7 @@ export default function LoginPage() {
               boxShadow: '0 20px 40px -15px rgba(0, 0, 0, 0.07)'
             }}>
               <div style={{ marginBottom: '28px', display: 'flex', justifyContent: 'center' }}>
-                <img width="48" height="48" alt="Breno Logo" src="/images/favicon_dark-mode-removebg-preview.png" />
+                <img width="48" height="48" alt="Breno Logo" src="/images/favicon.png" style={{ objectFit: 'contain' }} />
               </div>
               <h1 style={{ fontSize: '2rem', fontWeight: 600, letterSpacing: '-0.02em', color: '#111827', marginBottom: '8px' }}>
                 Sign in to Breno

@@ -18,17 +18,67 @@ export default function Home() {
                         <div
                           data-anim-on="load"
                           data-anim="fade-up"
-                          className="enterprise-waitlist_badge"
-                          style={{ marginBottom: '16px', display: 'inline-flex' }}
+                          className="hero_status_badge"
+                          style={{
+                            marginBottom: '20px',
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            gap: '10px',
+                            backgroundColor: '#0F172A',
+                            color: '#F8FAFC',
+                            border: '1px solid rgba(15, 23, 42, 0.15)',
+                            boxShadow: '0 4px 14px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(0, 0, 0, 0.05)',
+                            borderRadius: '9999px',
+                            padding: '6px 14px 6px 8px',
+                            fontSize: '13px',
+                            fontWeight: 500,
+                            lineHeight: 1,
+                            letterSpacing: '0.01em',
+                          }}
                         >
-                          <span className="enterprise-waitlist_badge-dot" />
-                          <span className="enterprise-waitlist_badge-title">Breno Alpha</span>
-                          <span className="enterprise-waitlist_badge-sep">•</span>
-                          <span className="enterprise-waitlist_badge-status">Private Cohort Applications Open</span>
+                          <span
+                            style={{
+                              backgroundColor: 'rgba(255, 255, 255, 0.14)',
+                              color: '#FFFFFF',
+                              fontWeight: 700,
+                              fontSize: '11px',
+                              letterSpacing: '0.06em',
+                              textTransform: 'uppercase',
+                              padding: '4px 9px',
+                              borderRadius: '9999px',
+                            }}
+                          >
+                            Breno Alpha
+                          </span>
+                          <span
+                            style={{
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              gap: '8px',
+                              color: '#F8FAFC',
+                              fontWeight: 600,
+                            }}
+                          >
+                            <span
+                              className="enterprise-waitlist_badge-dot"
+                              style={{
+                                display: 'inline-block',
+                                width: '8px',
+                                height: '8px',
+                                borderRadius: '50%',
+                                backgroundColor: '#10B981',
+                                boxShadow: '0 0 10px #10B981, 0 0 4px #10B981',
+                                flexShrink: 0,
+                              }}
+                            />
+                            <span style={{ color: '#FFFFFF', fontWeight: 600, fontSize: '13px' }}>
+                              Private Cohort Applications Open
+                            </span>
+                          </span>
                         </div>
 
                         <h1 data-anim-delay="0.12" data-anim="fade-up" data-anim-on="load" className="homeexp-hero_heading">
-                          Understands your work, remembers what matters, and takes action with your approval.
+                          Breno understands your work, remembers what matters, and takes action with your approval.
                         </h1>
 
                         <p

@@ -20,6 +20,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Breno",
   description: "Breno AI marketing platform",
+  icons: {
+    icon: "/images/favicon.png",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -29,8 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable}`}
     >
       <head>
-        <link rel="icon" href="/images/favicon-light-mode-removebg-preview.png" media="(prefers-color-scheme: light)" />
-        <link rel="icon" href="/images/favicon_dark-mode-removebg-preview.png" media="(prefers-color-scheme: dark)" />
+        <link rel="icon" href="/images/favicon.png" />
         {/* Webfont loader preconnect & modern typography */}
         <link href="https://fonts.googleapis.com" rel="preconnect" />
         <link href="https://fonts.gstatic.com" rel="preconnect" crossOrigin="anonymous" />

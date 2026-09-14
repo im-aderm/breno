@@ -7,11 +7,80 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer id="footer" className="footer-24" style={{ backgroundColor: '#0B0C10', color: '#9CA3AF', padding: '72px 0 40px 0', borderTop: '1px solid rgba(255, 255, 255, 0.08)' }}>
+    <footer
+      id="footer"
+      className="footer-24"
+      style={{
+        backgroundColor: '#0F0F10',
+        color: '#9CA3AF',
+        padding: '0 0 60px 0',
+        position: 'relative',
+        overflow: 'hidden',
+      }}
+    >
       <div className="page-padding">
-        <div className="container-large" style={{ maxWidth: '1280px', margin: '0 auto' }}>
+        <div
+          className="container-large"
+          style={{
+            maxWidth: '1280px',
+            margin: '0 auto',
+            position: 'relative',
+            borderLeft: '1px solid rgba(255, 255, 255, 0.08)',
+            borderRight: '1px solid rgba(255, 255, 255, 0.08)',
+          }}
+        >
+          {/* Top Crossing Horizontal Line: -|------|- */}
+          <div
+            style={{
+              position: 'relative',
+              height: '1px',
+              backgroundColor: 'rgba(255, 255, 255, 0.08)',
+              margin: '0 -48px',
+            }}
+          >
+            {/* Left Crosshair Intersection */}
+            <span
+              style={{
+                position: 'absolute',
+                left: '48px',
+                top: '50%',
+                transform: 'translate(-50%, -50%)',
+                color: 'rgba(255, 255, 255, 0.35)',
+                fontSize: '12px',
+                lineHeight: 1,
+                userSelect: 'none',
+                pointerEvents: 'none',
+              }}
+            >
+              +
+            </span>
+            {/* Right Crosshair Intersection */}
+            <span
+              style={{
+                position: 'absolute',
+                right: '48px',
+                top: '50%',
+                transform: 'translate(50%, -50%)',
+                color: 'rgba(255, 255, 255, 0.35)',
+                fontSize: '12px',
+                lineHeight: 1,
+                userSelect: 'none',
+                pointerEvents: 'none',
+              }}
+            >
+              +
+            </span>
+          </div>
+
           {/* Main Footer Grid */}
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '48px', marginBottom: '64px' }}>
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+              gap: '48px',
+              padding: '64px 32px',
+            }}
+          >
             {/* Column 1: Brand & Mission */}
             <div style={{ gridColumn: 'span 2' }}>
               <Link href="/" className="brand-link" style={{ display: 'inline-block', marginBottom: '16px' }}>
@@ -19,7 +88,7 @@ export default function Footer() {
                   width="140"
                   height="34"
                   alt="Breno Logo"
-                  src="/images/footer-logo-removebg-preview.png"
+                  src="/images/footer-logo.png"
                   loading="lazy"
                   style={{ objectFit: 'contain' }}
                 />
@@ -28,7 +97,7 @@ export default function Footer() {
                 Autonomous intelligence for high-velocity teams. Understands institutional context, preserves commitments, and moves work forward with strict human sign-off.
               </p>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#10B981', display: 'inline-block' }} />
+                <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#10B981', display: 'inline-block', boxShadow: '0 0 8px #10B981' }} />
                 <span style={{ fontSize: '13px', color: '#D1D5DB' }}>
                   Private Alpha Cohort 01 Active
                 </span>
@@ -118,11 +187,53 @@ export default function Footer() {
             </div>
           </div>
 
+          {/* Middle Crossing Horizontal Line: -|------|- */}
+          <div
+            style={{
+              position: 'relative',
+              height: '1px',
+              backgroundColor: 'rgba(255, 255, 255, 0.08)',
+              margin: '0 -48px',
+            }}
+          >
+            {/* Left Crosshair Intersection */}
+            <span
+              style={{
+                position: 'absolute',
+                left: '48px',
+                top: '50%',
+                transform: 'translate(-50%, -50%)',
+                color: 'rgba(255, 255, 255, 0.35)',
+                fontSize: '12px',
+                lineHeight: 1,
+                userSelect: 'none',
+                pointerEvents: 'none',
+              }}
+            >
+              +
+            </span>
+            {/* Right Crosshair Intersection */}
+            <span
+              style={{
+                position: 'absolute',
+                right: '48px',
+                top: '50%',
+                transform: 'translate(50%, -50%)',
+                color: 'rgba(255, 255, 255, 0.35)',
+                fontSize: '12px',
+                lineHeight: 1,
+                userSelect: 'none',
+                pointerEvents: 'none',
+              }}
+            >
+              +
+            </span>
+          </div>
+
           {/* Bottom Bar */}
           <div
             style={{
-              paddingTop: '32px',
-              borderTop: '1px solid rgba(255, 255, 255, 0.08)',
+              padding: '32px 32px',
               display: 'flex',
               flexWrap: 'wrap',
               alignItems: 'center',
@@ -154,6 +265,49 @@ export default function Footer() {
                 Terms of Service
               </Link>
             </div>
+          </div>
+
+          {/* Bottom Crossing Horizontal Line: -|------|- */}
+          <div
+            style={{
+              position: 'relative',
+              height: '1px',
+              backgroundColor: 'rgba(255, 255, 255, 0.08)',
+              margin: '0 -48px',
+            }}
+          >
+            {/* Left Crosshair Intersection */}
+            <span
+              style={{
+                position: 'absolute',
+                left: '48px',
+                top: '50%',
+                transform: 'translate(-50%, -50%)',
+                color: 'rgba(255, 255, 255, 0.35)',
+                fontSize: '12px',
+                lineHeight: 1,
+                userSelect: 'none',
+                pointerEvents: 'none',
+              }}
+            >
+              +
+            </span>
+            {/* Right Crosshair Intersection */}
+            <span
+              style={{
+                position: 'absolute',
+                right: '48px',
+                top: '50%',
+                transform: 'translate(50%, -50%)',
+                color: 'rgba(255, 255, 255, 0.35)',
+                fontSize: '12px',
+                lineHeight: 1,
+                userSelect: 'none',
+                pointerEvents: 'none',
+              }}
+            >
+              +
+            </span>
           </div>
         </div>
       </div>
