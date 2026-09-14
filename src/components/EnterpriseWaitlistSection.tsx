@@ -9,8 +9,9 @@ export default function EnterpriseWaitlistSection() {
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
+  const [queuePosition, setQueuePosition] = useState<number | null>(null);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!email || !email.includes('@') || !email.includes('.')) {
       setError('Please enter a valid work email address');
@@ -18,11 +19,27 @@ export default function EnterpriseWaitlistSection() {
     }
     setError('');
     setLoading(true);
-    // Smooth simulation of instant registration
-    setTimeout(() => {
-      setLoading(false);
+
+    try {
+      const res = await fetch('/api/waitlist', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, source: 'waitlist-section' }),
+      });
+
+      const data = await res.json();
+      if (!res.ok) {
+        throw new Error(data.error || 'Failed to join waitlist');
+      }
+
+      setQueuePosition(data.position || 142);
       setSubmitted(true);
-    }, 600);
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : 'Network error. Please try again.';
+      setError(message);
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -39,20 +56,20 @@ export default function EnterpriseWaitlistSection() {
                 {/* Meta Badge */}
                 <div className="enterprise-waitlist_badge">
                   <span className="enterprise-waitlist_badge-dot" />
-                  <span className="enterprise-waitlist_badge-title">Breno Enterprises</span>
+                  <span className="enterprise-waitlist_badge-title">Breno Alpha</span>
                   <span className="enterprise-waitlist_badge-sep">•</span>
-                  <span className="enterprise-waitlist_badge-status">Private Alpha Cohort</span>
+                  <span className="enterprise-waitlist_badge-status">Private Cohort Access</span>
                 </div>
 
                 {/* Primary Heading */}
                 <h2 className="enterprise-waitlist_heading">
-                  Autonomous intelligence, architected for the modern enterprise.
+                  Autonomous intelligence, architected for high-velocity teams.
                 </h2>
 
                 {/* Body Narrative */}
                 <p className="enterprise-waitlist_description">
-                  Unify institutional knowledge across your fragmented stack, eliminate repetitive manual workflows,
-                  and empower teams with verified, human-approved AI execution.
+                  Unify fragmented knowledge, retain institutional context effortlessly,
+                  and let autonomous agents execute repetitive tasks with your explicit approval.
                 </p>
 
                 {/* Interactive Waitlist Form / Confirmation */}
@@ -138,33 +155,33 @@ export default function EnterpriseWaitlistSection() {
                         </div>
                         <div>
                           <div className="enterprise-waitlist_success-title">
-                            Priority Reservation Confirmed
+                            Early Access Spot Reserved
                           </div>
                           <div className="enterprise-waitlist_success-queue">
-                            Spot reserved: <strong>#418 in queue</strong> (Cohort 1)
+                            Position: <strong>#{queuePosition || 1} in queue</strong> (Cohort 01)
                           </div>
                         </div>
                       </div>
                       <p className="enterprise-waitlist_success-desc">
-                        We have reserved early enterprise access for <strong>{email}</strong>. Our enterprise team will reach out with onboarding credentials before the cohort opens.
+                        We have reserved early priority access for <strong>{email}</strong>. As an early cohort member, you will receive onboarding credentials directly from our founding engineering team.
                       </p>
                       <div className="enterprise-waitlist_success-actions">
-                        <Link href="/get-a-demo" className="enterprise-waitlist_demo-link">
-                          Need immediate custom onboarding? Talk to Enterprise Sales →
-                        </Link>
+                        <a href="mailto:founders@breno.ai" className="enterprise-waitlist_demo-link">
+                          Want to become a core design partner? Message the founders directly →
+                        </a>
                       </div>
                     </div>
                   )}
                 </div>
 
-                {/* Enterprise Highlights / Pillars */}
+                {/* Pillars */}
                 <div className="enterprise-waitlist_pillars">
                   <div className="enterprise-waitlist_pillar-item">
                     <div className="enterprise-waitlist_pillar-icon">🔒</div>
                     <div>
                       <h3 className="enterprise-waitlist_pillar-title">Zero Data Retention</h3>
                       <p className="enterprise-waitlist_pillar-desc">
-                        Strict isolation, SOC 2 Type II compliant &amp; VPC deployable.
+                        Your data is never used to train base models. Strict local or private VPC isolation.
                       </p>
                     </div>
                   </div>
@@ -174,7 +191,7 @@ export default function EnterpriseWaitlistSection() {
                     <div>
                       <h3 className="enterprise-waitlist_pillar-title">Autonomous Action</h3>
                       <p className="enterprise-waitlist_pillar-desc">
-                        Multi-step workflows with granular human authorization.
+                        Deep context retrieval with human-in-the-loop sign-off before any action executes.
                       </p>
                     </div>
                   </div>
@@ -184,23 +201,20 @@ export default function EnterpriseWaitlistSection() {
                     <div>
                       <h3 className="enterprise-waitlist_pillar-title">Universal Connectors</h3>
                       <p className="enterprise-waitlist_pillar-desc">
-                        Syncs instantly with Slack, Notion, GitHub, and Jira.
+                        Native integrations for Slack, Google Workspace, GitHub, Jira, and Notion.
                       </p>
                     </div>
                   </div>
                 </div>
 
-                {/* Social Proof */}
+                {/* Early Cohort Assurance */}
                 <div className="enterprise-waitlist_proof">
-                  <div className="enterprise-waitlist_avatar-stack">
-                    <span className="enterprise-waitlist_avatar" style={{ backgroundColor: '#2E3038' }}>JD</span>
-                    <span className="enterprise-waitlist_avatar" style={{ backgroundColor: '#1E2538' }}>SK</span>
-                    <span className="enterprise-waitlist_avatar" style={{ backgroundColor: '#282333' }}>AL</span>
-                    <span className="enterprise-waitlist_avatar" style={{ backgroundColor: '#2B2B2B' }}>+1.4k</span>
+                  <div className="enterprise-waitlist_badge" style={{ margin: 0, padding: '6px 12px' }}>
+                    <span className="enterprise-waitlist_badge-dot" style={{ backgroundColor: '#10B981' }} />
+                    <span className="enterprise-waitlist_badge-title" style={{ fontSize: '13px' }}>
+                      Rolling weekly onboarding • Cohort limited to initial design partners
+                    </span>
                   </div>
-                  <span className="enterprise-waitlist_proof-text">
-                    Joined by <strong>1,420+ enterprise engineering &amp; operations leaders</strong>
-                  </span>
                 </div>
               </div>
 
@@ -209,7 +223,7 @@ export default function EnterpriseWaitlistSection() {
                 <div className="enterprise-waitlist_image-wrapper">
                   <Image
                     src="/images/homepage/breno_enterprise_monolith.jpg"
-                    alt="Breno Enterprises Monolith"
+                    alt="Breno Platform Preview"
                     width={1120}
                     height={700}
                     className="enterprise-waitlist_image"
@@ -222,31 +236,31 @@ export default function EnterpriseWaitlistSection() {
                       <div className="enterprise-waitlist_telemetry-status">
                         <span className="enterprise-waitlist_pulse-ring" />
                         <span className="enterprise-waitlist_status-dot" />
-                        <span>Live Cohort Status</span>
+                        <span>Cohort Rollout</span>
                       </div>
                       <span className="enterprise-waitlist_telemetry-cohort">Cohort 01</span>
                     </div>
 
                     <div className="enterprise-waitlist_telemetry-body">
                       <div className="enterprise-waitlist_telemetry-metric">
-                        <span className="enterprise-waitlist_metric-label">Alpha Allocation</span>
+                        <span className="enterprise-waitlist_metric-label">Batch 01 Capacity</span>
                         <div className="enterprise-waitlist_progress-bar">
-                          <div className="enterprise-waitlist_progress-fill" style={{ width: '74.6%' }} />
+                          <div className="enterprise-waitlist_progress-fill" style={{ width: '68%' }} />
                         </div>
                         <div className="enterprise-waitlist_metric-footer">
-                          <span>112 seats claimed</span>
-                          <strong>38 seats remaining</strong>
+                          <span>Invitations active</span>
+                          <strong>Limited batch</strong>
                         </div>
                       </div>
 
                       <div className="enterprise-waitlist_telemetry-stats">
                         <div className="enterprise-waitlist_stat-box">
-                          <span className="enterprise-waitlist_stat-label">Security Protocol</span>
-                          <span className="enterprise-waitlist_stat-val">SOC 2 / ISO27001</span>
+                          <span className="enterprise-waitlist_stat-label">Privacy Model</span>
+                          <span className="enterprise-waitlist_stat-val">Zero Retention</span>
                         </div>
                         <div className="enterprise-waitlist_stat-box">
-                          <span className="enterprise-waitlist_stat-label">Deployment</span>
-                          <span className="enterprise-waitlist_stat-val">Hybrid / Cloud VPC</span>
+                          <span className="enterprise-waitlist_stat-label">Access Type</span>
+                          <span className="enterprise-waitlist_stat-val">Private Alpha</span>
                         </div>
                       </div>
                     </div>
