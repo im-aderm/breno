@@ -11,11 +11,11 @@ export default function HeroTypingInitializer() {
     if (!viewport || !track || !textEl || !cursor) return;
 
     const prompts = [
-      'Connect my scattered notes and meeting decisions into an automated workflow',
-      "What changed across Slack, Docs, and Git that affects our team roadmap?",
-      'Summarize key customer insights and sync action items to Jira and Salesforce',
-      'Find everything we decided on architecture across all docs, chats, and calls',
-      'Make my project research portable across any AI model or workspace'
+      "Catch me up on today's meetings and list the commitments I made",
+      "Draft follow-up emails for the promises I made today — wait for my approval",
+      "Remember our launch date is October 12 and track open tasks across Slack and Jira",
+      "Who owes me feedback from yesterday's call, and when is it due?",
+      "Turn our spoken discussion into a staged task in Linear for my review"
     ];
 
     const TYPE_MS = 55;

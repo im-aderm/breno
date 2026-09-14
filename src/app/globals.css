@@ -454,3 +454,693 @@ footer a:hover {
   color: var(--ivory) !important;
 }
 
+/* ==========================================================================
+   Flagship Enterprise Waitlist Centerpiece Styles
+   ========================================================================== */
+.section_enterprise_waitlist {
+  padding: 40px 0 64px;
+  position: relative;
+}
+
+.enterprise-waitlist_card {
+  position: relative;
+  background: #0E0E10;
+  border: 1px solid rgba(171, 169, 173, 0.24);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 24px 64px -12px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.enterprise-waitlist_spotlight {
+  position: absolute;
+  top: -160px;
+  left: 15%;
+  width: 70%;
+  height: 380px;
+  background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0) 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.enterprise-waitlist_grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.95fr;
+  gap: 48px;
+  align-items: center;
+  padding: 48px 48px;
+  position: relative;
+  z-index: 1;
+}
+
+.enterprise-waitlist_content {
+  display: flex;
+  flex-direction: column;
+}
+
+.enterprise-waitlist_badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(171, 169, 173, 0.25);
+  border-radius: 9999px;
+  padding: 5px 14px;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: #E8E8ED;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+  width: fit-content;
+}
+
+.enterprise-waitlist_badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4ADE80;
+  box-shadow: 0 0 10px #4ADE80;
+  animation: waitlist-pulse 2s infinite;
+}
+
+.enterprise-waitlist_badge-title {
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.enterprise-waitlist_badge-sep {
+  opacity: 0.4;
+}
+
+.enterprise-waitlist_badge-status {
+  color: #ABA9AD;
+  font-weight: 500;
+}
+
+.enterprise-waitlist_heading {
+  color: #FFFFFF !important;
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  margin: 0 0 16px;
+  font-family: var(--font-family-base) !important;
+}
+
+.enterprise-waitlist_description {
+  color: #9D9DA3 !important;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 0 0 28px;
+  max-width: 580px;
+  font-family: var(--font-family-base) !important;
+}
+
+.enterprise-waitlist_action-wrap {
+  margin-bottom: 32px;
+}
+
+.enterprise-waitlist_form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.enterprise-waitlist_input-group {
+  display: flex;
+  gap: 10px;
+  max-width: 540px;
+  align-items: stretch;
+}
+
+.enterprise-waitlist_input-wrapper {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.enterprise-waitlist_mail-icon {
+  position: absolute;
+  left: 14px;
+  color: #828286;
+  pointer-events: none;
+}
+
+.enterprise-waitlist_input {
+  width: 100%;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(171, 169, 173, 0.28);
+  border-radius: 9px;
+  padding: 0 14px 0 42px;
+  color: #FFFFFF;
+  font-size: 0.95rem;
+  font-family: var(--font-family-base);
+  transition: all 0.2s;
+  box-sizing: border-box;
+}
+
+.enterprise-waitlist_input::placeholder {
+  color: #6B6B6F;
+}
+
+.enterprise-waitlist_input:focus {
+  border-color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.08);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1);
+}
+
+.enterprise-waitlist_submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #FAFAFA !important;
+  color: #0F0F10 !important;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0 22px;
+  height: 48px;
+  border-radius: 9px;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  font-family: var(--font-family-base);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.enterprise-waitlist_submit-btn:hover {
+  background: #FFFFFF !important;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.18);
+}
+
+.enterprise-waitlist_arrow-icon {
+  transition: transform 0.18s ease;
+}
+
+.enterprise-waitlist_submit-btn:hover .enterprise-waitlist_arrow-icon {
+  transform: translateX(3px);
+}
+
+.enterprise-waitlist_error-msg {
+  color: #F87171 !important;
+  font-size: 0.82rem;
+  margin: 4px 0 0 2px;
+}
+
+.enterprise-waitlist_loading-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(15, 15, 16, 0.25);
+  border-top-color: #0F0F10;
+  border-radius: 50%;
+  animation: waitlist-spin 0.7s linear infinite;
+}
+
+.enterprise-waitlist_success-box {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(74, 222, 128, 0.3);
+  border-radius: 12px;
+  padding: 20px 22px;
+  max-width: 540px;
+}
+
+.enterprise-waitlist_success-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.enterprise-waitlist_success-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(74, 222, 128, 0.15);
+  color: #4ADE80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.enterprise-waitlist_success-title {
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.enterprise-waitlist_success-queue {
+  color: #4ADE80;
+  font-size: 0.85rem;
+}
+
+.enterprise-waitlist_success-queue strong {
+  font-weight: 600;
+}
+
+.enterprise-waitlist_success-desc {
+  color: #9D9DA3 !important;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.enterprise-waitlist_success-desc strong {
+  color: #FFFFFF;
+}
+
+.enterprise-waitlist_demo-link {
+  color: #FAFAFA !important;
+  font-size: 0.84rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 0.2s;
+}
+
+.enterprise-waitlist_demo-link:hover {
+  opacity: 0.8;
+}
+
+.enterprise-waitlist_pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(171, 169, 173, 0.15);
+  margin-bottom: 24px;
+}
+
+.enterprise-waitlist_pillar-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.enterprise-waitlist_pillar-icon {
+  font-size: 1.15rem;
+  line-height: 1;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.enterprise-waitlist_pillar-title {
+  color: #FFFFFF !important;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin: 0 0 4px;
+  font-family: var(--font-family-base) !important;
+}
+
+.enterprise-waitlist_pillar-desc {
+  color: #828286 !important;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  margin: 0;
+  font-family: var(--font-family-base) !important;
+}
+
+.enterprise-waitlist_proof {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.enterprise-waitlist_avatar-stack {
+  display: flex;
+  align-items: center;
+}
+
+.enterprise-waitlist_avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1.5px solid #0E0E10;
+  font-size: 0.65rem;
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -6px;
+  font-weight: 600;
+}
+
+.enterprise-waitlist_avatar:first-child {
+  margin-left: 0;
+}
+
+.enterprise-waitlist_proof-text {
+  color: #828286;
+  font-size: 0.85rem;
+}
+
+.enterprise-waitlist_proof-text strong {
+  color: #D4D4D8;
+  font-weight: 500;
+}
+
+/* Right Column Visual & Telemetry */
+.enterprise-waitlist_visual {
+  position: relative;
+  width: 100%;
+}
+
+.enterprise-waitlist_image-wrapper {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(171, 169, 173, 0.22);
+  background: #000;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+
+.enterprise-waitlist_image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.enterprise-waitlist_image-wrapper:hover .enterprise-waitlist_image {
+  transform: scale(1.02);
+}
+
+.enterprise-waitlist_telemetry {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  background: rgba(15, 15, 16, 0.84);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 14px 18px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.enterprise-waitlist_telemetry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.enterprise-waitlist_telemetry-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: #FAFAFA;
+  font-weight: 500;
+  position: relative;
+}
+
+.enterprise-waitlist_status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #4ADE80;
+}
+
+.enterprise-waitlist_pulse-ring {
+  position: absolute;
+  left: -2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid #4ADE80;
+  animation: waitlist-pulse 2s infinite;
+}
+
+.enterprise-waitlist_telemetry-cohort {
+  font-size: 0.75rem;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: #ABA9AD;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.enterprise-waitlist_metric-label {
+  display: block;
+  font-size: 0.74rem;
+  color: #828286;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.enterprise-waitlist_progress-bar {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 9999px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.enterprise-waitlist_progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #6B6B6F, #FAFAFA);
+  border-radius: 9999px;
+}
+
+.enterprise-waitlist_metric-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.74rem;
+  color: #ABA9AD;
+  margin-bottom: 12px;
+}
+
+.enterprise-waitlist_metric-footer strong {
+  color: #FAFAFA;
+}
+
+.enterprise-waitlist_telemetry-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 10px;
+}
+
+.enterprise-waitlist_stat-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.enterprise-waitlist_stat-label {
+  font-size: 0.68rem;
+  color: #828286;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.enterprise-waitlist_stat-val {
+  font-size: 0.8rem;
+  color: #E4E3E5;
+  font-weight: 550;
+  margin-top: 2px;
+}
+
+@keyframes waitlist-pulse {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.4); opacity: 0.3; }
+  100% { transform: scale(0.95); opacity: 0.8; }
+}
+
+@keyframes waitlist-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media screen and (max-width: 991px) {
+  .enterprise-waitlist_grid {
+    grid-template-columns: 1fr;
+    padding: 36px 28px;
+    gap: 36px;
+  }
+}
+
+@media screen and (max-width: 680px) {
+  .enterprise-waitlist_pillars {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  
+  .enterprise-waitlist_input-group {
+    flex-direction: column;
+  }
+  
+  .enterprise-waitlist_submit-btn {
+    width: 100%;
+  }
+
+  .enterprise-waitlist_telemetry {
+    position: static;
+    margin-top: 14px;
+  }
+}
+
+/* ==========================================================================
+   Glean BFE Reference Card Style (Frosted Glass Aura & Crisp White Cards)
+   ========================================================================== */
+.homeexp_bfe-grid-gradient {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 1.75rem !important;
+  width: 100% !important;
+  max-width: 580px !important;
+  margin-left: auto !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+/* Frosted glass container with ambient blue/violet glow underneath */
+.homeexp_bfe_gradient-card-container {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.65) 0%, rgba(255, 255, 255, 0.25) 100%) !important;
+  backdrop-filter: blur(28px) !important;
+  -webkit-backdrop-filter: blur(28px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.75) !important;
+  border-radius: 20px !important;
+  padding: 10px !important;
+  box-shadow: 0 20px 48px -10px rgba(52, 60, 237, 0.22), 0 2px 10px rgba(0, 0, 0, 0.04) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.homeexp_bfe_gradient-card-container:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 24px 54px -8px rgba(52, 60, 237, 0.28), 0 4px 14px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Crisp White Inner Card */
+.homeexp_bfe_gradient-card {
+  background-color: #FFFFFF !important;
+  border-radius: 14px !important;
+  border: none !important;
+  padding: 24px 28px 24px !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0 !important;
+  position: relative !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Minimalist Icon Area at Top-Left */
+.homeexp_bfe_gradient-card .homeexp_icon-middle {
+  margin-bottom: 24px !important;
+  display: flex !important;
+  align-items: center !important;
+  color: #111111 !important;
+}
+
+.homeexp_bfe_gradient-card .homeexp_icon-middle svg {
+  width: 20px !important;
+  height: 20px !important;
+}
+
+/* Full-width Crisp Dark Hairline Rule */
+.homeexp_bfe_gradient-card-itemwrap {
+  border-top: 1px solid #18181B !important;
+  padding-top: 16px !important;
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  gap: 3.25rem !important; /* Proportional gap matching reference image */
+  width: 100% !important;
+  align-self: stretch !important;
+}
+
+/* Muted Number on Left */
+.homeexp_bfe_gradient-card-num {
+  font-family: var(--font-family-base) !important;
+  font-size: 1rem !important;
+  font-weight: 400 !important;
+  line-height: 1.25 !important;
+  color: #727272 !important;
+  flex-shrink: 0 !important;
+  min-width: 1.75rem !important;
+  margin-top: 1px !important;
+}
+
+/* Heading on Line 1 & Subtitle on Line 2 Below */
+.homeexp_bfe_gradient-card .homeexp_bfe-card-heading,
+.homeexp_bfe-card-heading.is-bfe-gradient {
+  flex: 1 1 auto !important;
+  max-width: 100% !important;
+  display: block !important;
+  font-size: 1.25rem !important;
+  font-weight: 550 !important;
+  color: #0A0A0A !important;
+  line-height: 1.25 !important;
+  letter-spacing: -0.015em !important;
+  margin: 0 !important;
+}
+
+.homeexp_bfe_gradient-card .homeexp_bfe-card-heading .is-muted,
+.homeexp_bfe_gradient-card .homeexp_bfe-card-heading.is-muted,
+.homeexp_bfe-card-heading span.is-muted {
+  display: block !important;
+  font-size: 1.05rem !important;
+  font-weight: 400 !important;
+  color: #727272 !important;
+  line-height: 1.35 !important;
+  margin-top: 4px !important;
+  letter-spacing: normal !important;
+}
+
+/* Fluid Background Ribbon Graphic Behind Cards */
+.homeexp_bfe-middle-gleem {
+  display: block !important;
+  opacity: 0.95 !important;
+  position: absolute !important;
+  right: 0% !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  height: calc(100% + 6rem) !important;
+  width: 55% !important;
+  object-fit: contain !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+}
+
+@media screen and (max-width: 767px) {
+  .homeexp_bfe-grid-gradient {
+    max-width: 100% !important;
+    gap: 1.25rem !important;
+  }
+  
+  .homeexp_bfe_gradient-card-container {
+    padding: 8px !important;
+    border-radius: 16px !important;
+  }
+
+  .homeexp_bfe_gradient-card {
+    padding: 20px 20px 20px !important;
+    border-radius: 12px !important;
+  }
+
+  .homeexp_bfe_gradient-card-itemwrap {
+    gap: 1.75rem !important;
+  }
+
+  .homeexp_bfe-middle-gleem {
+    width: 100% !important;
+    opacity: 0.6 !important;
+  }
+}
+
+
+
+
+
+
