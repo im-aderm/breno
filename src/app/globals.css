@@ -33,16 +33,20 @@ html{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans-se
   --stone-light: #E8E8ED;
   --stone-subtle: rgba(171, 169, 173, 0.25);
 
-  /* Breno Monochrome Quiet Luxury Palette */
-  --breno-cobalt: #18181B;
-  --breno-electric-blue: #27272A;
-  --breno-ice-blue: #E4E4E7;
-  --breno-deep-navy: #0F0F10;
+  /* Breno Quiet Luxury Palette with #6B6556 Accent */
+  --breno-accent: #6B6556;
+  --breno-accent-light: #8C8573;
+  --breno-accent-subtle: rgba(107, 101, 86, 0.15);
+  --breno-accent-dark: #3D3930;
+  --breno-cobalt: #6B6556;
+  --breno-electric-blue: #8C8573;
+  --breno-ice-blue: #E8E5DF;
+  --breno-deep-navy: #18181B;
 
-  /* Gradient Mix & Angles */
-  --breno-gradient-ribbon: linear-gradient(135deg, #18181B 0%, #27272A 50%, #52525B 100%);
-  --breno-gradient-depth: linear-gradient(225deg, #F4F4F5 0%, #71717A 52%, #18181B 100%);
-  --breno-gradient-glow: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, rgba(0, 0, 0, 0.04) 50%, transparent 70%);
+  /* Gradient Mix & Angles with #6B6556 Accent */
+  --breno-gradient-ribbon: linear-gradient(135deg, #6B6556 0%, #8C8573 50%, #B5AE9D 100%);
+  --breno-gradient-depth: linear-gradient(225deg, #18181B 0%, #2E2B25 50%, #6B6556 100%);
+  --breno-gradient-glow: radial-gradient(circle, rgba(107, 101, 86, 0.22) 0%, rgba(107, 101, 86, 0.06) 50%, transparent 70%);
 
   /* Typography Font Stack */
   --font-family-base: 'Satoshi', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;

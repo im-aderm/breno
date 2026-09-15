@@ -94,7 +94,7 @@ export default function Header() {
                   letterSpacing: '-0.01em',
                   transition: 'color 0.18s ease',
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = '#0F0F10')}
+                onMouseEnter={(e) => (e.currentTarget.style.color = '#6B6556')}
                 onMouseLeave={(e) => (e.currentTarget.style.color = '#4B5563')}
               >
                 {link.label}
@@ -160,9 +160,9 @@ export default function Header() {
                 textDecoration: 'none',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = '#000000';
+                e.currentTarget.style.backgroundColor = '#6B6556';
                 e.currentTarget.style.transform = 'translateY(-1px)';
-                e.currentTarget.style.boxShadow = '0 4px 16px rgba(0, 0, 0, 0.2)';
+                e.currentTarget.style.boxShadow = '0 4px 16px rgba(107, 101, 86, 0.35)';
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.backgroundColor = '#0F0F10';

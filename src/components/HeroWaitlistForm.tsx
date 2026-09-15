@@ -75,12 +75,12 @@ export default function HeroWaitlistForm() {
           border: error
             ? '1.5px solid #EF4444'
             : focused
-            ? '1.5px solid #0F0F10'
+            ? '1.5px solid #6B6556'
             : '1px solid rgba(0, 0, 0, 0.12)',
           borderRadius: '12px',
           padding: '5px 6px 5px 16px',
           boxShadow: focused
-            ? '0 0 0 3px rgba(15, 15, 16, 0.08), 0 4px 20px -2px rgba(0, 0, 0, 0.08)'
+            ? '0 0 0 3px rgba(107, 101, 86, 0.15), 0 4px 20px -2px rgba(0, 0, 0, 0.08)'
             : '0 4px 20px -2px rgba(0, 0, 0, 0.06)',
           transition: 'border-color 0.2s, box-shadow 0.2s',
         }}
@@ -90,7 +90,7 @@ export default function HeroWaitlistForm() {
           height="18"
           viewBox="0 0 24 24"
           fill="none"
-          stroke={focused ? '#0F0F10' : '#9CA3AF'}
+          stroke={focused ? '#6B6556' : '#9CA3AF'}
           strokeWidth="1.8"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -138,12 +138,12 @@ export default function HeroWaitlistForm() {
             gap: '8px',
             backgroundColor: '#0F1117',
             boxShadow: '0 2px 8px rgba(0, 0, 0, 0.12)',
-            transition: 'background-color 0.2s, box-shadow 0.2s',
+            transition: 'all 0.2s ease',
           }}
           onMouseEnter={(e) => {
             if (!loading) {
-              e.currentTarget.style.backgroundColor = '#000000';
-              e.currentTarget.style.boxShadow = '0 4px 16px rgba(0, 0, 0, 0.22)';
+              e.currentTarget.style.backgroundColor = '#6B6556';
+              e.currentTarget.style.boxShadow = '0 4px 16px rgba(107, 101, 86, 0.32)';
             }
           }}
           onMouseLeave={(e) => {
@@ -171,7 +171,7 @@ export default function HeroWaitlistForm() {
         </p>
       )}
       <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '10px' }}>
-        <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981', display: 'inline-block' }} />
+        <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#6B6556', display: 'inline-block' }} />
         <span style={{ fontSize: '12px', color: '#6B7280' }}>
           Private Alpha • Batch invitations onboarding weekly
         </span>
