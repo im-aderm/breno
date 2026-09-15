@@ -14,7 +14,7 @@ export default function Home() {
               <div className="margin-top-nav">
                 <div className="padding-section-xslarge adjusted-padding">
                   <div className="homeexp_hero-completewrapper" style={{ alignItems: 'flex-start' }}>
-                    <div className="container-xmedium" style={{ marginLeft: 0, width: '100%', maxWidth: '860px' }}>
+                    <div className="container-xmedium" style={{ marginLeft: 0, width: '100%', maxWidth: '1120px' }}>
                       <div
                         className="homeexp_hero-wrapper"
                         style={{
@@ -22,6 +22,7 @@ export default function Home() {
                           textAlign: 'left',
                           marginLeft: 0,
                           width: '100%',
+                          maxWidth: '1080px',
                         }}
                       >
                         <div
