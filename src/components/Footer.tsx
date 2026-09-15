@@ -22,7 +22,7 @@ export default function Footer() {
         <div
           className="container-large"
           style={{
-            maxWidth: '1280px',
+            maxWidth: '86rem',
             margin: '0 auto',
             position: 'relative',
             borderLeft: '1px solid rgba(255, 255, 255, 0.08)',
@@ -131,7 +131,12 @@ export default function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a href="#waitlist" style={{ color: '#60A5FA', textDecoration: 'none', fontWeight: 500 }}>
+                  <a href="#faq" style={{ color: '#9CA3AF', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = '#9CA3AF')}>
+                    FAQ
+                  </a>
+                </li>
+                <li>
+                  <a href="#waitlist" style={{ color: '#F4F4F5', textDecoration: 'none', fontWeight: 600 }}>
                     Join Waitlist →
                   </a>
                 </li>
@@ -309,6 +314,92 @@ export default function Footer() {
               +
             </span>
           </div>
+        </div>
+      </div>
+
+      {/* ── Majestic Full-Width Breno Display with Bottom-Right Light Gradient ── */}
+      <div
+        style={{
+          width: '100%',
+          position: 'relative',
+          overflow: 'hidden',
+          marginTop: '32px',
+          paddingTop: '32px',
+          paddingBottom: '0',
+          background: 'radial-gradient(ellipse 75% 100% at 100% 100%, rgba(255, 255, 255, 0.16) 0%, rgba(220, 220, 230, 0.05) 40%, transparent 72%)',
+        }}
+      >
+        {/* Architectural 3D Sculpture Silhouette from Reference Image */}
+        <img
+          src="/images/cta.png"
+          alt=""
+          aria-hidden="true"
+          style={{
+            position: 'absolute',
+            right: '-2%',
+            bottom: '-12%',
+            width: '50%',
+            maxWidth: '720px',
+            height: 'auto',
+            objectFit: 'contain',
+            objectPosition: 'right bottom',
+            opacity: 0.28,
+            mixBlendMode: 'screen',
+            pointerEvents: 'none',
+            userSelect: 'none',
+            filter: 'contrast(1.2) brightness(0.92)',
+          }}
+        />
+
+        {/* Ambient bottom-right specular light beam */}
+        <div
+          aria-hidden="true"
+          style={{
+            position: 'absolute',
+            right: 0,
+            bottom: 0,
+            width: '400px',
+            height: '400px',
+            borderRadius: '50%',
+            background: 'radial-gradient(circle at 100% 100%, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.04) 50%, transparent 80%)',
+            pointerEvents: 'none',
+          }}
+        />
+
+        {/* Massive Full-Width Breno Wordmark */}
+        <div
+          style={{
+            position: 'relative',
+            zIndex: 2,
+            width: '100%',
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'flex-end',
+            overflow: 'hidden',
+            lineHeight: 0.78,
+          }}
+        >
+          <span
+            style={{
+              fontSize: 'clamp(5.5rem, 21vw, 20rem)',
+              fontWeight: 900,
+              letterSpacing: '-0.05em',
+              lineHeight: 0.78,
+              margin: '0',
+              textAlign: 'center',
+              whiteSpace: 'nowrap',
+              userSelect: 'none',
+              pointerEvents: 'none',
+              background: 'linear-gradient(180deg, rgba(255, 255, 255, 0.38) 0%, rgba(255, 255, 255, 0.14) 65%, rgba(255, 255, 255, 0.02) 100%)',
+              WebkitBackgroundClip: 'text',
+              WebkitTextFillColor: 'transparent',
+              fontFamily: 'var(--font-family-base)',
+              display: 'block',
+              transform: 'translateY(6%)',
+            }}
+          >
+            Breno
+          </span>
         </div>
       </div>
     </footer>

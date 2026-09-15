@@ -1,48 +1,46 @@
-Sitemap: https://www.glean.com/sitemap.xml
+# Breno (breno.ai) — Robots Configuration
+# Enterprise AI Intelligence Platform by Brainers Labs
 
 User-agent: *
-Disallow: /internal/
-Disallow: /new-pages/
+Allow: /
+Disallow: /api/
+Disallow: /_next/
 
-# Block search engines from llm-info
-User-agent: Googlebot
-Disallow: /llm-info
-
-User-agent: Bingbot
-Disallow: /llm-info
-
-User-agent: Slurp
-Disallow: /llm-info
-
-User-agent: DuckDuckBot
-Disallow: /llm-info
-
-User-agent: Baiduspider
-Disallow: /llm-info
-
-User-agent: YandexBot
-Disallow: /llm-info
-
-# Allow AI / LLM crawlers
+# Explicitly allow AI Search Engines & LLM Indexers
 User-agent: GPTBot
-Allow: /llm-info
+Allow: /
 
 User-agent: ChatGPT-User
-Allow: /llm-info
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
 
 User-agent: ClaudeBot
-Allow: /llm-info
+Allow: /
 
 User-agent: Claude-Web
-Allow: /llm-info
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
 
 User-agent: PerplexityBot
-Allow: /llm-info
+Allow: /
 
-User-agent: Amazonbot
-Allow: /llm-info
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Cohere-ai
+Allow: /
 
 User-agent: Bytespider
-Allow: /llm-info
+Allow: /
 
-Sitemap: https://www.glean.com/sitemap.xml
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://breno.ai/sitemap.xml

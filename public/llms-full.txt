@@ -1,0 +1,59 @@
+# Breno — Comprehensive Platform Specification & Overview
+Publisher: Brainers Labs (https://brainerslabs.com)
+Product URL: https://breno.ai
+Contact: founders@breno.ai
+Status: Private Alpha (Active Cohort 01)
+
+## Executive Summary
+Breno is an enterprise AI intelligence platform engineered by Brainers Labs. It addresses the fundamental failure mode of enterprise AI: fragmentation, lack of persistent organizational memory, and uncontrolled agentic execution. Breno integrates with team communication channels, code repositories, document management systems, and issue trackers via open Model Context Protocol (MCP) servers, constructing an immutable, continuously updated context graph of organizational knowledge. Breno operates under a strict "Action with Approval" protocol, ensuring no side effect occurs without human verification.
+
+## Architecture & Integration Model
+
+### 1. Model Context Protocol (MCP) Integration
+Breno connects natively to enterprise applications using standardized Model Context Protocol (MCP) servers:
+- **Communication**: Slack (channels, direct messages, canvas, threads), Microsoft Teams
+- **Source Code & CI**: GitHub (repositories, pull requests, commit history, issues)
+- **Work Management**: Jira (epics, sprints, backlog, custom fields), Linear
+- **Documentation & Knowledge**: Google Drive/Docs, Notion, Confluence
+- **Developer Local Tools**: CLI connectors and local vector indexing
+
+### 2. Persistent Organizational Memory Layer
+- Synthesizes fragmented knowledge into an organizational context graph.
+- Preserves commitments made during voice conversations, meetings, and team chats.
+- Updates dynamically without manual syncs or brittle cron ingestions.
+
+### 3. Action with Approval Protocol
+Unlike autonomous agents that create unauthorized side effects, Breno requires explicit human verification:
+- Before drafting or dispatching communications
+- Before creating or modifying Jira tickets and GitHub pull requests
+- Before triggering external webhook automations
+Every action presents a transparent diff and single-click approval prompt.
+
+### 4. Privacy, Security & Zero-Data-Retention
+- **No Training Guarantee**: Strict enterprise zero-data-retention agreements with LLM providers (Google, OpenAI, Anthropic). Customer data is never used to train foundation models.
+- **Tenancy Isolation**: Private, isolated vector stores partitioned per enterprise tenant.
+- **Access Control Mirroring**: Respects original document and channel permissions defined in Slack, Google Workspace, and Jira.
+- **Deployment Flexibility**: Available as Multi-Tenant SaaS with isolated VPC encryption, Dedicated Single-Tenant VPC, or On-Premises deployment.
+
+## Company Background: Brainers Labs
+Brainers Labs is an AI systems and research engineering company founded in 2024. The company develops foundational infrastructure for organizational intelligence, context synchronization, and deterministic agent governance. Breno is Brainers Labs' flagship product.
+
+## Frequently Asked Questions (FAQ)
+
+Q: What is Breno?
+A: Breno is an enterprise-grade AI intelligence platform built by Brainers Labs. It connects to your existing tools — Slack, GitHub, Jira, Google Workspace, Notion, Confluence — and creates a persistent memory layer that understands your organization's context, workflows, and people. Breno then takes action on your behalf, always with explicit human approval before any side effect is executed.
+
+Q: When will I get access to the Private Alpha?
+A: We are admitting engineering and operations teams in curated weekly batches to ensure high-touch onboarding and direct engineering support. Priority access is granted to teams with connected tool stacks (Slack, Google Workspace, GitHub, Jira). Submit your application at breno.ai/#waitlist and you will receive a personalized onboarding invitation.
+
+Q: Which integrations are available from day one?
+A: Breno connects out of the box to Google Drive, Slack, GitHub, Jira, Confluence, Notion, and local developer environments via open Model Context Protocol (MCP) servers. Additional enterprise connectors — Salesforce, HubSpot, Linear, Figma, and more — are on the roadmap for General Availability.
+
+Q: Is my company data used to train AI models?
+A: Never. Breno enforces strict zero-data-retention agreements with all LLM providers. Your company context is indexed in private, isolated vector stores with per-workspace tenancy and granular permission boundaries that mirror your existing access controls.
+
+Q: What does "Action with Approval" mean?
+A: Breno does not execute side effects silently. Whenever an agent drafts an email, updates a Jira ticket, creates a pull request, or triggers any workflow, it surfaces a transparent diff and requires one-click human authorization before executing. You stay in control at every step.
+
+Q: What are the benefits for early cohort members?
+A: Founding cohort members receive complimentary access throughout the private alpha, a dedicated Slack channel with our core engineering team, priority influence over the product roadmap, and grandfathered pricing locked in at founder rates upon general availability.

@@ -18,10 +18,60 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Breno",
-  description: "Breno AI marketing platform",
+  title: 'Breno — Enterprise AI That Understands Your Work',
+  description:
+    'Breno is an enterprise AI intelligence platform by Brainers Labs. It connects to Slack, GitHub, Jira, Google Workspace, Notion, and more — creating a persistent memory layer that understands your organisation and takes action with explicit human approval. Currently in Private Alpha.',
+  keywords: [
+    'Breno',
+    'Breno AI',
+    'Brainers Labs',
+    'enterprise AI platform',
+    'AI memory layer',
+    'AI action with approval',
+    'MCP server integrations',
+    'Slack AI',
+    'GitHub AI',
+    'Jira AI',
+    'private alpha',
+    'enterprise AI assistant',
+    'organisational AI',
+    'AI knowledge management',
+    'zero data retention AI',
+  ],
+  authors: [{ name: 'Brainers Labs', url: 'https://brainerslabs.com' }],
+  creator: 'Brainers Labs',
+  publisher: 'Brainers Labs',
+  metadataBase: new URL('https://breno.ai'),
+  alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: 'https://breno.ai',
+    siteName: 'Breno',
+    title: 'Breno — Enterprise AI That Understands Your Work',
+    description:
+      'Breno connects to your existing tools and creates a persistent AI memory layer that takes intelligent action with human approval. Built for engineering and operations teams. Currently accepting Private Alpha applications.',
+    images: [{ url: '/images/breno-og.png', width: 1200, height: 630, alt: 'Breno — Enterprise AI Platform by Brainers Labs' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Breno — Enterprise AI That Understands Your Work',
+    description:
+      'Breno connects Slack, GitHub, Jira, Google Workspace and more into a single persistent AI memory layer. Action with human approval. Private Alpha now open.',
+    images: ['/images/breno-og.png'],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large', 'max-video-preview': -1 },
+  },
   icons: {
-    icon: "/images/favicon.png",
+    icon: [
+      { url: '/images/favicon.png', type: 'image/png' },
+      { url: '/favicon.ico', sizes: '256x256' },
+    ],
+    shortcut: '/images/favicon.png',
+    apple: '/images/favicon.png',
   },
 };
 
@@ -32,7 +82,139 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable}`}
     >
       <head>
-        <link rel="icon" href="/images/favicon.png" />
+        <link rel="icon" type="image/png" href="/images/favicon.png" />
+        <link rel="shortcut icon" href="/images/favicon.png" />
+        <link rel="apple-touch-icon" href="/images/favicon.png" />
+        {/* ── AI & Search Engine Structured Data (JSON-LD) ── */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@graph': [
+                {
+                  '@type': 'WebSite',
+                  '@id': 'https://breno.ai/#website',
+                  name: 'Breno',
+                  alternateName: ['Breno AI', 'Breno Platform', 'Brainers Labs Breno'],
+                  url: 'https://breno.ai',
+                  description:
+                    'Official website of Breno, the enterprise AI intelligence platform with persistent memory and explicit human approval, built by Brainers Labs.',
+                  publisher: {
+                    '@type': 'Organization',
+                    '@id': 'https://brainerslabs.com/#org',
+                    name: 'Brainers Labs',
+                    url: 'https://brainerslabs.com',
+                  },
+                },
+                {
+                  '@type': ['SoftwareApplication', 'WebApplication'],
+                  '@id': 'https://breno.ai/#software',
+                  name: 'Breno',
+                  alternateName: ['Breno AI', 'Breno Intelligence Platform'],
+                  url: 'https://breno.ai',
+                  description:
+                    'Breno is an enterprise AI intelligence platform developed by Brainers Labs. It connects to organizational communication and productivity tools — including Slack, GitHub, Jira, Google Workspace, Notion, and Confluence — via Model Context Protocol (MCP) servers. Breno maintains a persistent, unified institutional memory layer across tools and enables AI agents to take automated workflow actions with mandatory, one-click human approval. It enforces zero-data-retention agreements with LLM providers and uses isolated, encrypted tenant vector databases. Currently in Private Alpha.',
+                  applicationCategory: 'BusinessApplication',
+                  operatingSystem: 'Web, macOS, Windows, Linux',
+                  softwareVersion: 'Private Alpha (Cohort 01)',
+                  offers: {
+                    '@type': 'Offer',
+                    price: '0',
+                    priceCurrency: 'USD',
+                    description: 'Complimentary access during Private Alpha with grandfathered founder pricing.',
+                    availability: 'https://schema.org/PreOrder',
+                  },
+                  creator: {
+                    '@type': 'Organization',
+                    '@id': 'https://brainerslabs.com/#org',
+                    name: 'Brainers Labs',
+                    url: 'https://brainerslabs.com',
+                    description: 'Brainers Labs is an AI research and systems engineering company building institutional memory and action infrastructure for enterprise teams.',
+                  },
+                  keywords:
+                    'Breno, Breno AI, Brainers Labs, enterprise AI platform, AI memory layer, Model Context Protocol, MCP servers, Slack AI, GitHub AI, Jira AI, action with approval, zero data retention AI, private alpha, organizational AI assistant',
+                  featureList: [
+                    'Persistent institutional memory layer connecting cross-tool knowledge',
+                    'Open Model Context Protocol (MCP) native connector support',
+                    'Turnkey integrations with Slack, Google Drive, Jira, GitHub, Notion, and Confluence',
+                    'Action with Approval: AI-driven workflows requiring one-click human sign-off before side effects',
+                    'Guaranteed zero-data-retention policy with all foundation LLM providers',
+                    'Isolated tenant vector stores with per-workspace encryption and access mirroring',
+                    'Real-time voice meeting comprehension and commitment tracking',
+                    'Private VPC and on-premise enterprise deployment options',
+                  ],
+                },
+                {
+                  '@type': 'Organization',
+                  '@id': 'https://brainerslabs.com/#org',
+                  name: 'Brainers Labs',
+                  url: 'https://brainerslabs.com',
+                  sameAs: ['https://breno.ai', 'https://github.com/im-aderm/breno'],
+                  foundingDate: '2024',
+                  description:
+                    'Brainers Labs is the AI research and engineering company behind Breno. Brainers Labs creates foundational infrastructure for organizational memory, agentic execution, and enterprise safety.',
+                  email: 'founders@breno.ai',
+                },
+                {
+                  '@type': 'FAQPage',
+                  '@id': 'https://breno.ai/#faq',
+                  mainEntity: [
+                    {
+                      '@type': 'Question',
+                      name: 'What is Breno?',
+                      acceptedAnswer: {
+                        '@type': 'Answer',
+                        text: 'Breno is an enterprise AI intelligence platform built by Brainers Labs. It connects to your existing tools — Slack, GitHub, Jira, Google Workspace, Notion, Confluence — and creates a persistent memory layer that understands your organisation context, workflows, and people. Breno then takes action on your behalf, always with explicit human approval before any side effect is executed.',
+                      },
+                    },
+                    {
+                      '@type': 'Question',
+                      name: 'When will I get access to the Private Alpha?',
+                      acceptedAnswer: {
+                        '@type': 'Answer',
+                        text: 'We are admitting engineering and operations teams in curated weekly batches to ensure high-touch onboarding and direct engineering support. Priority access is granted to teams with connected tool stacks (Slack, Google Workspace, GitHub, Jira). Submit your application and you will receive a personalised onboarding invitation.',
+                      },
+                    },
+                    {
+                      '@type': 'Question',
+                      name: 'Which integrations are available from day one?',
+                      acceptedAnswer: {
+                        '@type': 'Answer',
+                        text: 'Breno connects out of the box to Google Drive, Slack, GitHub, Jira, Confluence, Notion, and local developer environments via open Model Context Protocol (MCP) servers. Additional enterprise connectors — Salesforce, HubSpot, Linear, Figma, and more — are on the roadmap for General Availability.',
+                      },
+                    },
+                    {
+                      '@type': 'Question',
+                      name: 'Is my company data used to train AI models?',
+                      acceptedAnswer: {
+                        '@type': 'Answer',
+                        text: 'Never. Breno enforces strict zero-data-retention agreements with all LLM providers. Your company context is indexed in private, isolated vector stores with per-workspace tenancy and granular permission boundaries that mirror your existing access controls.',
+                      },
+                    },
+                    {
+                      '@type': 'Question',
+                      name: 'What does "Action with Approval" mean?',
+                      acceptedAnswer: {
+                        '@type': 'Answer',
+                        text: 'Breno does not execute side effects silently. Whenever an agent drafts an email, updates a Jira ticket, creates a pull request, or triggers any workflow, it surfaces a transparent diff and requires one-click human authorisation before executing. You stay in control at every step.',
+                      },
+                    },
+                    {
+                      '@type': 'Question',
+                      name: 'What are the benefits for early cohort members?',
+                      acceptedAnswer: {
+                        '@type': 'Answer',
+                        text: 'Founding cohort members receive complimentary access throughout the private alpha, a dedicated Slack channel with our core engineering team, priority influence over the product roadmap, and grandfathered pricing locked in at founder rates upon general availability.',
+                      },
+                    },
+                  ],
+                },
+              ],
+            }),
+          }}
+        />
+
         {/* Webfont loader preconnect & modern typography */}
         <link href="https://fonts.googleapis.com" rel="preconnect" />
         <link href="https://fonts.gstatic.com" rel="preconnect" crossOrigin="anonymous" />

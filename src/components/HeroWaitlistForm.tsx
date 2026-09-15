@@ -8,6 +8,7 @@ export default function HeroWaitlistForm() {
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
   const [position, setPosition] = useState<number | null>(null);
+  const [focused, setFocused] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -71,10 +72,16 @@ export default function HeroWaitlistForm() {
           display: 'flex',
           alignItems: 'center',
           background: '#ffffff',
-          border: error ? '1.5px solid #EF4444' : '1px solid rgba(0, 0, 0, 0.12)',
+          border: error
+            ? '1.5px solid #EF4444'
+            : focused
+            ? '1.5px solid #0F0F10'
+            : '1px solid rgba(0, 0, 0, 0.12)',
           borderRadius: '12px',
           padding: '5px 6px 5px 16px',
-          boxShadow: '0 4px 20px -2px rgba(0, 0, 0, 0.06)',
+          boxShadow: focused
+            ? '0 0 0 3px rgba(15, 15, 16, 0.08), 0 4px 20px -2px rgba(0, 0, 0, 0.08)'
+            : '0 4px 20px -2px rgba(0, 0, 0, 0.06)',
           transition: 'border-color 0.2s, box-shadow 0.2s',
         }}
       >
@@ -83,11 +90,11 @@ export default function HeroWaitlistForm() {
           height="18"
           viewBox="0 0 24 24"
           fill="none"
-          stroke="#9CA3AF"
+          stroke={focused ? '#0F0F10' : '#9CA3AF'}
           strokeWidth="1.8"
           strokeLinecap="round"
           strokeLinejoin="round"
-          style={{ marginRight: '10px', flexShrink: 0 }}
+          style={{ marginRight: '10px', flexShrink: 0, transition: 'stroke 0.2s' }}
         >
           <rect width="20" height="16" x="2" y="4" rx="2" />
           <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
@@ -99,6 +106,8 @@ export default function HeroWaitlistForm() {
             setEmail(e.target.value);
             if (error) setError('');
           }}
+          onFocus={() => setFocused(true)}
+          onBlur={() => setFocused(false)}
           placeholder="Enter your work email..."
           required
           disabled={loading}
@@ -128,6 +137,20 @@ export default function HeroWaitlistForm() {
             alignItems: 'center',
             gap: '8px',
             backgroundColor: '#0F1117',
+            boxShadow: '0 2px 8px rgba(0, 0, 0, 0.12)',
+            transition: 'background-color 0.2s, box-shadow 0.2s',
+          }}
+          onMouseEnter={(e) => {
+            if (!loading) {
+              e.currentTarget.style.backgroundColor = '#000000';
+              e.currentTarget.style.boxShadow = '0 4px 16px rgba(0, 0, 0, 0.22)';
+            }
+          }}
+          onMouseLeave={(e) => {
+            if (!loading) {
+              e.currentTarget.style.backgroundColor = '#0F1117';
+              e.currentTarget.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.12)';
+            }
           }}
         >
           {loading ? (

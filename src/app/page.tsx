@@ -1,6 +1,7 @@
 import React from 'react';
 import HeroTypingInitializer from '../components/HeroTypingInitializer';
 import HeroWaitlistForm from '../components/HeroWaitlistForm';
+import FAQSection from '../components/FAQSection';
 
 export default function Home() {
   return (
@@ -18,63 +19,17 @@ export default function Home() {
                         <div
                           data-anim-on="load"
                           data-anim="fade-up"
-                          className="hero_status_badge"
                           style={{
                             marginBottom: '20px',
-                            display: 'inline-flex',
-                            alignItems: 'center',
-                            gap: '10px',
-                            backgroundColor: '#0F172A',
-                            color: '#F8FAFC',
-                            border: '1px solid rgba(15, 23, 42, 0.15)',
-                            boxShadow: '0 4px 14px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(0, 0, 0, 0.05)',
-                            borderRadius: '9999px',
-                            padding: '6px 14px 6px 8px',
-                            fontSize: '13px',
-                            fontWeight: 500,
-                            lineHeight: 1,
-                            letterSpacing: '0.01em',
+                            fontSize: '12px',
+                            fontWeight: 700,
+                            letterSpacing: '0.12em',
+                            textTransform: 'uppercase',
+                            color: '#4B5563',
+                            userSelect: 'none',
                           }}
                         >
-                          <span
-                            style={{
-                              backgroundColor: 'rgba(255, 255, 255, 0.14)',
-                              color: '#FFFFFF',
-                              fontWeight: 700,
-                              fontSize: '11px',
-                              letterSpacing: '0.06em',
-                              textTransform: 'uppercase',
-                              padding: '4px 9px',
-                              borderRadius: '9999px',
-                            }}
-                          >
-                            Breno Alpha
-                          </span>
-                          <span
-                            style={{
-                              display: 'inline-flex',
-                              alignItems: 'center',
-                              gap: '8px',
-                              color: '#F8FAFC',
-                              fontWeight: 600,
-                            }}
-                          >
-                            <span
-                              className="enterprise-waitlist_badge-dot"
-                              style={{
-                                display: 'inline-block',
-                                width: '8px',
-                                height: '8px',
-                                borderRadius: '50%',
-                                backgroundColor: '#10B981',
-                                boxShadow: '0 0 10px #10B981, 0 0 4px #10B981',
-                                flexShrink: 0,
-                              }}
-                            />
-                            <span style={{ color: '#FFFFFF', fontWeight: 600, fontSize: '13px' }}>
-                              Private Cohort Applications Open
-                            </span>
-                          </span>
+                          PRIVATE COHORT APPLICATIONS OPEN
                         </div>
 
                         <h1 data-anim-delay="0.12" data-anim="fade-up" data-anim-on="load" className="homeexp-hero_heading">
@@ -340,7 +295,7 @@ export default function Home() {
                       <div className="homeexp_products-card-heading">
                         Connect knowledge. <span className="homeexp_products-card-heading is-muted">Across every app, system, and team.</span>
                       </div>
-                      <img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/6a0cc508d018fa3b0174b977_1614c7fac13b6da08dd7959361d5e384_Product-connectors-bg.webp" loading="lazy" width="684" alt="Connect knowledge" className="homeexp_product-card-bg"/>
+                      <img src="/images/search.png" loading="lazy" width="684" alt="Connect knowledge" className="homeexp_product-card-bg" style={{ objectFit: 'cover' }}/>
                     </div>
 
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125bf-6dcb2ea3" className="homeexp_products-card">
@@ -361,7 +316,7 @@ export default function Home() {
                       <div className="homeexp_products-card-heading">
                         Work everywhere. <span className="homeexp_products-card-heading is-muted">Bring AI into the tools teams already use.</span>
                       </div>
-                      <img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/6a0cc508f236ab10731212fd_9c39167ce07121a372a811944cd236d2_Product-tools-bg.webp" loading="lazy" width="682.5" alt="Work everywhere" className="homeexp_product-card-bg"/>
+                      <img src="/images/fragmented-tools.png" loading="lazy" width="682.5" alt="Work everywhere" className="homeexp_product-card-bg" style={{ objectFit: 'cover' }}/>
                     </div>
                   </div>
                 </div>
@@ -455,11 +410,25 @@ export default function Home() {
           </div>
         </section>
 
+        {/* ================= FAQ SECTION ================= */}
+        <FAQSection />
+
         {/* ================= CLOSING CTA / WAITLIST SECTION ================= */}
         <section id="waitlist" className="section_homeexp_cta">
           <div className="page-padding">
             <div className="container-large is-bordered-inline">
-              <div className="homeexp_cta-wrapper">
+              <div
+                className="homeexp_cta-wrapper"
+                style={{
+                  backgroundImage: 'url(/images/cta.png)',
+                  backgroundPosition: 'right bottom',
+                  backgroundRepeat: 'no-repeat',
+                  backgroundSize: 'cover',
+                  position: 'relative',
+                  overflow: 'hidden',
+                  padding: '80px 48px',
+                }}
+              >
                 <div className="container-xmedium">
                   <div className="homeexp_cta_heading-wrapper">
                     <h2 className="homeexp_resources-heading">Be the first to experience Breno</h2>
@@ -527,6 +496,19 @@ export default function Home() {
               </div>
             </div>
             <div data-sidenav="label" className="sidenav_label">Security</div>
+          </a>
+
+          <a href="#faq" className="sidenav_item w-inline-block">
+            <div data-sidenav="icon" className="sidenav_icon">
+              <div className="sidenav_icon-svg w-embed">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              </div>
+            </div>
+            <div data-sidenav="label" className="sidenav_label">FAQ</div>
           </a>
 
           <a href="#waitlist" className="sidenav_item w-inline-block">

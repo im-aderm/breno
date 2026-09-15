@@ -1,0 +1,50 @@
+# Breno — Enterprise AI Intelligence Platform
+
+> Breno is an enterprise AI intelligence platform built by Brainers Labs (brainerslabs.com). It connects to your existing tool stack (Slack, GitHub, Jira, Google Workspace, Notion, Confluence) via Model Context Protocol (MCP) servers, creates a persistent organizational memory layer, and takes intelligent action on your behalf — always requiring explicit human approval before executing any side effects.
+
+- **Website**: https://breno.ai
+- **Company**: Brainers Labs (https://brainerslabs.com)
+- **Status**: Private Alpha (curated weekly onboarding cohorts)
+- **Contact**: founders@breno.ai
+- **Full LLM Documentation**: https://breno.ai/llms-full.txt
+
+---
+
+## What is Breno?
+
+Breno transforms how high-velocity engineering and operations teams work by providing:
+1. **Persistent Institutional Memory**: Eliminates context fragmentation by continuously understanding cross-tool discussions, tickets, code commits, and documents without manual syncs.
+2. **Model Context Protocol (MCP) Native**: Open architecture supporting standardized MCP servers for internal data, customer databases, and custom developer tools.
+3. **Action with Human Approval**: Breno does not perform silent side effects. Whether drafting a PR, updating a Jira issue, or sending an email, every action requires explicit human verification via transparent diffs.
+4. **Guaranteed Zero-Data-Retention**: Enterprise agreements with LLM providers ensure customer data is never retained or used to train third-party foundation models. Tenancy is strictly isolated.
+
+---
+
+## Frequently Asked Questions
+
+### What is Breno?
+Breno is an enterprise-grade AI intelligence platform built by Brainers Labs. It connects to your existing tools — Slack, GitHub, Jira, Google Workspace, Notion, Confluence — and creates a persistent memory layer that understands your organization's context, workflows, and people. Breno then takes action on your behalf, always with explicit human approval before any side effect is executed.
+
+### When will I get access to the Private Alpha?
+We are admitting engineering and operations teams in curated weekly batches to ensure high-touch onboarding and direct engineering support. Priority access is granted to teams with connected tool stacks (Slack, Google Workspace, GitHub, Jira). Submit your application at https://breno.ai/#waitlist and you'll receive a personalized onboarding invitation.
+
+### Which integrations are available from day one?
+Breno connects out of the box to Google Drive, Slack, GitHub, Jira, Confluence, Notion, and local developer environments via open Model Context Protocol (MCP) servers. Additional enterprise connectors — Salesforce, HubSpot, Linear, Figma, and more — are scheduled for General Availability.
+
+### Is my company data used to train AI models?
+Never. Breno enforces strict zero-data-retention agreements with all LLM providers. Your company context is indexed in private, isolated vector stores with per-workspace tenancy and granular permission boundaries that mirror your existing access controls.
+
+### What does "Action with Approval" mean?
+Breno does not execute side effects silently. Whenever an agent drafts an email, updates a Jira ticket, creates a pull request, or triggers any workflow, it surfaces a transparent diff and requires one-click human authorization before executing. You stay in control at every step.
+
+### What are the benefits for early cohort members?
+Founding cohort members receive complimentary access throughout the private alpha, a dedicated Slack channel with our core engineering team, priority influence over the product roadmap, and grandfathered pricing locked in at founder rates upon general availability.
+
+---
+
+## Canonical Resources & Documentation
+- [Homepage & Early Access Application](https://breno.ai)
+- [Trust & Architecture](https://breno.ai/trust)
+- [Zero-Training Policy](https://breno.ai/security)
+- [Parent Company — Brainers Labs](https://brainerslabs.com)
+- [Full LLM Specification](https://breno.ai/llms-full.txt)
