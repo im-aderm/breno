@@ -13,7 +13,7 @@ export default function Footer() {
       style={{
         backgroundColor: '#0F0F10',
         color: '#9CA3AF',
-        padding: '0 0 140px 0',
+        padding: 0,
         position: 'relative',
         overflow: 'hidden',
       }}
@@ -314,62 +314,65 @@ export default function Footer() {
               +
             </span>
           </div>
-            {/* ── Ambient Bottom-Right Light Gradient Within Footer ── */}
-            <div
-              aria-hidden="true"
-              style={{
-                position: 'absolute',
-                right: 0,
-                bottom: 0,
-                width: '500px',
-                height: '400px',
-                maxWidth: '80%',
-                background: 'radial-gradient(circle at 100% 100%, rgba(107, 101, 86, 0.45) 0%, rgba(107, 101, 86, 0.12) 42%, transparent 75%)',
-                pointerEvents: 'none',
-                zIndex: 0,
-              }}
-            />
-
-            {/* ── Footer Logo Shadow Watermark with Grey Gradient ── */}
-            <div
-              aria-hidden="true"
-              style={{
-                position: 'absolute',
-                bottom: 0,
-                left: 0,
-                right: 0,
-                width: '100%',
-                display: 'flex',
-                justifyContent: 'center',
-                alignItems: 'flex-end',
-                pointerEvents: 'none',
-                userSelect: 'none',
-                zIndex: 0,
-                overflow: 'hidden',
-                padding: '0 16px',
-              }}
-            >
-              <img
-                src="/images/footer-logo.png"
-                alt=""
-                style={{
-                  width: '100%',
-                  maxWidth: '100%',
-                  height: 'auto',
-                  maxHeight: '220px',
-                  objectFit: 'contain',
-                  objectPosition: 'bottom center',
-                  mixBlendMode: 'screen',
-                  opacity: 0.14,
-                  filter: 'grayscale(100%) contrast(1.1) brightness(0.85)',
-                  maskImage: 'linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.35) 65%, rgba(0, 0, 0, 0.05) 100%)',
-                  WebkitMaskImage: 'linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.35) 65%, rgba(0, 0, 0, 0.05) 100%)',
-                  transform: 'translateY(8%)',
-                }}
-              />
-            </div>
-          </div>
         </div>
+      </div>
+
+      {/* ── Native Section Ambient Gradient (Blends Entire Footer Section) ── */}
+      <div
+        aria-hidden="true"
+        style={{
+          position: 'absolute',
+          left: 0,
+          right: 0,
+          bottom: 0,
+          width: '100%',
+          height: '100%',
+          background: 'radial-gradient(ellipse 90% 60% at 50% 100%, rgba(107, 101, 86, 0.22) 0%, rgba(107, 101, 86, 0.06) 45%, transparent 75%)',
+          pointerEvents: 'none',
+          zIndex: 0,
+        }}
+      />
+
+      {/* ── Full-Width Footer Logo Shadow Watermark (Touching Bottom, Aspect-Ratio Preserved) ── */}
+      <div
+        aria-hidden="true"
+        style={{
+          position: 'absolute',
+          bottom: 0,
+          left: 0,
+          right: 0,
+          width: '100%',
+          display: 'flex',
+          justifyContent: 'center',
+          alignItems: 'flex-end',
+          pointerEvents: 'none',
+          userSelect: 'none',
+          zIndex: 1,
+          overflow: 'hidden',
+          lineHeight: 0,
+          margin: 0,
+          padding: 0,
+        }}
+      >
+        <img
+          src="/images/footer-logo-watermark.png"
+          alt=""
+          style={{
+            width: '100%',
+            height: 'auto',
+            display: 'block',
+            margin: 0,
+            padding: 0,
+            verticalAlign: 'bottom',
+            objectFit: 'contain',
+            objectPosition: 'bottom center',
+            opacity: 0.16,
+            filter: 'grayscale(100%) contrast(1.1) brightness(0.9)',
+            maskImage: 'linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.2) 30%, rgba(0, 0, 0, 0.6) 70%, rgba(0, 0, 0, 0.95) 100%)',
+            WebkitMaskImage: 'linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.2) 30%, rgba(0, 0, 0, 0.6) 70%, rgba(0, 0, 0, 0.95) 100%)',
+          }}
+        />
+      </div>
     </footer>
   );
 }
