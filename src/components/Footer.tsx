@@ -13,12 +13,12 @@ export default function Footer() {
       style={{
         backgroundColor: '#0F0F10',
         color: '#9CA3AF',
-        padding: '0 0 60px 0',
+        padding: '0 0 140px 0',
         position: 'relative',
         overflow: 'hidden',
       }}
     >
-      <div className="page-padding">
+      <div className="page-padding" style={{ position: 'relative', zIndex: 2 }}>
         <div
           className="container-large"
           style={{
@@ -136,7 +136,7 @@ export default function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a href="#waitlist" style={{ color: '#F4F4F5', textDecoration: 'none', fontWeight: 600 }}>
+                  <a href="#waitlist" style={{ color: '#6B6556', textDecoration: 'none', fontWeight: 600 }}>
                     Join Waitlist →
                   </a>
                 </li>
@@ -317,90 +317,71 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* ── Majestic Full-Width Breno Display with Bottom-Right Light Gradient ── */}
+      {/* ── Ambient Bottom-Right Light Gradient ── */}
       <div
+        aria-hidden="true"
         style={{
+          position: 'absolute',
+          right: 0,
+          bottom: 0,
+          width: '750px',
+          height: '550px',
+          maxWidth: '85vw',
+          maxHeight: '85vw',
+          background: 'radial-gradient(circle at 100% 100%, rgba(107, 101, 86, 0.42) 0%, rgba(107, 101, 86, 0.12) 42%, transparent 75%)',
+          pointerEvents: 'none',
+          zIndex: 0,
+        }}
+      />
+
+      {/* ── True Edge-to-Edge Stretched Shadow Breno Watermark Overlapping Footer Content ── */}
+      <div
+        aria-hidden="true"
+        style={{
+          position: 'absolute',
+          bottom: 0,
+          left: 0,
+          right: 0,
           width: '100%',
-          position: 'relative',
+          height: 'clamp(220px, 32vw, 420px)',
           overflow: 'hidden',
-          marginTop: '32px',
-          paddingTop: '32px',
-          paddingBottom: '0',
-          background: 'radial-gradient(ellipse 75% 100% at 100% 100%, rgba(255, 255, 255, 0.16) 0%, rgba(220, 220, 230, 0.05) 40%, transparent 72%)',
+          pointerEvents: 'none',
+          userSelect: 'none',
+          zIndex: 1,
+          display: 'flex',
+          alignItems: 'flex-end',
         }}
       >
-        {/* Architectural 3D Sculpture Silhouette from Reference Image */}
-        <img
-          src="/images/cta.png"
-          alt=""
-          aria-hidden="true"
+        <svg
+          viewBox="0 0 1000 160"
+          preserveAspectRatio="none"
           style={{
-            position: 'absolute',
-            right: '-2%',
-            bottom: '-12%',
-            width: '50%',
-            maxWidth: '720px',
-            height: 'auto',
-            objectFit: 'contain',
-            objectPosition: 'right bottom',
-            opacity: 0.28,
-            mixBlendMode: 'screen',
-            pointerEvents: 'none',
-            userSelect: 'none',
-            filter: 'contrast(1.2) brightness(0.92)',
-          }}
-        />
-
-        {/* Ambient bottom-right specular light beam */}
-        <div
-          aria-hidden="true"
-          style={{
-            position: 'absolute',
-            right: 0,
-            bottom: 0,
-            width: '400px',
-            height: '400px',
-            borderRadius: '50%',
-            background: 'radial-gradient(circle at 100% 100%, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.04) 50%, transparent 80%)',
-            pointerEvents: 'none',
-          }}
-        />
-
-        {/* Massive Full-Width Breno Wordmark */}
-        <div
-          style={{
-            position: 'relative',
-            zIndex: 2,
             width: '100%',
-            display: 'flex',
-            justifyContent: 'center',
-            alignItems: 'flex-end',
-            overflow: 'hidden',
-            lineHeight: 0.78,
+            height: '100%',
+            display: 'block',
           }}
         >
-          <span
-            style={{
-              fontSize: 'clamp(5.5rem, 21vw, 20rem)',
-              fontWeight: 900,
-              letterSpacing: '-0.05em',
-              lineHeight: 0.78,
-              margin: '0',
-              textAlign: 'center',
-              whiteSpace: 'nowrap',
-              userSelect: 'none',
-              pointerEvents: 'none',
-              background: 'linear-gradient(180deg, rgba(255, 255, 255, 0.38) 0%, rgba(255, 255, 255, 0.14) 65%, rgba(255, 255, 255, 0.02) 100%)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-              fontFamily: 'var(--font-family-base)',
-              display: 'block',
-              transform: 'translateY(6%)',
-            }}
+          <defs>
+            <linearGradient id="brenoFullStretchGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.18" />
+              <stop offset="50%" stopColor="#FFFFFF" stopOpacity="0.08" />
+              <stop offset="100%" stopColor="#6B6556" stopOpacity="0.38" />
+            </linearGradient>
+          </defs>
+          <text
+            x="0"
+            y="145"
+            textLength="1000"
+            lengthAdjust="spacingAndGlyphs"
+            fill="url(#brenoFullStretchGrad)"
+            fontFamily="var(--font-family-base)"
+            fontWeight="900"
+            fontSize="180"
+            letterSpacing="-0.03em"
           >
             Breno
-          </span>
-        </div>
+          </text>
+        </svg>
       </div>
     </footer>
   );
