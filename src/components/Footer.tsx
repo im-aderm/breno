@@ -330,7 +330,7 @@ export default function Footer() {
               }}
             />
 
-            {/* ── Thin Shadow Breno Watermark Within Footer Padding Overlapping Content ── */}
+            {/* ── Footer Logo Shadow Watermark with Grey Gradient ── */}
             <div
               aria-hidden="true"
               style={{
@@ -339,45 +339,34 @@ export default function Footer() {
                 left: 0,
                 right: 0,
                 width: '100%',
-                height: 'clamp(140px, 20vw, 260px)',
-                overflow: 'hidden',
+                display: 'flex',
+                justifyContent: 'center',
+                alignItems: 'flex-end',
                 pointerEvents: 'none',
                 userSelect: 'none',
                 zIndex: 0,
-                display: 'flex',
-                alignItems: 'flex-end',
+                overflow: 'hidden',
+                padding: '0 16px',
               }}
             >
-              <svg
-                viewBox="0 0 1000 150"
-                preserveAspectRatio="none"
+              <img
+                src="/images/footer-logo.png"
+                alt=""
                 style={{
                   width: '100%',
-                  height: '100%',
-                  display: 'block',
+                  maxWidth: '100%',
+                  height: 'auto',
+                  maxHeight: '220px',
+                  objectFit: 'contain',
+                  objectPosition: 'bottom center',
+                  mixBlendMode: 'screen',
+                  opacity: 0.14,
+                  filter: 'grayscale(100%) contrast(1.1) brightness(0.85)',
+                  maskImage: 'linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.35) 65%, rgba(0, 0, 0, 0.05) 100%)',
+                  WebkitMaskImage: 'linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.35) 65%, rgba(0, 0, 0, 0.05) 100%)',
+                  transform: 'translateY(8%)',
                 }}
-              >
-                <defs>
-                  <linearGradient id="brenoThinWatermarkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.14" />
-                    <stop offset="50%" stopColor="#FFFFFF" stopOpacity="0.06" />
-                    <stop offset="100%" stopColor="#6B6556" stopOpacity="0.25" />
-                  </linearGradient>
-                </defs>
-                <text
-                  x="0"
-                  y="135"
-                  textLength="1000"
-                  lengthAdjust="spacingAndGlyphs"
-                  fill="url(#brenoThinWatermarkGrad)"
-                  fontFamily="var(--font-family-base)"
-                  fontWeight="200"
-                  fontSize="170"
-                  letterSpacing="-0.02em"
-                >
-                  Breno
-                </text>
-              </svg>
+              />
             </div>
           </div>
         </div>
