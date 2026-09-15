@@ -314,75 +314,73 @@ export default function Footer() {
               +
             </span>
           </div>
+            {/* ── Ambient Bottom-Right Light Gradient Within Footer ── */}
+            <div
+              aria-hidden="true"
+              style={{
+                position: 'absolute',
+                right: 0,
+                bottom: 0,
+                width: '500px',
+                height: '400px',
+                maxWidth: '80%',
+                background: 'radial-gradient(circle at 100% 100%, rgba(107, 101, 86, 0.45) 0%, rgba(107, 101, 86, 0.12) 42%, transparent 75%)',
+                pointerEvents: 'none',
+                zIndex: 0,
+              }}
+            />
+
+            {/* ── Thin Shadow Breno Watermark Within Footer Padding Overlapping Content ── */}
+            <div
+              aria-hidden="true"
+              style={{
+                position: 'absolute',
+                bottom: 0,
+                left: 0,
+                right: 0,
+                width: '100%',
+                height: 'clamp(140px, 20vw, 260px)',
+                overflow: 'hidden',
+                pointerEvents: 'none',
+                userSelect: 'none',
+                zIndex: 0,
+                display: 'flex',
+                alignItems: 'flex-end',
+              }}
+            >
+              <svg
+                viewBox="0 0 1000 150"
+                preserveAspectRatio="none"
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  display: 'block',
+                }}
+              >
+                <defs>
+                  <linearGradient id="brenoThinWatermarkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.14" />
+                    <stop offset="50%" stopColor="#FFFFFF" stopOpacity="0.06" />
+                    <stop offset="100%" stopColor="#6B6556" stopOpacity="0.25" />
+                  </linearGradient>
+                </defs>
+                <text
+                  x="0"
+                  y="135"
+                  textLength="1000"
+                  lengthAdjust="spacingAndGlyphs"
+                  fill="url(#brenoThinWatermarkGrad)"
+                  fontFamily="var(--font-family-base)"
+                  fontWeight="200"
+                  fontSize="170"
+                  letterSpacing="-0.02em"
+                >
+                  Breno
+                </text>
+              </svg>
+            </div>
+          </div>
         </div>
-      </div>
-
-      {/* ── Ambient Bottom-Right Light Gradient ── */}
-      <div
-        aria-hidden="true"
-        style={{
-          position: 'absolute',
-          right: 0,
-          bottom: 0,
-          width: '750px',
-          height: '550px',
-          maxWidth: '85vw',
-          maxHeight: '85vw',
-          background: 'radial-gradient(circle at 100% 100%, rgba(107, 101, 86, 0.42) 0%, rgba(107, 101, 86, 0.12) 42%, transparent 75%)',
-          pointerEvents: 'none',
-          zIndex: 0,
-        }}
-      />
-
-      {/* ── True Edge-to-Edge Stretched Shadow Breno Watermark Overlapping Footer Content ── */}
-      <div
-        aria-hidden="true"
-        style={{
-          position: 'absolute',
-          bottom: 0,
-          left: 0,
-          right: 0,
-          width: '100%',
-          height: 'clamp(220px, 32vw, 420px)',
-          overflow: 'hidden',
-          pointerEvents: 'none',
-          userSelect: 'none',
-          zIndex: 1,
-          display: 'flex',
-          alignItems: 'flex-end',
-        }}
-      >
-        <svg
-          viewBox="0 0 1000 160"
-          preserveAspectRatio="none"
-          style={{
-            width: '100%',
-            height: '100%',
-            display: 'block',
-          }}
-        >
-          <defs>
-            <linearGradient id="brenoFullStretchGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.18" />
-              <stop offset="50%" stopColor="#FFFFFF" stopOpacity="0.08" />
-              <stop offset="100%" stopColor="#6B6556" stopOpacity="0.38" />
-            </linearGradient>
-          </defs>
-          <text
-            x="0"
-            y="145"
-            textLength="1000"
-            lengthAdjust="spacingAndGlyphs"
-            fill="url(#brenoFullStretchGrad)"
-            fontFamily="var(--font-family-base)"
-            fontWeight="900"
-            fontSize="180"
-            letterSpacing="-0.03em"
-          >
-            Breno
-          </text>
-        </svg>
-      </div>
     </footer>
   );
 }

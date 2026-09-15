@@ -13,9 +13,17 @@ export default function Home() {
             <div className="container-large">
               <div className="margin-top-nav">
                 <div className="padding-section-xslarge adjusted-padding">
-                  <div className="homeexp_hero-completewrapper">
-                    <div className="container-xmedium">
-                      <div className="homeexp_hero-wrapper">
+                  <div className="homeexp_hero-completewrapper" style={{ alignItems: 'flex-start' }}>
+                    <div className="container-xmedium" style={{ marginLeft: 0, width: '100%', maxWidth: '860px' }}>
+                      <div
+                        className="homeexp_hero-wrapper"
+                        style={{
+                          alignItems: 'flex-start',
+                          textAlign: 'left',
+                          marginLeft: 0,
+                          width: '100%',
+                        }}
+                      >
                         <div
                           data-anim-on="load"
                           data-anim="fade-up"
@@ -25,15 +33,28 @@ export default function Home() {
                             fontWeight: 700,
                             letterSpacing: '0.12em',
                             textTransform: 'uppercase',
-                            color: '#4B5563',
+                            color: '#6B6556',
                             userSelect: 'none',
                           }}
                         >
                           PRIVATE COHORT APPLICATIONS OPEN
                         </div>
 
-                        <h1 data-anim-delay="0.12" data-anim="fade-up" data-anim-on="load" className="homeexp-hero_heading">
-                          Breno understands your work, remembers what matters, and takes action with your approval.
+                        <h1
+                          data-anim-delay="0.12"
+                          data-anim="fade-up"
+                          data-anim-on="load"
+                          className="homeexp-hero_heading"
+                          style={{
+                            textAlign: 'left',
+                            fontSize: 'clamp(2.4rem, 4.8vw, 3.8rem)',
+                            lineHeight: 1.1,
+                            letterSpacing: '-0.035em',
+                            margin: 0,
+                          }}
+                        >
+                          <span>Breno understands your work, remembers what matters,</span>
+                          <span style={{ color: '#6B6556', display: 'block' }}>and takes action with your approval.</span>
                         </h1>
 
                         <p
@@ -41,13 +62,32 @@ export default function Home() {
                           data-anim="fade-up"
                           data-anim-on="load"
                           className="body-large-new"
-                          style={{ marginTop: '16px', maxWidth: '680px', color: '#4B5563', fontSize: '1.2rem', lineHeight: 1.5 }}
+                          style={{
+                            marginTop: '20px',
+                            maxWidth: '740px',
+                            color: '#4B5563',
+                            fontSize: '1.2rem',
+                            lineHeight: 1.5,
+                            textAlign: 'left',
+                            marginLeft: 0,
+                          }}
                         >
-                          Through voice-first interaction, persistent memory, and connections to the tools you already use,
-                          Breno keeps track of your commitments and moves from answering questions to getting things done.
+                          <span>Through voice-first interaction and persistent memory across all your tools,</span>
+                          <span style={{ display: 'block' }}>Breno keeps track of your commitments and moves work forward.</span>
                         </p>
 
-                        <div data-gap="2" data-anim="fade-up" data-anim-on="load" data-anim-delay="0.26" className="homehero_buttons-wrapper" style={{ marginTop: '24px' }}>
+                        <div
+                          data-gap="2"
+                          data-anim="fade-up"
+                          data-anim-on="load"
+                          data-anim-delay="0.26"
+                          className="homehero_buttons-wrapper"
+                          style={{
+                            marginTop: '28px',
+                            justifyContent: 'flex-start',
+                            marginLeft: 0,
+                          }}
+                        >
                           <HeroWaitlistForm />
                         </div>
                       </div>
@@ -431,7 +471,20 @@ export default function Home() {
               >
                 <div className="container-xmedium">
                   <div className="homeexp_cta_heading-wrapper">
-                    <h2 className="homeexp_resources-heading">Be the first to experience Breno</h2>
+                    <h2
+                      className="homeexp_resources-heading"
+                      style={{
+                        fontSize: 'clamp(1.75rem, 2.2vw, 2.25rem)',
+                        lineHeight: 1.1,
+                        margin: 0,
+                        minWidth: '260px',
+                        flexShrink: 0,
+                      }}
+                    >
+                      <span style={{ whiteSpace: 'nowrap' }}>Be the first</span>
+                      <span style={{ display: 'block', whiteSpace: 'nowrap' }}>to experience</span>
+                      <span style={{ display: 'block', whiteSpace: 'nowrap' }}>Breno</span>
+                    </h2>
                     <p style={{ color: '#4B5563', fontSize: '1.15rem', lineHeight: 1.5, maxWidth: '620px', margin: '8px 0 20px 0' }}>
                       We are onboarding engineering and operations teams into our Private Alpha in weekly batches. Reserve your priority spot today.
                     </p>
