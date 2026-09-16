@@ -95,30 +95,32 @@ export async function POST(request: Request) {
         await resend.emails.send({
           from: fromEmail,
           to: normalizedEmail,
-          subject: 'You are on the Breno Private Alpha priority list',
+          subject: 'Your Breno Early Access Request Has Been Received',
           html: `
             <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; padding: 40px 20px; color: #1F2937; background: #FAFAFA;">
               <div style="background: #0F0F10; border-radius: 16px; padding: 36px 32px; color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.1);">
                 <div style="font-size: 24px; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 24px; color: #FFFFFF;">
                   breno
                 </div>
-                <div style="display: inline-block; padding: 4px 10px; border-radius: 9999px; background: rgba(107, 101, 86, 0.35); border: 1px solid rgba(107, 101, 86, 0.5); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #E4E4E7; margin-bottom: 16px;">
-                  Cohort 01 Priority Spot #${position}
+                <div style="display: inline-block; padding: 4px 12px; border-radius: 9999px; background: rgba(107, 101, 86, 0.35); border: 1px solid rgba(107, 101, 86, 0.5); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #E4E4E7; margin-bottom: 16px;">
+                  Private Alpha Request Received
                 </div>
-                <h1 style="font-size: 26px; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 16px 0; color: #F4F4F5; line-height: 1.2;">
-                  Welcome to the Private Alpha
+                <h1 style="font-size: 24px; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 16px 0; color: #F4F4F5; line-height: 1.25;">
+                  Your request has been received
                 </h1>
-                <p style="font-size: 15px; line-height: 1.6; color: #D1D5DB; margin-bottom: 24px;">
-                  Thank you for applying to the Breno Private Alpha. We are admitting engineering and operations teams in curated weekly cohorts to guarantee high-touch integration with your workspace.
+                <p style="font-size: 15px; line-height: 1.6; color: #D1D5DB; margin-bottom: 20px;">
+                  Thank you for requesting early access to Breno. We have safely received your submission and our team is onboarding organizations in curated weekly batches.
                 </p>
                 <div style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px 20px; margin-bottom: 24px;">
-                  <div style="font-size: 13px; font-weight: 600; color: #9CA3AF; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px;">Next steps</div>
-                  <div style="font-size: 14px; color: #E5E7EB; line-height: 1.5;">
-                    Our team at Brainers Labs will review your tool stack (Slack, GitHub, Jira, Google Workspace) and send your dedicated onboarding invitation and access key.
+                  <div style="font-size: 13px; font-weight: 600; color: #D1D5DB; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px;">
+                    What happens next
+                  </div>
+                  <div style="font-size: 14px; color: #E5E7EB; line-height: 1.55;">
+                    Your request is currently being reviewed. An access link will be sent to this email address as soon as your access is approved, allowing you to connect your tools and begin using Breno.
                   </div>
                 </div>
                 <p style="font-size: 13px; color: #9CA3AF; margin: 0;">
-                  If you have questions, reach us directly at <a href="mailto:info@brainerslabs.com" style="color: #6B6556; text-decoration: underline;">info@brainerslabs.com</a>.
+                  Have questions or custom compliance requirements? Reply directly to this email or reach us at <a href="mailto:info@brainerslabs.com" style="color: #D1D5DB; text-decoration: underline;">info@brainerslabs.com</a>.
                 </p>
               </div>
               <div style="text-align: center; margin-top: 24px; font-size: 12px; color: #9CA3AF;">
@@ -132,12 +134,11 @@ export async function POST(request: Request) {
         await resend.emails.send({
           from: fromEmail,
           to: teamNotificationEmail,
-          subject: `🎉 New Breno Waitlist Signup: ${normalizedEmail} (#${position})`,
+          subject: `🎉 New Breno Waitlist Signup: ${normalizedEmail}`,
           html: `
             <div style="font-family: sans-serif; padding: 20px;">
               <h2>New Private Alpha Application</h2>
               <p><strong>Email:</strong> ${normalizedEmail}</p>
-              <p><strong>Position:</strong> #${position}</p>
               <p><strong>Source:</strong> ${source}</p>
               <p><strong>Role:</strong> ${role || 'N/A'}</p>
               <p><strong>Company:</strong> ${company || 'N/A'}</p>
@@ -159,10 +160,7 @@ export async function POST(request: Request) {
 
     return NextResponse.json({
       success: true,
-      message: isNew
-        ? 'You have been added to the Private Alpha cohort.'
-        : 'Your email is already registered on our priority list.',
-      position,
+      message: 'Your request has been received. An access link will be sent to you when approved.',
     });
   } catch (err) {
     console.error('[Waitlist API Error]', err);

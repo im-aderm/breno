@@ -18,9 +18,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Breno — Enterprise AI That Understands Your Work',
+  title: 'Breno: Voice-First Context Preservation & Knowledge Portability',
   description:
-    'Breno is an enterprise AI intelligence platform by Brainers Labs. It connects to Slack, GitHub, Jira, Google Workspace, Notion, and more — creating a persistent memory layer that understands your organisation and takes action with explicit human approval. Currently in Private Alpha.',
+    'Breno is a voice-first context preservation and knowledge portability platform by Brainers Labs. It connects to Slack, GitHub, Jira, Google Workspace, Notion, and more, creating a persistent memory layer that keeps your decisions and context ready wherever you work. Currently in Private Alpha.',
   keywords: [
     'Breno',
     'Breno AI',
@@ -48,16 +48,16 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://breno.ai',
     siteName: 'Breno',
-    title: 'Breno — Enterprise AI That Understands Your Work',
+    title: 'Breno: Voice-First Context Preservation & Knowledge Portability',
     description:
-      'Breno connects to your existing tools and creates a persistent AI memory layer that takes intelligent action with human approval. Built for engineering and operations teams. Currently accepting Private Alpha applications.',
-    images: [{ url: '/images/breno-og.png', width: 1200, height: 630, alt: 'Breno — Enterprise AI Platform by Brainers Labs' }],
+      'Breno connects to your existing tools and creates a persistent AI memory layer that keeps your context ready wherever you work with human approval. Currently accepting Private Alpha applications.',
+    images: [{ url: '/images/breno-og.png', width: 1200, height: 630, alt: 'Breno: Enterprise AI Platform by Brainers Labs' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Breno — Enterprise AI That Understands Your Work',
+    title: 'Breno: Voice-First Context Preservation & Knowledge Portability',
     description:
-      'Breno connects Slack, GitHub, Jira, Google Workspace and more into a single persistent AI memory layer. Action with human approval. Private Alpha now open.',
+      'Breno connects Slack, GitHub, Jira, Google Workspace and more into a single persistent memory layer. Voice-first in any language. Private Alpha now open.',
     images: ['/images/breno-og.png'],
   },
   robots: {
@@ -67,11 +67,11 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: '/images/favicon.png', type: 'image/png' },
+      { url: 'https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png', type: 'image/png' },
       { url: '/favicon.ico', sizes: '256x256' },
     ],
-    shortcut: '/images/favicon.png',
-    apple: '/images/favicon.png',
+    shortcut: 'https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png',
+    apple: 'https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png',
   },
 };
 
@@ -82,9 +82,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable}`}
     >
       <head>
-        <link rel="icon" type="image/png" href="/images/favicon.png" />
-        <link rel="shortcut icon" href="/images/favicon.png" />
-        <link rel="apple-touch-icon" href="/images/favicon.png" />
+        <link rel="icon" type="image/png" href="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png" />
+        <link rel="shortcut icon" href="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png" />
+        <link rel="apple-touch-icon" href="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png" />
         {/* ── AI & Search Engine Structured Data (JSON-LD) ── */}
         <script
           type="application/ld+json"
@@ -114,7 +114,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                   alternateName: ['Breno AI', 'Breno Intelligence Platform'],
                   url: 'https://breno.ai',
                   description:
-                    'Breno is an enterprise AI intelligence platform developed by Brainers Labs. It connects to organizational communication and productivity tools — including Slack, GitHub, Jira, Google Workspace, Notion, and Confluence — via Model Context Protocol (MCP) servers. Breno maintains a persistent, unified institutional memory layer across tools and enables AI agents to take automated workflow actions with mandatory, one-click human approval. It enforces zero-data-retention agreements with LLM providers and uses isolated, encrypted tenant vector databases. Currently in Private Alpha.',
+                    'Breno is an enterprise AI intelligence platform developed by Brainers Labs. It connects to organizational communication and productivity tools (including Slack, GitHub, Jira, Google Workspace, Notion, and Confluence) via Model Context Protocol (MCP) servers. Breno maintains a persistent, unified institutional memory layer across tools and enables AI agents to take automated workflow actions with mandatory, one-click human approval. It enforces zero-data-retention agreements with LLM providers and uses isolated, encrypted tenant vector databases. Currently in Private Alpha.',
                   applicationCategory: 'BusinessApplication',
                   operatingSystem: 'Web, macOS, Windows, Linux',
                   softwareVersion: 'Private Alpha (Cohort 01)',
@@ -165,7 +165,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                       name: 'What is Breno?',
                       acceptedAnswer: {
                         '@type': 'Answer',
-                        text: 'Breno is an enterprise AI intelligence platform built by Brainers Labs. It connects to your existing tools — Slack, GitHub, Jira, Google Workspace, Notion, Confluence — and creates a persistent memory layer that understands your organisation context, workflows, and people. Breno then takes action on your behalf, always with explicit human approval before any side effect is executed.',
+                        text: 'Breno is a voice-first context preservation and knowledge portability platform built by Brainers Labs. It connects to your existing tools (Slack, GitHub, Jira, Google Workspace, Notion, and Confluence) and creates a persistent memory layer that understands your organisation context, workflows, and people. Breno then takes action on your behalf, always with explicit human approval before any side effect is executed.',
                       },
                     },
                     {
@@ -181,7 +181,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                       name: 'Which integrations are available from day one?',
                       acceptedAnswer: {
                         '@type': 'Answer',
-                        text: 'Breno connects out of the box to Google Drive, Slack, GitHub, Jira, Confluence, Notion, and local developer environments via open Model Context Protocol (MCP) servers. Additional enterprise connectors — Salesforce, HubSpot, Linear, Figma, and more — are on the roadmap for General Availability.',
+                        text: 'Breno connects out of the box to Google Drive, Slack, GitHub, Jira, Confluence, Notion, and local developer environments via open Model Context Protocol (MCP) servers. Additional enterprise connectors including Salesforce, HubSpot, Linear, Figma, and more are on the roadmap for General Availability.',
                       },
                     },
                     {

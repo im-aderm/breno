@@ -222,7 +222,7 @@ export default function EnterpriseWaitlistSection() {
               <div className="enterprise-waitlist_visual">
                 <div className="enterprise-waitlist_image-wrapper">
                   <Image
-                    src="/images/homepage/breno_enterprise_monolith.jpg"
+                    src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/homepage/breno_enterprise_monolith.jpg"
                     alt="Breno Platform Preview"
                     width={1120}
                     height={700}

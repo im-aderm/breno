@@ -59,7 +59,7 @@ export default function Header() {
             }}
           >
             <img
-              src="/images/header-logo.png"
+              src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/header-logo.png"
               alt="Breno Logo"
               width="132"
               height="32"
@@ -142,7 +142,7 @@ export default function Header() {
             {/* Primary CTA */}
             <a
               href="#waitlist"
-              className="button-24 is-black w-button"
+              className="header-request-access-btn"
               style={{
                 margin: 0,
                 padding: '9px 18px',
@@ -150,7 +150,6 @@ export default function Header() {
                 fontWeight: 600,
                 borderRadius: '8px',
                 whiteSpace: 'nowrap',
-                display: 'inline-flex',
                 alignItems: 'center',
                 gap: '6px',
                 backgroundColor: '#0F0F10',
@@ -183,9 +182,8 @@ export default function Header() {
               aria-label="Toggle Navigation Menu"
               aria-expanded={mobileMenuOpen}
               style={{
-                display: 'none',
                 background: 'none',
-                border: '1px solid rgba(0, 0, 0, 0.1)',
+                border: '1px solid rgba(0, 0, 0, 0.12)',
                 borderRadius: '8px',
                 padding: '8px',
                 cursor: 'pointer',
@@ -248,6 +246,9 @@ export default function Header() {
                   backgroundColor: '#0F0F10',
                   color: '#FFFFFF',
                   borderRadius: '8px',
+                  display: 'block',
+                  textDecoration: 'none',
+                  fontWeight: 600,
                 }}
               >
                 Request Access →
@@ -257,16 +258,32 @@ export default function Header() {
         )}
       </div>
 
-      <style jsx>{`
-        @media (max-width: 840px) {
-          .hide-mobile-tablet {
+      <style dangerouslySetInnerHTML={{ __html: `
+        .mobile-menu-toggle {
+          display: none;
+        }
+        .header-request-access-btn {
+          display: inline-flex;
+        }
+        @media screen and (max-width: 840px) {
+          .hide-mobile-tablet,
+          header .hide-mobile-tablet {
+            display: none !important;
+          }
+          .header-request-access-btn,
+          a.header-request-access-btn,
+          header .header-request-access-btn,
+          .button-24.header-request-access-btn,
+          .button-24:not(.is-link):not(.is-secondary).header-request-access-btn {
             display: none !important;
           }
           .mobile-menu-toggle {
             display: inline-flex !important;
+            align-items: center;
+            justify-content: center;
           }
         }
-      `}</style>
+      ` }} />
     </header>
   );
 }

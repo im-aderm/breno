@@ -30,17 +30,19 @@ export default function Home() {
                         <div
                           data-anim-on="load"
                           data-anim="fade-up"
+                          className="hero-eyebrow-tag"
                           style={{
-                            marginBottom: '20px',
-                            fontSize: '12px',
+                            marginBottom: '16px',
+                            fontSize: 'clamp(9.5px, 2.5vw, 11.5px)',
                             fontWeight: 700,
-                            letterSpacing: '0.12em',
+                            letterSpacing: '0.06em',
                             textTransform: 'uppercase',
                             color: '#6B6556',
                             userSelect: 'none',
+                            whiteSpace: 'nowrap',
                           }}
                         >
-                          PRIVATE COHORT APPLICATIONS OPEN
+                          VOICE-FIRST CONTEXT PRESERVATION &amp; PORTABILITY
                         </div>
 
                         <h1
@@ -50,33 +52,31 @@ export default function Home() {
                           className="homeexp-hero_heading"
                           style={{
                             textAlign: 'left',
-                            fontSize: 'clamp(2.4rem, 4.8vw, 3.8rem)',
-                            lineHeight: 1.1,
+                            fontSize: 'clamp(1.75rem, 3.8vw, 3.4rem)',
+                            lineHeight: 1.15,
                             letterSpacing: '-0.035em',
                             margin: 0,
                           }}
                         >
-                          <span>Breno understands your work, remembers what matters,</span>
-                          <span style={{ color: '#6B6556', display: 'block' }}>and takes action with your approval.</span>
+                          <span>Breno preserves the knowledge that matters and makes it available anywhere, anytime.</span>
                         </h1>
 
                         <p
                           data-anim-delay="0.2"
                           data-anim="fade-up"
                           data-anim-on="load"
-                          className="body-large-new"
+                          className="body-large-new hero-description-text"
                           style={{
-                            marginTop: '20px',
-                            maxWidth: '740px',
+                            marginTop: '16px',
+                            maxWidth: '680px',
                             color: '#4B5563',
-                            fontSize: '1.2rem',
+                            fontSize: 'clamp(1rem, 2vw, 1.15rem)',
                             lineHeight: 1.5,
                             textAlign: 'left',
                             marginLeft: 0,
                           }}
                         >
-                          <span>Through voice-first interaction and persistent memory across all your tools,</span>
-                          <span style={{ display: 'block' }}>Breno keeps track of your commitments and moves work forward.</span>
+                          Speak naturally in your own language with zero typing. Breno updates continuously from your connected tools, keeping your context ready wherever you work.
                         </p>
 
                         <div
@@ -98,7 +98,7 @@ export default function Home() {
 
                     {/* Interactive Hero Stage */}
                     <div data-anim-duration="1.2" data-anim="fade-up" data-anim-on="load" data-anim-delay="0.18" className="homeexp_hero-image_wrapper">
-                      <img className="homeexp_hero-image-bg" src="/images/homepage/hero-glow.png" width="1032" height="384" alt="Hero background" sizes="100vw" loading="eager" fetchPriority="high" />
+                      <img className="homeexp_hero-image-bg" src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/homepage/hero-glow.png" width="1032" height="384" alt="Hero background" sizes="100vw" loading="eager" fetchPriority="high" />
                       <div className="homeexp_hero-search-wrapper">
                         <div className="homeexp_hero-glass">
                           <div className="homeexp_hero-card">
@@ -174,10 +174,10 @@ export default function Home() {
                   <div className="homeexp_whymattersnow-wrapper">
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5122b4-6dcb2ea3" className="homeexp_whymattersnow-leftcontainer">
                       <h2 data-anim-end="bottom 55%" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.4" data-anim-start="top 65%" className="homeexp_whyitmatters-heading is-muted">
-                        Information is scattered. Knowledge is trapped. <br/>Work shouldn&#x27;t be this fragmented.
+                        Knowledge is scattered, and spoken context evaporates.
                       </h2>
-                      <p style={{ color: '#4B5563', fontSize: '1.1rem', lineHeight: 1.6, marginTop: '20px', maxWidth: '520px' }}>
-                        Modern knowledge workers toggle across 10+ disjointed tools daily. Context decays, agreements made in voice meetings disappear, and AI chatbots lack permissioned access to your actual history.
+                      <p style={{ color: '#4B5563', fontSize: '1.05rem', lineHeight: 1.6, marginTop: '16px', maxWidth: '520px' }}>
+                        Teams lose hours re-typing background for AI tools and digging through tabs, while critical decisions made in meetings disappear the moment calls end.
                       </p>
                     </div>
 
@@ -190,7 +190,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_whymattersnow-card-itemwrap">
                           <div className="homeexp_whymattersnow-card-heading">
-                            Understand people &amp; work. <span className="homeexp_whymattersnow-card-heading is-muted">Breno connects to your daily tools to understand how you, your team, and your projects actually work.</span>
+                            Continuous knowledge preservation. <span className="homeexp_whymattersnow-card-heading is-muted">Breno securely connects to your tools to preserve project history, decisions, and context with your permission.</span>
                           </div>
                         </div>
                       </div>
@@ -203,7 +203,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_whymattersnow-card-itemwrap">
                           <div className="homeexp_whymattersnow-card-heading">
-                            Voice-first interaction. <span className="homeexp_whymattersnow-card-heading is-muted">Talk naturally anytime. Breno follows discussions in real time, takes notes, and answers immediately.</span>
+                            Voice-first in any language. <span className="homeexp_whymattersnow-card-heading is-muted">Talk naturally in your native language. Zero typing, zero prompt engineering: just ask and retrieve instantly.</span>
                           </div>
                         </div>
                       </div>
@@ -216,7 +216,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_whymattersnow-card-itemwrap">
                           <div className="homeexp_whymattersnow-card-heading">
-                            Persistent memory &amp; commitments. <span className="homeexp_whymattersnow-card-heading is-muted">Tracks promises, tasks, and deadlines from meetings and chats so nothing slips through the cracks.</span>
+                            Available anywhere, anytime. <span className="homeexp_whymattersnow-card-heading is-muted">Carry your verified context across apps, meetings, IDEs, and AI tools via shortcuts and MCP.</span>
                           </div>
                         </div>
                       </div>
@@ -229,7 +229,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_whymattersnow-card-itemwrap">
                           <div className="homeexp_whymattersnow-card-heading">
-                            Action with your approval. <span className="homeexp_whymattersnow-card-heading is-muted">Moves beyond answering questions to drafting, updating tools, and finishing work—with your sign-off.</span>
+                            Verified action with your approval. <span className="homeexp_whymattersnow-card-heading is-muted">Breno drafts follow-ups, tickets, and summaries based on your history with your sign-off.</span>
                           </div>
                         </div>
                       </div>
@@ -245,14 +245,14 @@ export default function Home() {
         <section id="solution" className="section_homeexp_whyitmatters">
           <div className="page-padding">
             <div className="container-large is-bordered-inline is-relative">
-              <img className="homeexp_bfe-middle-gleem" src="/images/homepage/hero.png" alt="Breno Intelligence Platform" data-anim-distance="-16" sizes="(max-width: 1376px) 100vw, 1376px" data-anim="parallax" data-anim-smoothing="1.5" loading="lazy" />
+              <img className="homeexp_bfe-middle-gleem" src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/homepage/hero.png" alt="Breno Intelligence Platform" data-anim-distance="-16" sizes="(max-width: 1376px) 100vw, 1376px" data-anim="parallax" data-anim-smoothing="1.5" loading="lazy" />
               <div className="homeexp_bfe-divider"></div>
               <div className="padding-section-medium">
                 <div className="homeexp_whyitmatters-wrapper">
                   <div id="w-node-f50111eb-33db-49ec-7568-fc014f5122e1-6dcb2ea3" className="homeexp_whyitmatter-leftcontainer">
                     <div className="homeexp_bfe-leftcontainer-line"></div>
                     <h2 data-anim-end="bottom 65%" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.4" data-anim-start="top 75%" className="homeexp_whyitmatters-heading is-muted">
-                      One unified intelligence platform. Designed to understand context, remember details, and take action.
+                      One unified memory layer. Preserving what matters, accessible by voice anywhere, anytime.
                     </h2>
                   </div>
 
@@ -266,7 +266,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_bfe_gradient-card-itemwrap">
                           <div className="homeexp_bfe_gradient-card-num">01</div>
-                          <div className="homeexp_bfe-card-heading">Useful context &amp; memory. <span className="homeexp_bfe-card-heading is-muted">Remembers what matters.</span></div>
+                          <div className="homeexp_bfe-card-heading">Living context &amp; memory. <span className="homeexp_bfe-card-heading is-muted">Preserves what matters with provenance.</span></div>
                         </div>
                       </div>
                     </div>
@@ -280,7 +280,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_bfe_gradient-card-itemwrap">
                           <div className="homeexp_bfe_gradient-card-num">02</div>
-                          <div className="homeexp_bfe-card-heading">Voice-first &amp; portable. <span className="homeexp_bfe-card-heading is-muted">Anywhere you work.</span></div>
+                          <div className="homeexp_bfe-card-heading">Voice-first in your language. <span className="homeexp_bfe-card-heading is-muted">Speak naturally without typing.</span></div>
                         </div>
                       </div>
                     </div>
@@ -294,7 +294,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_bfe_gradient-card-itemwrap">
                           <div className="homeexp_bfe_gradient-card-num">03</div>
-                          <div className="homeexp_bfe-card-heading">Approved action execution. <span className="homeexp_bfe-card-heading is-muted">Automated with approval.</span></div>
+                          <div className="homeexp_bfe-card-heading">Portable across all tools. <span className="homeexp_bfe-card-heading is-muted">Usable in any AI or workflow.</span></div>
                         </div>
                       </div>
                     </div>
@@ -308,7 +308,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_bfe_gradient-card-itemwrap">
                           <div className="homeexp_bfe_gradient-card-num">04</div>
-                          <div className="homeexp_bfe-card-heading">Enterprise-grade security. <span className="homeexp_bfe-card-heading is-muted">Strict privacy control.</span></div>
+                          <div className="homeexp_bfe-card-heading">Enterprise-grade security. <span className="homeexp_bfe-card-heading is-muted">Zero model training, strict privacy.</span></div>
                         </div>
                       </div>
                     </div>
@@ -328,7 +328,7 @@ export default function Home() {
                   <div className="container-xmedium">
                     <div className="homeexp_product-topcontainer">
                       <h2 data-anim-smoothing="0.8" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.15" data-anim-start="top 80%" data-anim-end="bottom 70%" className="homeexp_whyitmatters-heading is-muted is-max-width-sm">
-                        The horizontal AI platform to get work done
+                        Preserve your knowledge. Access it anywhere, anytime.
                       </h2>
                     </div>
                   </div>
@@ -336,30 +336,30 @@ export default function Home() {
                   <div data-anim-start="top 80%" data-anim="stagger" data-anim-stagger="0.18" className="w-layout-grid homeexp_products-grid">
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125b8-6dcb2ea3" className="homeexp_products-card is-large">
                       <div className="homeexp_products-card-heading">
-                        Connect knowledge. <span className="homeexp_products-card-heading is-muted">Across every app, system, and team.</span>
+                        Preserve knowledge. <span className="homeexp_products-card-heading is-muted">Continuously updated across every doc, chat, and team.</span>
                       </div>
-                      <img src="/images/search.png" loading="lazy" width="684" alt="Connect knowledge" className="homeexp_product-card-bg" style={{ objectFit: 'cover' }}/>
+                      <img src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/search.png" loading="lazy" width="684" alt="Connect knowledge" className="homeexp_product-card-bg" style={{ objectFit: 'cover' }}/>
                     </div>
 
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125bf-6dcb2ea3" className="homeexp_products-card">
                       <div className="homeexp_products-card-heading">
-                        Take action. <span className="homeexp_products-card-heading is-muted">Move work forward with automation and agents.</span>
+                        Speak naturally. <span className="homeexp_products-card-heading is-muted">Voice-first in your native language with zero typing.</span>
                       </div>
                       <img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/6a0cc508a20e0d09cd94efa0_e00e9a548ce63527b1c6c6352e9b47b8_Product-agrnts-bg.webp" loading="lazy" width="336" alt="Take action" className="homeexp_product-card-bg is-lower"/>
                     </div>
 
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125c6-6dcb2ea3" className="homeexp_products-card">
                       <div className="homeexp_products-card-heading">
-                        Understand context. <span className="homeexp_products-card-heading is-muted">Turn fragmented information into trusted answers.</span>
+                        Portable memory. <span className="homeexp_products-card-heading is-muted">Carry context into Claude, ChatGPT, Cursor, and IDEs.</span>
                       </div>
                       <img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/6a0d934fb80b0109b840c74d_Product-search-bg.webp" loading="lazy" width="336" alt="Understand context" className="homeexp_product-card-bg"/>
                     </div>
 
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125cd-6dcb2ea3" className="homeexp_products-card is-large">
                       <div className="homeexp_products-card-heading">
-                        Work everywhere. <span className="homeexp_products-card-heading is-muted">Bring AI into the tools teams already use.</span>
+                        Verified execution. <span className="homeexp_products-card-heading is-muted">Draft follow-ups and tickets with explicit human sign-off.</span>
                       </div>
-                      <img src="/images/fragmented-tools.png" loading="lazy" width="682.5" alt="Work everywhere" className="homeexp_product-card-bg" style={{ objectFit: 'cover' }}/>
+                      <img src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/fragmented-tools.png" loading="lazy" width="682.5" alt="Work everywhere" className="homeexp_product-card-bg" style={{ objectFit: 'cover' }}/>
                     </div>
                   </div>
                 </div>
@@ -377,8 +377,8 @@ export default function Home() {
               <div className="padding-section-large is-mobile-low">
                 <div className="container-xmedium">
                   <div className="homeexp_bfe-wrapper">
-                    <div data-anim-start="top 85%" data-anim="stagger" data-anim-stagger="0.18" className="w-layout-grid homeexp_bfe-grid">
-                      <div className="homeexp_bfe-card">
+                    <div data-anim-start="top 85%" data-anim="stagger" data-anim-stagger="0.18" className="homeexp_bfe-cards-stack" style={{ display: 'flex', flexDirection: 'column', gap: '16px', width: '100%' }}>
+                      <div className="homeexp_bfe-card" style={{ width: '100%' }}>
                         <div className="homeexp_icon-middle w-embed">
                           <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M6.63951 16.9635C4.73397 16.398 3.151 15.2437 1.8906 13.5005C0.630201 11.7573 0 9.79376 0 7.60983V2.48057L6.63951 0L13.279 2.48057V7.60983C13.279 7.6767 13.2781 7.74357 13.2762 7.81044C13.2744 7.87731 13.2718 7.94418 13.2681 8.01105C13.1502 7.9916 13.0341 7.97706 12.9198 7.96742C12.8053 7.95761 12.688 7.95271 12.5677 7.95271C12.5243 7.95271 12.483 7.95453 12.4436 7.95817C12.4043 7.9618 12.3629 7.96726 12.3196 7.97453C12.3233 7.91383 12.3259 7.85454 12.3277 7.79669C12.3296 7.73899 12.3305 7.6767 12.3305 7.60983V3.12816L6.63951 1.01229L0.948502 3.12816V7.60983C0.948502 9.52264 1.48599 11.2616 2.56096 12.8266C3.63592 14.3916 4.99544 15.435 6.63951 15.9566C6.84597 15.8933 7.04745 15.8163 7.24395 15.7257C7.44044 15.6353 7.63418 15.5359 7.82514 15.4276V16.5075C7.6375 16.6088 7.44487 16.6975 7.24727 16.7735C7.04966 16.8496 6.84708 16.9129 6.63951 16.9635ZM10.7838 17C10.5624 17 10.3667 16.9149 10.1964 16.7446C10.0261 16.5744 9.94101 16.3786 9.94101 16.1573V13.5015C9.94101 13.2801 10.0261 13.0904 10.1964 12.9324C10.3667 12.7743 10.5624 12.6952 10.7838 12.6952H10.8895V11.7467C10.8895 11.2737 11.0509 10.8758 11.3737 10.553C11.6967 10.2301 12.0947 10.0686 12.5677 10.0686C13.0406 10.0686 13.4386 10.2301 13.7616 10.553C14.0844 10.8758 14.2458 11.2737 14.2458 11.7467V12.6952H14.3515C14.5779 12.6952 14.7719 12.7743 14.9335 12.9324C15.0952 13.0904 15.176 13.2801 15.176 13.5015V16.1573C15.176 16.3786 15.0952 16.5744 14.9335 16.7446C14.7719 16.9149 14.5779 17 14.3515 17H10.7838ZM11.6191 12.6952H13.5162V11.7467C13.5162 11.478 13.4253 11.2527 13.2435 11.0709C13.0617 10.8891 12.8364 10.7982 12.5677 10.7982C12.2989 10.7982 12.0736 10.8891 11.8918 11.0709C11.71 11.2527 11.6191 11.478 11.6191 11.7467V12.6952Z" fill="#1F1F1F"/>
@@ -389,7 +389,7 @@ export default function Home() {
                         </div>
                       </div>
 
-                      <div className="homeexp_bfe-card">
+                      <div className="homeexp_bfe-card" style={{ width: '100%' }}>
                         <div className="homeexp_icon-middle w-embed">
                           <svg width="20" height="13" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M12.5143 9.08675C13.2226 8.37542 13.5768 7.51167 13.5768 6.4955C13.5768 5.47933 13.2211 4.61708 12.5097 3.90875C11.7984 3.20042 10.9347 2.84625 9.9185 2.84625C8.90233 2.84625 8.04008 3.20192 7.33175 3.91325C6.62342 4.62458 6.26925 5.48833 6.26925 6.5045C6.26925 7.52067 6.62492 8.38292 7.33625 9.09125C8.04758 9.79958 8.91133 10.1538 9.9275 10.1538C10.9437 10.1538 11.8059 9.79808 12.5143 9.08675ZM8.0105 8.4125C7.4855 7.8875 7.223 7.25 7.223 6.5C7.223 5.75 7.4855 5.1125 8.0105 4.5875C8.5355 4.0625 9.173 3.8 9.923 3.8C10.673 3.8 11.3105 4.0625 11.8355 4.5875C12.3605 5.1125 12.623 5.75 12.623 6.5C12.623 7.25 12.3605 7.8875 11.8355 8.4125C11.3105 8.9375 10.673 9.2 9.923 9.2C9.173 9.2 8.5355 8.9375 8.0105 8.4125ZM4.00375 11.2317C2.22175 10.0529 0.887167 8.47567 0 6.5C0.887167 4.52433 2.22083 2.94708 4.001 1.76825C5.78117 0.589416 7.75425 0 9.92025 0C12.0863 0 14.0603 0.589416 15.8422 1.76825C17.6243 2.94708 18.9588 4.52433 19.846 6.5C18.9588 8.47567 17.6252 10.0529 15.845 11.2317C14.0648 12.4106 12.0918 13 9.92575 13C7.75975 13 5.78575 12.4106 4.00375 11.2317ZM15.1105 10.5125C16.6855 9.52083 17.8897 8.18333 18.723 6.5C17.8897 4.81667 16.6855 3.47917 15.1105 2.4875C13.5355 1.49583 11.8063 1 9.923 1C8.03967 1 6.3105 1.49583 4.7355 2.4875C3.1605 3.47917 1.95633 4.81667 1.123 6.5C1.95633 8.18333 3.1605 9.52083 4.7355 10.5125C6.3105 11.5042 8.03967 12 9.923 12C11.8063 12 13.5355 11.5042 15.1105 10.5125Z" fill="#1F1F1F"/>
@@ -400,7 +400,7 @@ export default function Home() {
                         </div>
                       </div>
 
-                      <div className="homeexp_bfe-card is-last">
+                      <div className="homeexp_bfe-card is-last" style={{ width: '100%' }}>
                         <div className="homeexp_icon-middle w-embed">
                           <svg width="14" height="19" viewBox="0 0 14 19" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M5.577 8.423C5.19233 8.0385 5 7.56417 5 7C5 6.43583 5.19233 5.9615 5.577 5.577C5.9615 5.19233 6.43583 5 7 5C7.56417 5 8.0385 5.19233 8.423 5.577C8.80767 5.9615 9 6.43583 9 7C9 7.56417 8.80767 8.0385 8.423 8.423C8.0385 8.80767 7.56417 9 7 9C6.43583 9 5.9615 8.80767 5.577 8.423ZM2 18.4615V11.8713C1.36667 11.2481 0.875 10.5186 0.525 9.68275C0.175 8.84675 0 7.9525 0 7C0 5.04867 0.678833 3.39417 2.0365 2.0365C3.39417 0.678834 5.04867 0 7 0C8.95133 0 10.6058 0.678834 11.9635 2.0365C13.3212 3.39417 14 5.04867 14 7C14 7.9525 13.825 8.84675 13.475 9.68275C13.125 10.5186 12.6333 11.2481 12 11.8713V18.4615L7 16.9615L2 18.4615ZM11.25 11.25C12.4167 10.0833 13 8.66667 13 7C13 5.33333 12.4167 3.91667 11.25 2.75C10.0833 1.58333 8.66667 1 7 1C5.33333 1 3.91667 1.58333 2.75 2.75C1.58333 3.91667 1 5.33333 1 7C1 8.66667 1.58333 10.0833 2.75 11.25C3.91667 12.4167 11.25 11.25ZM3 17.0443L7 15.923L11 17.0443V12.7135C10.4423 13.1237 9.82275 13.4407 9.14125 13.6645C8.45992 13.8882 7.74617 14 7 14C6.25383 14 5.54008 13.8882 4.85875 13.6645C4.17725 13.4407 3.55767 13.1237 3 12.7135V17.0443Z" fill="#1F1F1F"/>
@@ -414,7 +414,7 @@ export default function Home() {
 
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f512326-6dcb2ea3" className="homeexp_bfe-leftcontainer">
                       <h2 data-anim-end="bottom 55%" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.4" data-anim-start="top 65%" className="homeexp_whyitmatters-heading is-muted">
-                        Built for real work from day one. AI only works when answers are grounded in memory, permissions are respected, and actions require your approval.
+                        Built for trust from day one. Knowledge is preserved securely, permissions are strictly respected, and actions always require your approval.
                       </h2>
                       <a href="#waitlist" className="button-24 is-black w-button">
                         Join the Private Alpha
@@ -425,15 +425,19 @@ export default function Home() {
               </div>
 
               {/* Architectural Principles Strip */}
-              <div className="container-large is-bordered-inline" style={{ padding: '24px 0', borderTop: '1px solid rgba(0, 0, 0, 0.08)' }}>
-                <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '32px', alignItems: 'center' }}>
+              <div className="container-large is-bordered-inline architectural-principles-strip" style={{ padding: '24px 0', borderTop: '1px solid rgba(0, 0, 0, 0.08)' }}>
+                <div className="architectural-principles-container" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '32px', alignItems: 'center' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#4B5563', fontSize: '13px', fontWeight: 500 }}>
+                    <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
+                    Isolated Tenant Storage
+                  </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#4B5563', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
                     Zero Data Training Guarantee
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#4B5563', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
-                    Isolated Tenant Storage
+                    VPC / On-Prem Deployment Option
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#4B5563', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
@@ -442,10 +446,6 @@ export default function Home() {
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#4B5563', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
                     Model Context Protocol (MCP) Ready
-                  </div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#4B5563', fontSize: '13px', fontWeight: 500 }}>
-                    <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
-                    VPC / On-Prem Deployment Option
                   </div>
                 </div>
               </div>
@@ -463,17 +463,21 @@ export default function Home() {
               <div
                 className="homeexp_cta-wrapper"
                 style={{
-                  backgroundImage: 'url(/images/cta.png)',
+                  backgroundColor: '#FFFFFF',
+                  backgroundImage: 'url(https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/cta.png)',
                   backgroundPosition: 'right bottom',
                   backgroundRepeat: 'no-repeat',
-                  backgroundSize: 'cover',
+                  backgroundSize: 'contain',
                   position: 'relative',
                   overflow: 'hidden',
                   padding: '80px 48px',
+                  borderRadius: '16px',
+                  border: '1px solid rgba(0, 0, 0, 0.08)',
+                  boxShadow: '0 20px 48px -12px rgba(0, 0, 0, 0.06)',
                 }}
               >
-                <div className="container-xmedium">
-                  <div className="homeexp_cta_heading-wrapper">
+                <div className="container-xmedium" style={{ width: '100%' }}>
+                  <div className="homeexp_cta_heading-wrapper" style={{ width: '100%' }}>
                     <h2
                       className="homeexp_resources-heading"
                       style={{
@@ -482,6 +486,7 @@ export default function Home() {
                         margin: 0,
                         minWidth: '260px',
                         flexShrink: 0,
+                        color: '#0F1117',
                       }}
                     >
                       <span style={{ whiteSpace: 'nowrap' }}>Be the first</span>
@@ -498,6 +503,54 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <style dangerouslySetInnerHTML={{ __html: `
+          @media (max-width: 768px) {
+            .homeexp_hero-wrapper {
+              align-items: center !important;
+              text-align: center !important;
+            }
+            .homeexp-hero_heading {
+              font-size: 1.7rem !important;
+              line-height: 1.2 !important;
+              text-align: center !important;
+            }
+            .hero-eyebrow-tag {
+              margin-left: auto !important;
+              margin-right: auto !important;
+              text-align: center !important;
+            }
+            .hero-description-text {
+              text-align: center !important;
+              margin-left: auto !important;
+              margin-right: auto !important;
+            }
+            .homehero_buttons-wrapper {
+              justify-content: center !important;
+              width: 100% !important;
+            }
+            .architectural-principles-container {
+              justify-content: flex-start !important;
+              padding-left: 12px !important;
+              padding-right: 12px !important;
+              gap: 16px !important;
+            }
+            .homeexp_cta-wrapper {
+              background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.88) 50%, rgba(255, 255, 255, 0.95) 100%), url(https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/cta.png) !important;
+              background-size: cover !important;
+              background-position: center bottom !important;
+              padding: 48px 20px !important;
+            }
+            .homeexp_cta_heading-wrapper {
+              width: 100% !important;
+              max-width: 100% !important;
+              padding-left: 0 !important;
+              padding-right: 0 !important;
+              align-items: center !important;
+              text-align: center !important;
+            }
+          }
+        ` }} />
       </main>
 
       {/* ================= SLICK SIDENAV RAIL ================= */}

@@ -44,7 +44,7 @@ export default function Page() {
 
 /* Expand only when parent toggle is active */
 .is-active .live-may_hero_form_toggle_time {
-  max-width: 200px; /* ceiling — adjust if text is longer */
+  max-width: 200px; /* ceiling - adjust if text is longer */
   opacity: 1;
   margin-left: 6px;
 }

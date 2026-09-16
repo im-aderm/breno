@@ -11,11 +11,12 @@ export default function HeroTypingInitializer() {
     if (!viewport || !track || !textEl || !cursor) return;
 
     const prompts = [
-      "Catch me up on today's meetings and list the commitments I made",
-      "Draft follow-up emails for the promises I made today — wait for my approval",
-      "Remember our launch date is October 12 and track open tasks across Slack and Jira",
-      "Who owes me feedback from yesterday's call, and when is it due?",
-      "Turn our spoken discussion into a staged task in Linear for my review"
+      "“Catch me up on what we decided about the architecture in yesterday's call”",
+      "“¿Cuáles fueron los acuerdos clave de la reunión de diseño de hoy?”",
+      "“Rappelle-moi les décisions prises sur l'infrastructure cloud ce matin”",
+      "“What did Alex say about our Q3 pricing roadmap across Slack and Jira?”",
+      "“Was haben wir bezüglich der Datenbankmigration gestern beschlossen?”",
+      "“Draft follow-up emails from today's voice discussion and wait for my approval”"
     ];
 
     const TYPE_MS = 55;

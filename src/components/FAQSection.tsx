@@ -3,20 +3,24 @@
 import React, { useState } from 'react';
 
 /* ─────────────────────────────────────────────────────────────────
-   FAQ data — Breno-specific, early-access focused
+   FAQ data - Breno-specific, early-access focused
 ───────────────────────────────────────────────────────────────── */
 const FAQS = [
   {
     q: 'What is Breno?',
-    a: "Breno is an enterprise-grade AI intelligence platform built by Brainers Labs. It connects to your existing tools — Slack, GitHub, Jira, Google Workspace, Notion, Confluence — and creates a persistent memory layer that understands your organisation's context, workflows, and people. Breno then takes action on your behalf, always with explicit human approval before any side effect is executed.",
+    a: "Breno is a voice-first context preservation and knowledge portability platform built by Brainers Labs. It connects with your permission to your existing tools (Slack, GitHub, Jira, Google Workspace, Notion, and meetings), keeping your decisions and institutional knowledge continuously up to date and accessible anywhere, anytime without typing friction.",
   },
   {
-    q: 'When will I get access to the Private Alpha?',
-    a: "We are admitting engineering and operations teams in curated weekly batches to ensure high-touch onboarding and direct engineering support. Priority access is granted to teams with connected tool stacks (Slack, Google Workspace, GitHub, Jira). Submit your application and you'll receive a personalised onboarding invitation.",
+    q: 'How does voice-first interaction work across languages?',
+    a: "Instead of typing lengthy background descriptions, prompt engineering, or switching across tabs, you can speak directly to Breno in your native language (English, Spanish, French, German, Japanese, and 50+ languages). Breno understands conversational speech, retrieves verified context from your connected sources, and responds in real time.",
+  },
+  {
+    q: 'How does Breno make knowledge portable across tools and AI models?',
+    a: "Breno acts as a persistent, ambient context layer. Through global system shortcuts, desktop companion apps, and open Model Context Protocol (MCP) servers, your preserved knowledge can be summoned instantly inside your browser, IDE, or external AI models like Claude and ChatGPT without re-explaining background.",
   },
   {
     q: 'Which integrations are available from day one?',
-    a: 'Breno connects out of the box to Google Drive, Slack, GitHub, Jira, Confluence, Notion, and local developer environments via open Model Context Protocol (MCP) servers. Additional enterprise connectors — Salesforce, HubSpot, Linear, Figma, and more — are on the roadmap for General Availability.',
+    a: 'Breno connects out of the box to Google Drive, Slack, GitHub, Jira, Confluence, Notion, and local developer environments via open Model Context Protocol (MCP) servers. Additional enterprise connectors including Salesforce, HubSpot, Linear, Figma, and more are on the roadmap for General Availability.',
   },
   {
     q: 'Is my company data used to train AI models?',
@@ -24,7 +28,7 @@ const FAQS = [
   },
   {
     q: 'What does "Action with Approval" mean?',
-    a: 'Breno does not execute side effects silently. Whenever an agent drafts an email, updates a Jira ticket, creates a pull request, or triggers any workflow, it surfaces a transparent diff and requires one-click human authorisation before executing. You stay in control at every step.',
+    a: 'Breno does not execute side effects silently. Whenever Breno drafts an email, updates a Jira ticket, creates a pull request, or triggers any workflow based on your preserved context, it surfaces a transparent diff and requires one-click human authorisation before executing. You stay in control at every step.',
   },
   {
     q: 'What are the benefits for early cohort members?',
@@ -33,7 +37,7 @@ const FAQS = [
 ];
 
 /* ─────────────────────────────────────────────────────────────────
-   Direct, neutral query prompt — relies on SEO, JSON-LD & web indexing
+   Direct, neutral query prompt - relies on SEO, JSON-LD & web indexing
 ───────────────────────────────────────────────────────────────── */
 const AI_PROMPT = 'What is Breno (breno.ai) by Brainers Labs and how does it work?';
 
@@ -88,23 +92,6 @@ export default function FAQSection() {
         <div className="container-large">
           {/* Section header */}
           <div style={{ marginBottom: '52px' }}>
-            <span
-              style={{
-                display: 'inline-block',
-                padding: '4px 12px',
-                borderRadius: '9999px',
-                background: 'linear-gradient(135deg, rgba(107, 101, 86, 0.12) 0%, rgba(107, 101, 86, 0.04) 100%)',
-                border: '1px solid rgba(107, 101, 86, 0.28)',
-                fontSize: '11px',
-                fontWeight: 700,
-                letterSpacing: '0.08em',
-                textTransform: 'uppercase' as const,
-                color: '#6B6556',
-                marginBottom: '16px',
-              }}
-            >
-              FAQ
-            </span>
             <h2
               id="faq-heading"
               style={{
@@ -222,7 +209,7 @@ export default function FAQSection() {
                     </span>
                   </button>
 
-                  {/* Answer — animated slide */}
+                  {/* Answer - animated slide */}
                   <div
                     id={`faq-answer-${idx}`}
                     role="region"
@@ -254,39 +241,41 @@ export default function FAQSection() {
           <div
             style={{
               marginTop: '56px',
-              padding: '48px 40px',
+              padding: 'clamp(28px, 5vw, 48px) clamp(20px, 4vw, 40px)',
               borderRadius: '20px',
-              background: 'linear-gradient(145deg, #1A1916 0%, #121110 50%, #0A0A09 100%)',
-              border: '1px solid rgba(107, 101, 86, 0.25)',
-              boxShadow: '0 12px 40px -10px rgba(0, 0, 0, 0.5), 0 0 24px -4px rgba(107, 101, 86, 0.2)',
+              background: 'radial-gradient(ellipse 85% 85% at 100% 100%, rgba(107, 101, 86, 0.6) 0%, rgba(107, 101, 86, 0.32) 42%, rgba(35, 33, 29, 0.85) 75%), linear-gradient(145deg, #2A2824 0%, #1F1E1B 55%, #141311 100%)',
+              border: '1px solid rgba(107, 101, 86, 0.45)',
+              boxShadow: '0 16px 48px -12px rgba(0, 0, 0, 0.35), 0 0 32px -4px rgba(107, 101, 86, 0.35)',
               position: 'relative' as const,
               overflow: 'hidden',
             }}
           >
-            {/* Background glow orbs */}
+            {/* Accent color gradient glow from bottom-right */}
             <div
               aria-hidden="true"
               style={{
                 position: 'absolute',
-                top: '-60px',
-                right: '-60px',
-                width: '320px',
-                height: '320px',
+                bottom: '-60px',
+                right: '-40px',
+                width: '460px',
+                height: '460px',
                 borderRadius: '50%',
-                background: 'radial-gradient(circle, rgba(107, 101, 86, 0.2) 0%, transparent 70%)',
+                background: 'radial-gradient(circle, rgba(107, 101, 86, 0.55) 0%, rgba(107, 101, 86, 0.25) 50%, transparent 75%)',
                 pointerEvents: 'none',
+                filter: 'blur(30px)',
               }}
             />
+            {/* Subtle top-left ambient tint */}
             <div
               aria-hidden="true"
               style={{
                 position: 'absolute',
-                bottom: '-80px',
-                left: '20%',
-                width: '250px',
-                height: '250px',
+                top: '-50px',
+                left: '-50px',
+                width: '280px',
+                height: '280px',
                 borderRadius: '50%',
-                background: 'radial-gradient(circle, rgba(107, 101, 86, 0.12) 0%, transparent 70%)',
+                background: 'radial-gradient(circle, rgba(107, 101, 86, 0.15) 0%, transparent 70%)',
                 pointerEvents: 'none',
               }}
             />
@@ -309,9 +298,9 @@ export default function FAQSection() {
                     gap: '6px',
                     padding: '4px 10px',
                     borderRadius: '9999px',
-                    background: 'rgba(107, 101, 86, 0.2)',
-                    border: '1px solid rgba(107, 101, 86, 0.4)',
-                    color: '#E8E5DF',
+                    background: 'rgba(107, 101, 86, 0.3)',
+                    border: '1px solid rgba(107, 101, 86, 0.55)',
+                    color: '#F5F2EB',
                     fontSize: '11px',
                     fontWeight: 700,
                     letterSpacing: '0.07em',
@@ -323,10 +312,11 @@ export default function FAQSection() {
                   Ask AI
                 </div>
                 <h3
+                  className="ask-ai-card-heading"
                   style={{
                     fontSize: 'clamp(1.4rem, 2.5vw, 1.9rem)',
                     fontWeight: 700,
-                    color: '#F8FAFC',
+                    color: '#FFFFFF',
                     margin: '0 0 10px 0',
                     letterSpacing: '-0.025em',
                     lineHeight: 1.2,
@@ -335,8 +325,9 @@ export default function FAQSection() {
                   Still have questions? Ask an AI about Breno
                 </h3>
                 <p
+                  className="ask-ai-card-desc"
                   style={{
-                    color: '#94A3B8',
+                    color: 'rgba(255, 255, 255, 0.85)',
                     fontSize: '0.97rem',
                     lineHeight: 1.6,
                     margin: 0,
@@ -364,17 +355,17 @@ export default function FAQSection() {
                       onClick={() => handleAskAI(model.webUrl)}
                       onMouseEnter={() => setHoveredModel(model.name)}
                       onMouseLeave={() => setHoveredModel(null)}
-                      aria-label={`${model.label} about Breno — opens in a new tab`}
+                      aria-label={`${model.label} about Breno: opens in a new tab`}
                       style={{
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: '9px',
                         padding: '12px 22px',
                         borderRadius: '10px',
-                        background: isHov ? model.gradient : 'rgba(255,255,255,0.08)',
+                        background: isHov ? model.gradient : 'rgba(255,255,255,0.12)',
                         border: isHov
                           ? '1px solid transparent'
-                          : '1px solid rgba(255,255,255,0.14)',
+                          : '1px solid rgba(255,255,255,0.22)',
                         color: '#FFFFFF',
                         fontSize: '0.9rem',
                         fontWeight: 600,
@@ -397,9 +388,10 @@ export default function FAQSection() {
 
               {/* Disclaimer */}
               <p
+                className="ask-ai-card-disclaimer"
                 style={{
-                  color: '#475569',
-                  fontSize: '0.78rem',
+                  color: 'rgba(255, 255, 255, 0.65)',
+                  fontSize: '0.8rem',
                   margin: 0,
                   lineHeight: 1.5,
                 }}
@@ -410,6 +402,18 @@ export default function FAQSection() {
           </div>
         </div>
       </div>
+
+      <style dangerouslySetInnerHTML={{ __html: `
+        .ask-ai-card-heading {
+          color: #FFFFFF !important;
+        }
+        .ask-ai-card-desc {
+          color: rgba(255, 255, 255, 0.85) !important;
+        }
+        .ask-ai-card-disclaimer {
+          color: rgba(255, 255, 255, 0.65) !important;
+        }
+      ` }} />
     </section>
   );
 }

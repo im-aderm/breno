@@ -20,7 +20,7 @@ export default function Footer() {
     >
       <div className="page-padding" style={{ position: 'relative', zIndex: 2 }}>
         <div
-          className="container-large"
+          className="container-large footer-container-box"
           style={{
             maxWidth: '86rem',
             margin: '0 auto',
@@ -31,6 +31,7 @@ export default function Footer() {
         >
           {/* Top Crossing Horizontal Line: -|------|- */}
           <div
+            className="footer-divider-line"
             style={{
               position: 'relative',
               height: '1px',
@@ -40,6 +41,7 @@ export default function Footer() {
           >
             {/* Left Crosshair Intersection */}
             <span
+              className="footer-crosshair"
               style={{
                 position: 'absolute',
                 left: '48px',
@@ -56,6 +58,7 @@ export default function Footer() {
             </span>
             {/* Right Crosshair Intersection */}
             <span
+              className="footer-crosshair"
               style={{
                 position: 'absolute',
                 right: '48px',
@@ -74,6 +77,7 @@ export default function Footer() {
 
           {/* Main Footer Grid */}
           <div
+            className="footer-main-grid"
             style={{
               display: 'grid',
               gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
@@ -82,13 +86,13 @@ export default function Footer() {
             }}
           >
             {/* Column 1: Brand & Mission */}
-            <div style={{ gridColumn: 'span 2' }}>
+            <div className="footer-brand-col" style={{ gridColumn: 'span 2' }}>
               <Link href="/" className="brand-link" style={{ display: 'inline-block', marginBottom: '16px' }}>
                 <img
                   width="140"
                   height="34"
                   alt="Breno Logo"
-                  src="/images/footer-logo.png"
+                  src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/footer-logo.png"
                   loading="lazy"
                   style={{ objectFit: 'contain' }}
                 />
@@ -194,6 +198,7 @@ export default function Footer() {
 
           {/* Middle Crossing Horizontal Line: -|------|- */}
           <div
+            className="footer-divider-line"
             style={{
               position: 'relative',
               height: '1px',
@@ -203,6 +208,7 @@ export default function Footer() {
           >
             {/* Left Crosshair Intersection */}
             <span
+              className="footer-crosshair"
               style={{
                 position: 'absolute',
                 left: '48px',
@@ -219,6 +225,7 @@ export default function Footer() {
             </span>
             {/* Right Crosshair Intersection */}
             <span
+              className="footer-crosshair"
               style={{
                 position: 'absolute',
                 right: '48px',
@@ -237,6 +244,7 @@ export default function Footer() {
 
           {/* Bottom Bar */}
           <div
+            className="footer-bottom-bar"
             style={{
               padding: '32px 32px',
               display: 'flex',
@@ -274,6 +282,7 @@ export default function Footer() {
 
           {/* Bottom Crossing Horizontal Line: -|------|- */}
           <div
+            className="footer-divider-line"
             style={{
               position: 'relative',
               height: '1px',
@@ -283,6 +292,7 @@ export default function Footer() {
           >
             {/* Left Crosshair Intersection */}
             <span
+              className="footer-crosshair"
               style={{
                 position: 'absolute',
                 left: '48px',
@@ -299,6 +309,7 @@ export default function Footer() {
             </span>
             {/* Right Crosshair Intersection */}
             <span
+              className="footer-crosshair"
               style={{
                 position: 'absolute',
                 right: '48px',
@@ -355,7 +366,7 @@ export default function Footer() {
         }}
       >
         <img
-          src="/images/footer-logo-watermark.png"
+          src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/footer-logo-watermark.png"
           alt=""
           style={{
             width: '100%',
@@ -373,6 +384,41 @@ export default function Footer() {
           }}
         />
       </div>
+
+      <style jsx>{`
+        @media (max-width: 768px) {
+          .footer-container-box {
+            border-left: none !important;
+            border-right: none !important;
+            width: 100% !important;
+          }
+          .footer-divider-line {
+            margin: 0 !important;
+            width: 100% !important;
+          }
+          .footer-crosshair {
+            display: none !important;
+          }
+          .footer-main-grid {
+            display: flex !important;
+            flex-direction: column !important;
+            padding: 40px 0 !important;
+            gap: 36px !important;
+            width: 100% !important;
+          }
+          .footer-brand-col {
+            grid-column: auto !important;
+            max-width: 100% !important;
+          }
+          .footer-bottom-bar {
+            padding: 24px 0 !important;
+            flex-direction: column !important;
+            align-items: flex-start !important;
+            gap: 16px !important;
+            width: 100% !important;
+          }
+        }
+      `}</style>
     </footer>
   );
 }
