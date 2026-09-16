@@ -82,7 +82,17 @@ export async function POST(request: Request) {
       `[Waitlist] Recorded: email=${normalizedEmail} isNew=${isNew} position=${position}`
     );
 
-    // 2. Resend Integration
+    // If user is already registered, inform them without duplicate emails
+    if (!isNew) {
+      return NextResponse.json({
+        success: true,
+        alreadyExists: true,
+        position,
+        message: 'This email is already registered for early access. Your priority spot is saved!',
+      });
+    }
+
+    // 2. Resend Integration (only for new signups)
     const resendApiKey = process.env.RESEND_API_KEY;
     const teamNotificationEmail = process.env.TEAM_EMAIL || 'info@brainerslabs.com';
     const fromEmail = process.env.RESEND_FROM_EMAIL || 'Breno <info@brainerslabs.com>';
@@ -92,7 +102,7 @@ export async function POST(request: Request) {
         const resend = new Resend(resendApiKey);
 
         // A. Send confirmation email to user
-        await resend.emails.send({
+        const userResult = await resend.emails.send({
           from: fromEmail,
           to: normalizedEmail,
           subject: 'Your Breno Early Access Request Has Been Received',
@@ -130,8 +140,14 @@ export async function POST(request: Request) {
           `,
         });
 
+        if (userResult.error) {
+          console.error('[Resend User Email Error]', userResult.error);
+        } else {
+          console.log(`[Resend] Successfully sent confirmation email to ${normalizedEmail}`);
+        }
+
         // B. Send instant notification to team at info@brainerslabs.com
-        await resend.emails.send({
+        const teamResult = await resend.emails.send({
           from: fromEmail,
           to: teamNotificationEmail,
           subject: `🎉 New Breno Waitlist Signup: ${normalizedEmail}`,
@@ -147,7 +163,9 @@ export async function POST(request: Request) {
           `,
         });
 
-        console.log(`[Resend] Successfully sent confirmation and team notification for ${normalizedEmail}`);
+        if (teamResult.error) {
+          console.error('[Resend Team Email Error]', teamResult.error);
+        }
       } catch (resendError) {
         console.error('[Resend Error]', resendError);
         // Do not fail the client response since local storage succeeded
@@ -160,6 +178,8 @@ export async function POST(request: Request) {
 
     return NextResponse.json({
       success: true,
+      alreadyExists: false,
+      position,
       message: 'Your request has been received. An access link will be sent to you when approved.',
     });
   } catch (err) {

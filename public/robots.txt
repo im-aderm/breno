@@ -1,12 +1,12 @@
-# Breno (breno.ai) — Robots Configuration
-# Enterprise AI Intelligence Platform by Brainers Labs
+# Breno (breno.ai) — Robots & Agent Access Configuration
+# Voice-First Context Preservation & Knowledge Portability by Brainers Labs
 
 User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /_next/
 
-# Explicitly allow AI Search Engines & LLM Indexers
+# Explicitly allow AI Agents, Search Engines & LLM Indexers
 User-agent: GPTBot
 Allow: /
 
@@ -43,4 +43,16 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+# Agent & Crawler Sitemaps
 Sitemap: https://breno.ai/sitemap.xml
+# LLM Context Specification: https://breno.ai/llms.txt
+# Full LLM Architecture Specification: https://breno.ai/llms-full.txt

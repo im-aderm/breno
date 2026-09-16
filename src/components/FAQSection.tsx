@@ -142,8 +142,8 @@ export default function FAQSection() {
                       isOpen
                         ? 'rgba(107, 101, 86, 0.05)'
                         : isHovered
-                        ? 'rgba(248, 250, 252, 0.9)'
-                        : '#FFFFFF',
+                          ? 'rgba(248, 250, 252, 0.9)'
+                          : '#FFFFFF',
                     transition: 'background-color 0.15s ease',
                   }}
                   onMouseEnter={() => setHoveredRow(idx)}
@@ -322,7 +322,7 @@ export default function FAQSection() {
                     lineHeight: 1.2,
                   }}
                 >
-                  Still have questions? Ask an AI about Breno
+                  Ask an AI about Breno.
                 </h3>
                 <p
                   className="ask-ai-card-desc"
@@ -334,7 +334,7 @@ export default function FAQSection() {
                     maxWidth: '640px',
                   }}
                 >
-                  Curious what frontier AI models know about Breno? Select your preferred assistant to ask about Breno, our architecture, and Brainers Labs in a new tab.
+                  Curious what AI models know about Breno? Pick your favorite assistant below and ask away!
                 </p>
               </div>
 
@@ -378,32 +378,20 @@ export default function FAQSection() {
                     >
                       {/* Arrow-up-right micro-icon */}
                       <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                        <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                        <path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
                       </svg>
                       {model.label}
                     </button>
                   );
                 })}
               </div>
-
-              {/* Disclaimer */}
-              <p
-                className="ask-ai-card-disclaimer"
-                style={{
-                  color: 'rgba(255, 255, 255, 0.65)',
-                  fontSize: '0.8rem',
-                  margin: 0,
-                  lineHeight: 1.5,
-                }}
-              >
-                Opens in a new tab · A Breno-specific context prompt is pre-filled so the AI gives you accurate, detailed answers.
-              </p>
             </div>
           </div>
         </div>
       </div>
 
-      <style dangerouslySetInnerHTML={{ __html: `
+      <style dangerouslySetInnerHTML={{
+        __html: `
         .ask-ai-card-heading {
           color: #FFFFFF !important;
         }

@@ -5,6 +5,8 @@ import React, { useState, useEffect } from 'react';
 export default function HeroWaitlistForm() {
   const [email, setEmail] = useState('');
   const [showModal, setShowModal] = useState(false);
+  const [alreadyExists, setAlreadyExists] = useState(false);
+  const [submittedEmail, setSubmittedEmail] = useState('');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
   const [focused, setFocused] = useState(false);
@@ -26,6 +28,7 @@ export default function HeroWaitlistForm() {
       setError('Please enter a valid work email');
       return;
     }
+    const currentEmail = email.trim();
     setError('');
     setLoading(true);
 
@@ -33,12 +36,14 @@ export default function HeroWaitlistForm() {
       const res = await fetch('/api/waitlist', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, source: 'hero-inline' }),
+        body: JSON.stringify({ email: currentEmail, source: 'hero-inline' }),
       });
       const data = await res.json();
       if (!res.ok) {
         throw new Error(data.error || 'Failed to submit');
       }
+      setAlreadyExists(Boolean(data.alreadyExists));
+      setSubmittedEmail(currentEmail);
       setShowModal(true);
       setEmail('');
     } catch (err: unknown) {
@@ -228,7 +233,7 @@ export default function HeroWaitlistForm() {
         ` }} />
       </form>
 
-      {/* ================= SUCCESS MODAL POPUP (NO COUNTER) ================= */}
+      {/* ================= SUCCESS / ALREADY REGISTERED MODAL POPUP (LIGHT BG) ================= */}
       {showModal && (
         <div
           role="dialog"
@@ -239,9 +244,9 @@ export default function HeroWaitlistForm() {
             position: 'fixed',
             inset: 0,
             zIndex: 99999,
-            backgroundColor: 'rgba(0, 0, 0, 0.65)',
-            backdropFilter: 'blur(8px)',
-            WebkitBackdropFilter: 'blur(8px)',
+            backgroundColor: 'rgba(0, 0, 0, 0.45)',
+            backdropFilter: 'blur(10px)',
+            WebkitBackdropFilter: 'blur(10px)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -252,11 +257,11 @@ export default function HeroWaitlistForm() {
           <div
             onClick={(e) => e.stopPropagation()}
             style={{
-              backgroundColor: '#0F1117',
-              color: '#FFFFFF',
+              backgroundColor: '#FFFFFF',
+              color: '#0F1117',
               borderRadius: '20px',
-              border: '1px solid rgba(255, 255, 255, 0.14)',
-              boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.05)',
+              border: '1px solid rgba(0, 0, 0, 0.08)',
+              boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(0, 0, 0, 0.04)',
               padding: '36px 32px',
               maxWidth: '440px',
               width: '100%',
@@ -273,9 +278,9 @@ export default function HeroWaitlistForm() {
                 position: 'absolute',
                 top: '16px',
                 right: '16px',
-                background: 'rgba(255, 255, 255, 0.06)',
+                background: 'rgba(0, 0, 0, 0.04)',
                 border: 'none',
-                color: '#9CA3AF',
+                color: '#6B7280',
                 borderRadius: '50%',
                 width: '32px',
                 height: '32px',
@@ -287,62 +292,93 @@ export default function HeroWaitlistForm() {
                 transition: 'all 0.15s ease',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.color = '#FFFFFF';
-                e.currentTarget.style.background = 'rgba(255, 255, 255, 0.15)';
+                e.currentTarget.style.color = '#111827';
+                e.currentTarget.style.background = 'rgba(0, 0, 0, 0.08)';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.color = '#9CA3AF';
-                e.currentTarget.style.background = 'rgba(255, 255, 255, 0.06)';
+                e.currentTarget.style.color = '#6B7280';
+                e.currentTarget.style.background = 'rgba(0, 0, 0, 0.04)';
               }}
             >
               ✕
             </button>
 
-            {/* Checkmark Icon Circle */}
-            <div
-              style={{
-                width: '52px',
-                height: '52px',
-                borderRadius: '50%',
-                backgroundColor: 'rgba(16, 185, 129, 0.12)',
-                border: '1.5px solid rgba(16, 185, 129, 0.35)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                margin: '0 auto 20px auto',
-                color: '#10B981',
-                boxShadow: '0 0 20px rgba(16, 185, 129, 0.2)',
-              }}
-            >
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <polyline points="20 6 9 17 4 12" />
-              </svg>
-            </div>
+            {/* Status Icon Circle */}
+            {alreadyExists ? (
+              <div
+                style={{
+                  width: '56px',
+                  height: '56px',
+                  borderRadius: '50%',
+                  backgroundColor: 'rgba(107, 101, 86, 0.12)',
+                  border: '1.5px solid rgba(107, 101, 86, 0.35)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  margin: '0 auto 20px auto',
+                  color: '#6B6556',
+                }}
+              >
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="12" y1="8" x2="12" y2="12" />
+                  <line x1="12" y1="16" x2="12.01" y2="16" />
+                </svg>
+              </div>
+            ) : (
+              <div
+                style={{
+                  width: '56px',
+                  height: '56px',
+                  borderRadius: '50%',
+                  backgroundColor: '#ECFDF5',
+                  border: '1.5px solid #A7F3D0',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  margin: '0 auto 20px auto',
+                  color: '#059669',
+                  boxShadow: '0 4px 12px rgba(16, 185, 129, 0.15)',
+                }}
+              >
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+            )}
 
             {/* Popup Title */}
             <h3
               id="waitlist-popup-title"
               style={{
-                fontSize: '1.4rem',
+                fontSize: '1.45rem',
                 fontWeight: 700,
-                color: '#FFFFFF',
+                color: '#0F1117',
                 margin: '0 0 10px 0',
-                letterSpacing: '-0.02em',
+                letterSpacing: '-0.025em',
               }}
             >
-              Request Received
+              {alreadyExists ? 'Already on the Waitlist' : 'Request Received'}
             </h3>
 
             {/* Popup Description */}
             <p
               style={{
-                color: '#9CA3AF',
+                color: '#4B5563',
                 fontSize: '0.95rem',
                 lineHeight: 1.6,
                 margin: '0 0 26px 0',
               }}
             >
-              Thank you for requesting early access to Breno. A confirmation email has been sent to your inbox, and an access link will be sent to you as soon as your request is approved.
+              {alreadyExists ? (
+                <>
+                  The email <strong style={{ color: '#0F1117' }}>{submittedEmail}</strong> has already been registered for early access. Your spot in the queue is confirmed, and our engineering team will send onboarding details as soon as your batch is ready.
+                </>
+              ) : (
+                <>
+                  Thank you for requesting early access to Breno. A confirmation email has been dispatched, and an invitation link will be sent to <strong style={{ color: '#0F1117' }}>{submittedEmail}</strong> once approved.
+                </>
+              )}
             </p>
 
             {/* Dismiss Button */}
@@ -352,21 +388,21 @@ export default function HeroWaitlistForm() {
                 width: '100%',
                 padding: '13px 20px',
                 borderRadius: '10px',
-                backgroundColor: '#6B6556',
+                backgroundColor: '#0F1117',
                 color: '#FFFFFF',
                 fontSize: '14px',
                 fontWeight: 600,
-                border: '1px solid rgba(255, 255, 255, 0.12)',
+                border: 'none',
                 cursor: 'pointer',
                 transition: 'all 0.2s ease',
-                boxShadow: '0 4px 16px rgba(107, 101, 86, 0.3)',
+                boxShadow: '0 4px 12px rgba(0, 0, 0, 0.15)',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = '#837B69';
+                e.currentTarget.style.backgroundColor = '#6B6556';
                 e.currentTarget.style.transform = 'translateY(-1px)';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.backgroundColor = '#6B6556';
+                e.currentTarget.style.backgroundColor = '#0F1117';
                 e.currentTarget.style.transform = 'none';
               }}
             >

@@ -23,6 +23,7 @@
 # misc
 .DS_Store
 *.pem
+cta-*.png
 
 # debug
 npm-debug.log*

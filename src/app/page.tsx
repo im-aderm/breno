@@ -464,20 +464,23 @@ export default function Home() {
                 className="homeexp_cta-wrapper"
                 style={{
                   backgroundColor: '#FFFFFF',
-                  backgroundImage: 'url(https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/cta.png)',
+                  backgroundImage: 'linear-gradient(90deg, #FFFFFF 0%, #FFFFFF 48%, rgba(255, 255, 255, 0) 72%), url(https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/cta.png)',
                   backgroundPosition: 'right bottom',
                   backgroundRepeat: 'no-repeat',
                   backgroundSize: 'contain',
                   position: 'relative',
                   overflow: 'hidden',
                   padding: '80px 48px',
+                  minHeight: '360px',
+                  display: 'flex',
+                  alignItems: 'center',
                   borderRadius: '16px',
                   border: '1px solid rgba(0, 0, 0, 0.08)',
                   boxShadow: '0 20px 48px -12px rgba(0, 0, 0, 0.06)',
                 }}
               >
                 <div className="container-xmedium" style={{ width: '100%' }}>
-                  <div className="homeexp_cta_heading-wrapper" style={{ width: '100%' }}>
+                  <div className="homeexp_cta_heading-wrapper" style={{ width: '100%', alignItems: 'center' }}>
                     <h2
                       className="homeexp_resources-heading"
                       style={{
@@ -493,7 +496,17 @@ export default function Home() {
                       <span style={{ display: 'block', whiteSpace: 'nowrap' }}>to experience</span>
                       <span style={{ display: 'block', whiteSpace: 'nowrap' }}>Breno</span>
                     </h2>
-                    <p style={{ color: '#4B5563', fontSize: '1.15rem', lineHeight: 1.5, maxWidth: '620px', margin: '8px 0 20px 0' }}>
+                    <p
+                      style={{
+                        color: '#4B5563',
+                        fontSize: '1.15rem',
+                        lineHeight: 1.5,
+                        width: '100%',
+                        maxWidth: '375px',
+                        flex: '0 1 375px',
+                        margin: '8px 0 20px 0',
+                      }}
+                    >
                       We are onboarding engineering and operations teams into our Private Alpha in weekly batches. Reserve your priority spot today.
                     </p>
                     <HeroWaitlistForm />

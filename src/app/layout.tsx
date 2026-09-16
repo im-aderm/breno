@@ -50,20 +50,43 @@ export const metadata: Metadata = {
     siteName: 'Breno',
     title: 'Breno: Voice-First Context Preservation & Knowledge Portability',
     description:
-      'Breno connects to your existing tools and creates a persistent AI memory layer that keeps your context ready wherever you work with human approval. Currently accepting Private Alpha applications.',
-    images: [{ url: '/images/breno-og.png', width: 1200, height: 630, alt: 'Breno: Enterprise AI Platform by Brainers Labs' }],
+      'Breno is a voice-first context preservation and knowledge portability platform by Brainers Labs. It connects to Slack, GitHub, Jira, Google Workspace, Notion, and more, creating a persistent memory layer that keeps your decisions and context ready wherever you work. Currently in Private Alpha.',
+    images: [
+      {
+        url: '/breno-og.png',
+        width: 1200,
+        height: 630,
+        type: 'image/png',
+        alt: 'Breno: Voice-First Context Preservation & Knowledge Portability by Brainers Labs',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Breno: Voice-First Context Preservation & Knowledge Portability',
     description:
-      'Breno connects Slack, GitHub, Jira, Google Workspace and more into a single persistent memory layer. Voice-first in any language. Private Alpha now open.',
-    images: ['/images/breno-og.png'],
+      'Breno connects Slack, GitHub, Jira, Google Workspace and more into a single persistent memory layer. Voice-first in any language with human-in-the-loop signoff. Private Alpha now open.',
+    creator: '@BrainersLabs',
+    site: '@BrainersLabs',
+    images: [
+      {
+        url: '/breno-og.png',
+        width: 1200,
+        height: 630,
+        alt: 'Breno: Voice-First Context Preservation & Knowledge Portability by Brainers Labs',
+      },
+    ],
   },
   robots: {
     index: true,
     follow: true,
-    googleBot: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large', 'max-video-preview': -1 },
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-snippet': -1,
+      'max-image-preview': 'large',
+      'max-video-preview': -1,
+    },
   },
   icons: {
     icon: [
@@ -72,6 +95,11 @@ export const metadata: Metadata = {
     ],
     shortcut: 'https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png',
     apple: 'https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png',
+  },
+  other: {
+    'theme-color': '#090A0F',
+    'apple-mobile-web-app-capable': 'yes',
+    'apple-mobile-web-app-status-bar-style': 'black-translucent',
   },
 };
 
@@ -85,6 +113,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <link rel="icon" type="image/png" href="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png" />
         <link rel="shortcut icon" href="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png" />
         <link rel="apple-touch-icon" href="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png" />
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context Specification" />
+        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Full LLM Architecture Specification" />
         {/* ── AI & Search Engine Structured Data (JSON-LD) ── */}
         <script
           type="application/ld+json"
