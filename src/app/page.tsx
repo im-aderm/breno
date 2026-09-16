@@ -2,14 +2,16 @@ import React from 'react';
 import HeroTypingInitializer from '../components/HeroTypingInitializer';
 import HeroWaitlistForm from '../components/HeroWaitlistForm';
 import FAQSection from '../components/FAQSection';
+import HeroDotMatrixAnimation from '../components/HeroDotMatrixAnimation';
 
 export default function Home() {
   return (
     <>
       <main id="main" className="main-wrapper">
         {/* ================= HERO SECTION ================= */}
-        <section className="section_homeexp_hero">
-          <div className="page-padding">
+        <section className="section_homeexp_hero" style={{ position: 'relative', overflow: 'hidden' }}>
+          <HeroDotMatrixAnimation />
+          <div className="page-padding" style={{ position: 'relative', zIndex: 1 }}>
             <div className="container-large">
               <div className="margin-top-nav">
                 <div className="padding-section-xslarge adjusted-padding">
