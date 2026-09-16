@@ -95,25 +95,19 @@ export default function HeroDotMatrixAnimation() {
       const cols = Math.ceil(width / spacing);
       const rows = Math.ceil(height / spacing);
 
-      // Quantized color buckets for efficient batch drawing
-      // 10 buckets representing activation levels from 0 to 1
-      const BUCKET_COUNT = 10;
+      // Quantized color/alpha buckets for high-performance 60 FPS batch drawing
+      const BUCKET_COUNT = 12;
       type DotBatch = { x: number; y: number; r: number };
       const batches: DotBatch[][] = Array.from({ length: BUCKET_COUNT }, () => []);
 
       for (let c = 0; c < cols; c++) {
         const x = c * spacing + (spacing / 2);
-        const nx = x / width; // 0.0 (left) to 1.0 (right)
+        const nx = Math.max(0, Math.min(1, x / width)); // 0.0 (left) to 1.0 (right)
 
-        // Strict spatial filter:
-        // Left side (< 0.32) is completely clear for headline, description & CTA form.
-        // Left-center (0.32 - 0.55): faint, restrained transition.
-        // Center-right (0.55 - 0.78): clearly visible wave motion.
-        // Right edge (0.78 - 1.0): strongest visual activity.
-        if (nx < 0.30) continue;
-
-        const normX = (nx - 0.30) / 0.70; // 0.0 at nx=0.30, 1.0 at nx=1.0
-        const spatialWeight = Math.pow(normX, 1.55);
+        // Spanning the entire hero width:
+        // Left side (nx < 0.4): minimal, delicate, unobtrusive dots (radius ~0.75-1.1px, alpha ~0.05-0.18)
+        // Center to Right: smoothly ramps up into the rich generative wave dynamics
+        const spatialWeight = 0.08 + 0.92 * Math.pow(nx, 1.35);
 
         for (let r = 0; r < rows; r++) {
           const y = r * spacing + (spacing / 2);
@@ -121,99 +115,101 @@ export default function HeroDotMatrixAnimation() {
 
           // Gentle vertical attenuation near top/bottom boundaries
           const verticalWeight = Math.sin(Math.PI * Math.max(0, Math.min(1, ny)));
-          const edgeSoftness = Math.pow(verticalWeight, 0.35);
-
-          const finalSpatialFilter = spatialWeight * edgeSoftness;
-          if (finalSpatialFilter < 0.02) continue;
+          const edgeSoftness = 0.35 + 0.65 * Math.pow(verticalWeight, 0.4);
 
           // ================= MOTION MECHANICS (RIGHT TO LEFT) =================
-          // Waves moving from right to left: phase depends on (x + speed * t)
+          // Waves propagating from right to left across the entire field
           
           // 1. Primary broad traveling wave front moving leftward
-          const wave1 = Math.sin((x + t * 85) * 0.013 + Math.cos(y * 0.01 + t * 0.4) * 1.6);
+          const wave1 = Math.sin((x + t * 80) * 0.012 + Math.cos(y * 0.01 + t * 0.35) * 1.5);
 
           // 2. Secondary diagonal ripple traveling right-to-left
-          const wave2 = Math.sin((x * 0.85 + y * 0.45 + t * 120) * 0.02);
+          const wave2 = Math.sin((x * 0.85 + y * 0.45 + t * 115) * 0.018);
 
-          // 3. Periodic generative creation packet sweeping across right area
-          // Pulses emerge on the right and travel toward the center
-          const packetPeriod = width * 1.1;
-          const packetTravel = ((width - x) + t * 95) % packetPeriod;
-          const packetDist = Math.abs(packetTravel - width * 0.4);
-          const wavePacket = Math.exp(-Math.pow(packetDist / (width * 0.22), 2));
+          // 3. Periodic generative creation packet sweeping across
+          const packetPeriod = width * 1.15;
+          const packetTravel = ((width - x) + t * 90) % packetPeriod;
+          const packetDist = Math.abs(packetTravel - width * 0.42);
+          const wavePacket = Math.exp(-Math.pow(packetDist / (width * 0.24), 2));
 
           // 4. Subtle ambient breathing ripple
-          const waveBreathe = Math.sin(y * 0.018 - t * 0.6) * Math.cos(x * 0.008 + t * 0.25);
+          const waveBreathe = Math.sin(y * 0.016 - t * 0.5) * Math.cos(x * 0.008 + t * 0.25);
 
           // Combine raw wave energy normalized to [0, 1]
           const rawEnergy = Math.max(
             0,
             Math.min(
               1,
-              0.40 * (wave1 * 0.5 + 0.5) +
-              0.25 * (wave2 * 0.5 + 0.5) +
-              0.25 * wavePacket +
-              0.10 * (waveBreathe * 0.5 + 0.5)
+              0.38 * (wave1 * 0.5 + 0.5) +
+              0.26 * (wave2 * 0.5 + 0.5) +
+              0.24 * wavePacket +
+              0.12 * (waveBreathe * 0.5 + 0.5)
             )
           );
 
-          // Activation level combines raw wave energy with spatial restriction
-          const activation = rawEnergy * finalSpatialFilter;
+          // Activation level: minimal baseline on the left, full power on the right
+          const activation = rawEnergy * spatialWeight * edgeSoftness;
 
-          // Base dormant dots have faint presence on the right, zero on the left
-          const baseAlpha = 0.07 * finalSpatialFilter;
-          const activeAlpha = activation * 0.88;
-          const totalAlpha = baseAlpha + activeAlpha;
+          // Dot radius:
+          // Left side: tiny base 0.75px, growing at most to ~1.2px
+          // Right side: base 1.1px, growing up to ~3.6px during wave crests
+          const baseRadius = 0.75 + 0.35 * nx;
+          const maxGrowth = 0.40 + 2.35 * Math.pow(nx, 1.25);
+          const dotRadius = baseRadius + activation * maxGrowth;
 
-          if (totalAlpha < 0.025) continue;
+          // Dynamic alpha calculation:
+          // Left side: strictly minimal between 0.05 and 0.18 (completely unobtrusive behind text)
+          // Center: smooth transition 0.20 to 0.45
+          // Right: expressive peak up to 0.82
+          const baseAlpha = 0.045 + 0.045 * nx;
+          const activeAlpha = activation * (0.22 + 0.62 * nx);
+          const totalAlpha = Math.min(0.85, baseAlpha + activeAlpha);
 
-          // Dynamic radius expansion:
-          // Unlit dot radius: ~1.1px
-          // Fully illuminated dot radius: ~3.8px
-          const dotRadius = 1.1 + activation * 2.7;
-
-          // Sort into quantized bucket based on activation level
+          // Map totalAlpha to bucket index
           const bucketIdx = Math.min(
             BUCKET_COUNT - 1,
-            Math.floor(activation * (BUCKET_COUNT - 0.001))
+            Math.floor((totalAlpha / 0.85) * (BUCKET_COUNT - 0.001))
           );
 
           batches[bucketIdx].push({ x, y, r: dotRadius });
         }
       }
 
-      // Render batches with single fill calls
+      // Render buckets
       for (let b = 0; b < BUCKET_COUNT; b++) {
         const batch = batches[b];
         if (batch.length === 0) continue;
 
         const normalizedLevel = b / (BUCKET_COUNT - 1); // 0.0 to 1.0
 
-        // Color interpolation according to illumination level
+        // Smooth color interpolation across levels:
+        // - Levels 0.0 to 0.25: soft stone (#ABA9AD) with minimal alpha (minimal on left)
+        // - Levels 0.25 to 0.65: brand accent #6B6556 and #8C8573
+        // - Levels 0.65 to 1.00: deep charcoal #22201B / #3D3930 at wave crests
         let rVal: number, gVal: number, bVal: number;
         let alpha: number;
 
-        if (normalizedLevel < 0.35) {
-          // Low activation: soft neutral stone (#ABA9AD) with low opacity
-          const factor = normalizedLevel / 0.35;
-          rVal = Math.round(COLOR_STONE[0] + (COLOR_ACCENT[0] - COLOR_STONE[0]) * factor);
-          gVal = Math.round(COLOR_STONE[1] + (COLOR_ACCENT[1] - COLOR_STONE[1]) * factor);
-          bVal = Math.round(COLOR_STONE[2] + (COLOR_ACCENT[2] - COLOR_STONE[2]) * factor);
-          alpha = 0.12 + normalizedLevel * 0.35;
-        } else if (normalizedLevel < 0.75) {
-          // Medium activation: warm brand accent #6B6556
-          const factor = (normalizedLevel - 0.35) / 0.40;
+        if (normalizedLevel < 0.25) {
+          // Minimal baseline (under typography / left side): very faint stone
+          const factor = normalizedLevel / 0.25;
+          rVal = Math.round(COLOR_STONE[0] + (COLOR_ACCENT[0] - COLOR_STONE[0]) * (factor * 0.4));
+          gVal = Math.round(COLOR_STONE[1] + (COLOR_ACCENT[1] - COLOR_STONE[1]) * (factor * 0.4));
+          bVal = Math.round(COLOR_STONE[2] + (COLOR_ACCENT[2] - COLOR_STONE[2]) * (factor * 0.4));
+          alpha = 0.05 + factor * 0.12; // 0.05 to 0.17
+        } else if (normalizedLevel < 0.65) {
+          // Medium level: signature #6B6556
+          const factor = (normalizedLevel - 0.25) / 0.40;
           rVal = Math.round(COLOR_ACCENT[0] + (COLOR_LIGHT[0] - COLOR_ACCENT[0]) * factor);
           gVal = Math.round(COLOR_ACCENT[1] + (COLOR_LIGHT[1] - COLOR_ACCENT[1]) * factor);
           bVal = Math.round(COLOR_ACCENT[2] + (COLOR_LIGHT[2] - COLOR_ACCENT[2]) * factor);
-          alpha = 0.45 + factor * 0.35;
+          alpha = 0.18 + factor * 0.32; // 0.18 to 0.50
         } else {
-          // Peak activation (wave crest): deep charcoal #22201B / #3D3930
-          const factor = (normalizedLevel - 0.75) / 0.25;
+          // Peak wave crests: deep charcoal #22201B
+          const factor = (normalizedLevel - 0.65) / 0.35;
           rVal = Math.round(COLOR_LIGHT[0] + (COLOR_DEEP[0] - COLOR_LIGHT[0]) * factor);
           gVal = Math.round(COLOR_LIGHT[1] + (COLOR_DEEP[1] - COLOR_LIGHT[1]) * factor);
           bVal = Math.round(COLOR_LIGHT[2] + (COLOR_DEEP[2] - COLOR_LIGHT[2]) * factor);
-          alpha = 0.80 + factor * 0.18;
+          alpha = 0.52 + factor * 0.30; // 0.52 to 0.82
         }
 
         ctx.fillStyle = `rgba(${rVal}, ${gVal}, ${bVal}, ${alpha.toFixed(3)})`;
