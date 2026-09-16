@@ -90,11 +90,11 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: 'https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png', type: 'image/png' },
-      { url: '/favicon.ico', sizes: '256x256' },
+      { url: '/favicon.ico?v=2' },
+      { url: '/favicon.png?v=2', type: 'image/png' },
     ],
-    shortcut: 'https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png',
-    apple: 'https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png',
+    shortcut: '/favicon.ico?v=2',
+    apple: '/favicon.png?v=2',
   },
   other: {
     'theme-color': '#090A0F',
@@ -110,9 +110,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable}`}
     >
       <head>
-        <link rel="icon" type="image/png" href="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png" />
-        <link rel="shortcut icon" href="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png" />
-        <link rel="apple-touch-icon" href="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/favicon.png" />
+        <link rel="icon" type="image/png" href="/favicon.png?v=2" />
+        <link rel="icon" type="image/x-icon" href="/favicon.ico?v=2" />
+        <link rel="shortcut icon" href="/favicon.ico?v=2" />
+        <link rel="apple-touch-icon" href="/favicon.png?v=2" />
         <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context Specification" />
         <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Full LLM Architecture Specification" />
         {/* ── AI & Search Engine Structured Data (JSON-LD) ── */}
