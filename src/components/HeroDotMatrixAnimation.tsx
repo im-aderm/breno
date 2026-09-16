@@ -102,22 +102,18 @@ export default function HeroDotMatrixAnimation() {
 
       for (let c = 0; c < cols; c++) {
         const x = c * spacing + (spacing / 2);
-        const nx = Math.max(0, Math.min(1, x / width)); // 0.0 (left of 3/4 container) to 1.0 (right edge)
-
-        // Smooth fade on the left edge (nx < 0.12) to gracefully blend with the text area
-        const leftEdgeFade = Math.min(1, Math.max(0, nx / 0.12));
+        const nx = Math.max(0, Math.min(1, x / width)); // 0.0 (left) to 1.0 (right)
 
         for (let r = 0; r < rows; r++) {
           const y = r * spacing + (spacing / 2);
-          const ny = Math.max(0, Math.min(1, y / height));
+          const ny = Math.max(0, Math.min(1, y / height)); // 0.0 (top) to 1.0 (bottom)
 
-          // Gentle edge fading near bottom (ny > 0.88) and top (ny < 0.05)
-          const bottomEdgeFade = Math.min(1, Math.max(0, (1 - ny) / 0.12));
-          const topEdgeFade = Math.min(1, Math.max(0, ny / 0.05));
-          const boundaryFade = leftEdgeFade * bottomEdgeFade * (0.85 + 0.15 * topEdgeFade);
+          // Gentle bottom boundary fade near the section end (ny > 0.88)
+          const bottomFade = Math.min(1, Math.max(0, (1 - ny) / 0.12));
 
-          // Spatial weight across the 3/4 area: fully active and clearly visible everywhere
-          const spatialWeight = 0.70 + 0.30 * nx;
+          // Natural spatial weight across the hero, gracefully modulated by bottom fade
+          const spatialWeight = (0.40 + 0.60 * nx) * bottomFade;
+          if (spatialWeight < 0.02) continue;
 
           // ================= MOTION MECHANICS (RIGHT TO LEFT) =================
           // Waves propagating from right to left across the field
@@ -149,20 +145,20 @@ export default function HeroDotMatrixAnimation() {
             )
           );
 
-          // Full activation across the 3/4 region with gentle edge softening
-          const activation = rawEnergy * spatialWeight * boundaryFade;
+          // Full activation across field
+          const activation = rawEnergy * spatialWeight;
 
           // Dynamic radius:
-          // Base dot radius ~1.35px (crisp and visible grid)
+          // Base dot radius ~1.35px (crisp, clearly visible grid)
           // Peak wave crest expands up to ~3.8px
           const baseRadius = 1.35;
           const maxGrowth = 2.45;
-          const dotRadius = Math.max(0.6, (baseRadius + activation * maxGrowth) * boundaryFade);
+          const dotRadius = Math.max(0.6, baseRadius + activation * maxGrowth);
 
           // Dynamic alpha calculation:
-          // Base grid alpha ~0.18 (distinctly visible stone grid)
+          // Base grid alpha ~0.18
           // Active wave alpha rises up to ~0.88 for striking wave contrast
-          const baseAlpha = 0.18 * boundaryFade;
+          const baseAlpha = 0.18 * spatialWeight;
           const activeAlpha = activation * 0.67;
           const totalAlpha = Math.min(0.88, baseAlpha + activeAlpha);
 
@@ -209,7 +205,7 @@ export default function HeroDotMatrixAnimation() {
           const factor = (normalizedLevel - 0.68) / 0.32;
           rVal = Math.round(COLOR_ACCENT[0] + (COLOR_DEEP[0] - COLOR_ACCENT[0]) * factor);
           gVal = Math.round(COLOR_ACCENT[1] + (COLOR_DEEP[1] - COLOR_ACCENT[1]) * factor);
-          bVal = Math.round(COLOR_ACCENT[2] + (COLOR_DEEP[2] - COLOR_DEEP[2]) * factor);
+          bVal = Math.round(COLOR_ACCENT[2] + (COLOR_DEEP[2] - COLOR_ACCENT[2]) * factor);
           alpha = 0.64 + factor * 0.24; // 0.64 to 0.88
         }
 
@@ -243,15 +239,17 @@ export default function HeroDotMatrixAnimation() {
       style={{
         position: 'absolute',
         top: 0,
+        left: 0,
         right: 0,
-        width: '75%',
-        height: '75%',
+        bottom: 0,
+        width: '100%',
+        height: '100%',
         overflow: 'hidden',
         pointerEvents: 'none',
         userSelect: 'none',
         zIndex: 0,
-        maskImage: 'linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.95) 85%, transparent 100%)',
-        WebkitMaskImage: 'linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.95) 85%, transparent 100%)',
+        maskImage: 'linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.95) 88%, transparent 100%)',
+        WebkitMaskImage: 'linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.95) 88%, transparent 100%)',
       }}
     >
       <canvas
@@ -261,6 +259,21 @@ export default function HeroDotMatrixAnimation() {
           width: '100%',
           height: '100%',
           pointerEvents: 'none',
+        }}
+      />
+      {/* Gradient overlay from left to right: 90% opacity from the left, 75% then 0% in the right */}
+      <div
+        aria-hidden="true"
+        style={{
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
+          width: '100%',
+          height: '100%',
+          pointerEvents: 'none',
+          background: 'linear-gradient(to right, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.75) 50%, rgba(255, 255, 255, 0) 100%)',
         }}
       />
     </div>

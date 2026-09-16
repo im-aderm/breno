@@ -24,7 +24,7 @@ export default function Home() {
                           textAlign: 'left',
                           marginLeft: 0,
                           width: '100%',
-                          maxWidth: '1080px',
+                          maxWidth: '740px',
                         }}
                       >
                         <div
