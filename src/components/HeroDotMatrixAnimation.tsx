@@ -102,23 +102,25 @@ export default function HeroDotMatrixAnimation() {
 
       for (let c = 0; c < cols; c++) {
         const x = c * spacing + (spacing / 2);
-        const nx = Math.max(0, Math.min(1, x / width)); // 0.0 (left) to 1.0 (right)
+        const nx = Math.max(0, Math.min(1, x / width)); // 0.0 (left of 3/4 container) to 1.0 (right edge)
 
-        // Spanning the entire hero width:
-        // Left side (nx < 0.4): minimal, delicate, unobtrusive dots (radius ~0.75-1.1px, alpha ~0.05-0.18)
-        // Center to Right: smoothly ramps up into the rich generative wave dynamics
-        const spatialWeight = 0.08 + 0.92 * Math.pow(nx, 1.35);
+        // Smooth fade on the left edge (nx < 0.12) to gracefully blend with the text area
+        const leftEdgeFade = Math.min(1, Math.max(0, nx / 0.12));
 
         for (let r = 0; r < rows; r++) {
           const y = r * spacing + (spacing / 2);
-          const ny = y / height;
+          const ny = Math.max(0, Math.min(1, y / height));
 
-          // Gentle vertical attenuation near top/bottom boundaries
-          const verticalWeight = Math.sin(Math.PI * Math.max(0, Math.min(1, ny)));
-          const edgeSoftness = 0.35 + 0.65 * Math.pow(verticalWeight, 0.4);
+          // Gentle edge fading near bottom (ny > 0.88) and top (ny < 0.05)
+          const bottomEdgeFade = Math.min(1, Math.max(0, (1 - ny) / 0.12));
+          const topEdgeFade = Math.min(1, Math.max(0, ny / 0.05));
+          const boundaryFade = leftEdgeFade * bottomEdgeFade * (0.85 + 0.15 * topEdgeFade);
+
+          // Spatial weight across the 3/4 area: fully active and clearly visible everywhere
+          const spatialWeight = 0.70 + 0.30 * nx;
 
           // ================= MOTION MECHANICS (RIGHT TO LEFT) =================
-          // Waves propagating from right to left across the entire field
+          // Waves propagating from right to left across the field
           
           // 1. Primary broad traveling wave front moving leftward
           const wave1 = Math.sin((x + t * 80) * 0.012 + Math.cos(y * 0.01 + t * 0.35) * 1.5);
@@ -127,48 +129,47 @@ export default function HeroDotMatrixAnimation() {
           const wave2 = Math.sin((x * 0.85 + y * 0.45 + t * 115) * 0.018);
 
           // 3. Periodic generative creation packet sweeping across
-          const packetPeriod = width * 1.15;
-          const packetTravel = ((width - x) + t * 90) % packetPeriod;
-          const packetDist = Math.abs(packetTravel - width * 0.42);
-          const wavePacket = Math.exp(-Math.pow(packetDist / (width * 0.24), 2));
+          const packetPeriod = width * 1.2;
+          const packetTravel = ((width - x) + t * 85) % packetPeriod;
+          const packetDist = Math.abs(packetTravel - width * 0.45);
+          const wavePacket = Math.exp(-Math.pow(packetDist / (width * 0.28), 2));
 
-          // 4. Subtle ambient breathing ripple
+          // 4. Ambient breathing ripple
           const waveBreathe = Math.sin(y * 0.016 - t * 0.5) * Math.cos(x * 0.008 + t * 0.25);
 
-          // Combine raw wave energy normalized to [0, 1]
+          // Combine wave energy normalized to [0, 1]
           const rawEnergy = Math.max(
             0,
             Math.min(
               1,
-              0.38 * (wave1 * 0.5 + 0.5) +
+              0.34 * (wave1 * 0.5 + 0.5) +
               0.26 * (wave2 * 0.5 + 0.5) +
-              0.24 * wavePacket +
+              0.28 * wavePacket +
               0.12 * (waveBreathe * 0.5 + 0.5)
             )
           );
 
-          // Activation level: minimal baseline on the left, full power on the right
-          const activation = rawEnergy * spatialWeight * edgeSoftness;
+          // Full activation across the 3/4 region with gentle edge softening
+          const activation = rawEnergy * spatialWeight * boundaryFade;
 
-          // Dot radius:
-          // Left side: tiny base 0.75px, growing at most to ~1.2px
-          // Right side: base 1.1px, growing up to ~3.6px during wave crests
-          const baseRadius = 0.75 + 0.35 * nx;
-          const maxGrowth = 0.40 + 2.35 * Math.pow(nx, 1.25);
-          const dotRadius = baseRadius + activation * maxGrowth;
+          // Dynamic radius:
+          // Base dot radius ~1.35px (crisp and visible grid)
+          // Peak wave crest expands up to ~3.8px
+          const baseRadius = 1.35;
+          const maxGrowth = 2.45;
+          const dotRadius = Math.max(0.6, (baseRadius + activation * maxGrowth) * boundaryFade);
 
           // Dynamic alpha calculation:
-          // Left side: strictly minimal between 0.05 and 0.18 (completely unobtrusive behind text)
-          // Center: smooth transition 0.20 to 0.45
-          // Right: expressive peak up to 0.82
-          const baseAlpha = 0.045 + 0.045 * nx;
-          const activeAlpha = activation * (0.22 + 0.62 * nx);
-          const totalAlpha = Math.min(0.85, baseAlpha + activeAlpha);
+          // Base grid alpha ~0.18 (distinctly visible stone grid)
+          // Active wave alpha rises up to ~0.88 for striking wave contrast
+          const baseAlpha = 0.18 * boundaryFade;
+          const activeAlpha = activation * 0.67;
+          const totalAlpha = Math.min(0.88, baseAlpha + activeAlpha);
 
           // Map totalAlpha to bucket index
           const bucketIdx = Math.min(
             BUCKET_COUNT - 1,
-            Math.floor((totalAlpha / 0.85) * (BUCKET_COUNT - 0.001))
+            Math.floor((totalAlpha / 0.88) * (BUCKET_COUNT - 0.001))
           );
 
           batches[bucketIdx].push({ x, y, r: dotRadius });
@@ -183,33 +184,33 @@ export default function HeroDotMatrixAnimation() {
         const normalizedLevel = b / (BUCKET_COUNT - 1); // 0.0 to 1.0
 
         // Smooth color interpolation across levels:
-        // - Levels 0.0 to 0.25: soft stone (#ABA9AD) with minimal alpha (minimal on left)
-        // - Levels 0.25 to 0.65: brand accent #6B6556 and #8C8573
-        // - Levels 0.65 to 1.00: deep charcoal #22201B / #3D3930 at wave crests
+        // - Levels 0.0 to 0.28: warm neutral stone #8C8573
+        // - Levels 0.28 to 0.68: Breno brand accent #6B6556
+        // - Levels 0.68 to 1.00: deep charcoal #22201B at wave crests
         let rVal: number, gVal: number, bVal: number;
         let alpha: number;
 
-        if (normalizedLevel < 0.25) {
-          // Minimal baseline (under typography / left side): very faint stone
-          const factor = normalizedLevel / 0.25;
-          rVal = Math.round(COLOR_STONE[0] + (COLOR_ACCENT[0] - COLOR_STONE[0]) * (factor * 0.4));
-          gVal = Math.round(COLOR_STONE[1] + (COLOR_ACCENT[1] - COLOR_STONE[1]) * (factor * 0.4));
-          bVal = Math.round(COLOR_STONE[2] + (COLOR_ACCENT[2] - COLOR_STONE[2]) * (factor * 0.4));
-          alpha = 0.05 + factor * 0.12; // 0.05 to 0.17
-        } else if (normalizedLevel < 0.65) {
-          // Medium level: signature #6B6556
-          const factor = (normalizedLevel - 0.25) / 0.40;
-          rVal = Math.round(COLOR_ACCENT[0] + (COLOR_LIGHT[0] - COLOR_ACCENT[0]) * factor);
-          gVal = Math.round(COLOR_ACCENT[1] + (COLOR_LIGHT[1] - COLOR_ACCENT[1]) * factor);
-          bVal = Math.round(COLOR_ACCENT[2] + (COLOR_LIGHT[2] - COLOR_ACCENT[2]) * factor);
-          alpha = 0.18 + factor * 0.32; // 0.18 to 0.50
+        if (normalizedLevel < 0.28) {
+          // Visible baseline: warm neutral stone
+          const factor = normalizedLevel / 0.28;
+          rVal = Math.round(COLOR_STONE[0] + (COLOR_LIGHT[0] - COLOR_STONE[0]) * factor);
+          gVal = Math.round(COLOR_STONE[1] + (COLOR_LIGHT[1] - COLOR_STONE[1]) * factor);
+          bVal = Math.round(COLOR_STONE[2] + (COLOR_LIGHT[2] - COLOR_STONE[2]) * factor);
+          alpha = 0.20 + factor * 0.14; // 0.20 to 0.34
+        } else if (normalizedLevel < 0.68) {
+          // Dynamic wave bodies: signature #6B6556
+          const factor = (normalizedLevel - 0.28) / 0.40;
+          rVal = Math.round(COLOR_LIGHT[0] + (COLOR_ACCENT[0] - COLOR_LIGHT[0]) * factor);
+          gVal = Math.round(COLOR_LIGHT[1] + (COLOR_ACCENT[1] - COLOR_LIGHT[1]) * factor);
+          bVal = Math.round(COLOR_LIGHT[2] + (COLOR_ACCENT[2] - COLOR_LIGHT[2]) * factor);
+          alpha = 0.34 + factor * 0.30; // 0.34 to 0.64
         } else {
           // Peak wave crests: deep charcoal #22201B
-          const factor = (normalizedLevel - 0.65) / 0.35;
-          rVal = Math.round(COLOR_LIGHT[0] + (COLOR_DEEP[0] - COLOR_LIGHT[0]) * factor);
-          gVal = Math.round(COLOR_LIGHT[1] + (COLOR_DEEP[1] - COLOR_LIGHT[1]) * factor);
-          bVal = Math.round(COLOR_LIGHT[2] + (COLOR_DEEP[2] - COLOR_LIGHT[2]) * factor);
-          alpha = 0.52 + factor * 0.30; // 0.52 to 0.82
+          const factor = (normalizedLevel - 0.68) / 0.32;
+          rVal = Math.round(COLOR_ACCENT[0] + (COLOR_DEEP[0] - COLOR_ACCENT[0]) * factor);
+          gVal = Math.round(COLOR_ACCENT[1] + (COLOR_DEEP[1] - COLOR_ACCENT[1]) * factor);
+          bVal = Math.round(COLOR_ACCENT[2] + (COLOR_DEEP[2] - COLOR_DEEP[2]) * factor);
+          alpha = 0.64 + factor * 0.24; // 0.64 to 0.88
         }
 
         ctx.fillStyle = `rgba(${rVal}, ${gVal}, ${bVal}, ${alpha.toFixed(3)})`;
@@ -242,11 +243,9 @@ export default function HeroDotMatrixAnimation() {
       style={{
         position: 'absolute',
         top: 0,
-        left: 0,
         right: 0,
-        bottom: 0,
-        width: '100%',
-        height: '100%',
+        width: '75%',
+        height: '75%',
         overflow: 'hidden',
         pointerEvents: 'none',
         userSelect: 'none',
