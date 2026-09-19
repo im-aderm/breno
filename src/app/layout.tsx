@@ -53,7 +53,7 @@ export const metadata: Metadata = {
       'Breno is a voice-first context preservation and knowledge portability platform by Brainers Labs. It connects to Slack, GitHub, Jira, Google Workspace, Notion, and more, creating a persistent memory layer that keeps your decisions and context ready wherever you work. Currently in Private Alpha.',
     images: [
       {
-        url: '/brand-reference/social-media-card-original.png',
+        url: '/brand/social-media-card.png',
         width: 1200,
         height: 630,
         type: 'image/png',
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     site: '@BrainersLabs',
     images: [
       {
-        url: '/brand-reference/social-media-card-original.png',
+        url: '/brand/social-media-card.png',
         width: 1200,
         height: 630,
         alt: 'Breno: Voice-First Context Preservation & Knowledge Portability by Brainers Labs',
