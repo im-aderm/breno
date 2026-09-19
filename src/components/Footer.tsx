@@ -11,8 +11,8 @@ export default function Footer() {
       id="footer"
       className="footer-24"
       style={{
-        backgroundColor: '#0F0F10',
-        color: '#9CA3AF',
+        backgroundColor: '#0A1020',
+        color: 'rgba(255, 255, 255, 0.70)',
         padding: 0,
         position: 'relative',
         overflow: 'hidden',
@@ -92,17 +92,17 @@ export default function Footer() {
                   width="140"
                   height="34"
                   alt="Breno Logo"
-                  src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/footer-logo.png"
+                  src="/brand/footer-logo.png"
                   loading="lazy"
                   style={{ objectFit: 'contain' }}
                 />
               </Link>
-              <p style={{ color: '#9CA3AF', fontSize: '14px', lineHeight: 1.65, maxWidth: '380px', margin: '0 0 20px 0' }}>
+              <p style={{ color: 'rgba(255, 255, 255, 0.70)', fontSize: '14px', lineHeight: 1.65, maxWidth: '380px', margin: '0 0 20px 0' }}>
                 Autonomous intelligence for high-velocity teams. Understands institutional context, preserves commitments, and moves work forward with strict human sign-off.
               </p>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#10B981', display: 'inline-block', boxShadow: '0 0 8px #10B981' }} />
-                <span style={{ fontSize: '13px', color: '#D1D5DB' }}>
+                <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#4B7BFF', display: 'inline-block', boxShadow: '0 0 8px rgba(75, 123, 255, 0.28)' }} />
+                <span style={{ fontSize: '13px', color: 'rgba(255, 255, 255, 0.85)' }}>
                   Private Alpha Cohort 01 Active
                 </span>
               </div>
@@ -115,32 +115,32 @@ export default function Footer() {
               </h4>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '12px', fontSize: '14px' }}>
                 <li>
-                  <a href="#problem-statement" style={{ color: '#9CA3AF', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = '#9CA3AF')}>
+                  <a href="#problem-statement" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                     The Problem
                   </a>
                 </li>
                 <li>
-                  <a href="#solution" style={{ color: '#9CA3AF', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = '#9CA3AF')}>
+                  <a href="#solution" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                     Intelligence Platform
                   </a>
                 </li>
                 <li>
-                  <a href="#platform" style={{ color: '#9CA3AF', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = '#9CA3AF')}>
+                  <a href="#platform" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                     Core Capabilities
                   </a>
                 </li>
                 <li>
-                  <a href="#security" style={{ color: '#9CA3AF', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = '#9CA3AF')}>
+                  <a href="#security" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                     Security &amp; Architecture
                   </a>
                 </li>
                 <li>
-                  <a href="#faq" style={{ color: '#9CA3AF', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = '#9CA3AF')}>
+                  <a href="#faq" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                     FAQ
                   </a>
                 </li>
                 <li>
-                  <a href="#waitlist" style={{ color: '#6B6556', textDecoration: 'none', fontWeight: 600 }}>
+                  <a href="#waitlist" style={{ color: '#4B7BFF', textDecoration: 'none', fontWeight: 600 }}>
                     Join Waitlist →
                   </a>
                 </li>
@@ -154,17 +154,17 @@ export default function Footer() {
               </h4>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '12px', fontSize: '14px' }}>
                 <li>
-                  <Link href="/trust" style={{ color: '#9CA3AF', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = '#9CA3AF')}>
+                  <Link href="/trust" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                     Trust &amp; Verification
                   </Link>
                 </li>
                 <li>
-                  <Link href="/security" style={{ color: '#9CA3AF', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = '#9CA3AF')}>
+                  <Link href="/security" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                     Zero-Training Policy
                   </Link>
                 </li>
                 <li>
-                  <Link href="/breno-for-desktop" style={{ color: '#9CA3AF', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = '#9CA3AF')}>
+                  <Link href="/breno-for-desktop" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                     Desktop Client
                   </Link>
                 </li>
@@ -178,17 +178,17 @@ export default function Footer() {
               </h4>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '12px', fontSize: '14px' }}>
                 <li>
-                  <a href="https://brainerslabs.com" target="_blank" rel="noopener noreferrer" style={{ color: '#9CA3AF', textDecoration: 'none', transition: 'color 0.2s', display: 'inline-flex', alignItems: 'center', gap: '4px' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = '#9CA3AF')}>
+                  <a href="https://brainerslabs.com" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s', display: 'inline-flex', alignItems: 'center', gap: '4px' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                     Brainers Labs ↗
                   </a>
                 </li>
                 <li>
-                  <a href="https://github.com/im-aderm/breno" target="_blank" rel="noopener noreferrer" style={{ color: '#9CA3AF', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = '#9CA3AF')}>
+                  <a href="https://github.com/im-aderm/breno" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                     GitHub
                   </a>
                 </li>
                 <li>
-                  <a href="mailto:founders@breno.ai" style={{ color: '#9CA3AF', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = '#9CA3AF')}>
+                  <a href="mailto:founders@breno.ai" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                     founders@breno.ai
                   </a>
                 </li>
@@ -253,7 +253,7 @@ export default function Footer() {
               justifyContent: 'space-between',
               gap: '16px',
               fontSize: '13px',
-              color: '#6B7280',
+              color: 'rgba(255, 255, 255, 0.70)',
             }}
           >
             <div>
@@ -262,19 +262,19 @@ export default function Footer() {
                 href="https://brainerslabs.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                style={{ color: '#D1D5DB', textDecoration: 'underline', transition: 'color 0.2s' }}
+                style={{ color: 'rgba(255, 255, 255, 0.85)', textDecoration: 'underline', transition: 'color 0.2s' }}
                 onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')}
-                onMouseLeave={(e) => (e.currentTarget.style.color = '#D1D5DB')}
+                onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.85)')}
               >
                 Brainers Labs
               </a>
               . All rights reserved.
             </div>
             <div style={{ display: 'flex', gap: '24px' }}>
-              <Link href="/privacy" style={{ color: '#6B7280', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#D1D5DB')} onMouseLeave={(e) => (e.currentTarget.style.color = '#6B7280')}>
+              <Link href="/privacy" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.85)')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                 Privacy Policy
               </Link>
-              <Link href="/website-terms" style={{ color: '#6B7280', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#D1D5DB')} onMouseLeave={(e) => (e.currentTarget.style.color = '#6B7280')}>
+              <Link href="/website-terms" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.85)')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
                 Terms of Service
               </Link>
             </div>
@@ -338,7 +338,7 @@ export default function Footer() {
           bottom: 0,
           width: '100%',
           height: '100%',
-          background: 'radial-gradient(ellipse 90% 60% at 50% 100%, rgba(107, 101, 86, 0.22) 0%, rgba(107, 101, 86, 0.06) 45%, transparent 75%)',
+          background: 'radial-gradient(ellipse 90% 60% at 50% 100%, rgba(75, 123, 255, 0.22) 0%, rgba(75, 123, 255, 0.06) 45%, transparent 75%)',
           pointerEvents: 'none',
           zIndex: 0,
         }}
@@ -366,7 +366,7 @@ export default function Footer() {
         }}
       >
         <img
-          src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/footer-logo-watermark.png"
+          src="/brand/footer-overlay.png"
           alt=""
           style={{
             width: '100%',

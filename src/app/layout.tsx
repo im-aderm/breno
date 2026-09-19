@@ -53,7 +53,7 @@ export const metadata: Metadata = {
       'Breno is a voice-first context preservation and knowledge portability platform by Brainers Labs. It connects to Slack, GitHub, Jira, Google Workspace, Notion, and more, creating a persistent memory layer that keeps your decisions and context ready wherever you work. Currently in Private Alpha.',
     images: [
       {
-        url: '/breno-og.png',
+        url: '/brand-reference/social-media-card-original.png',
         width: 1200,
         height: 630,
         type: 'image/png',
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     site: '@BrainersLabs',
     images: [
       {
-        url: '/breno-og.png',
+        url: '/brand-reference/social-media-card-original.png',
         width: 1200,
         height: 630,
         alt: 'Breno: Voice-First Context Preservation & Knowledge Portability by Brainers Labs',
@@ -90,14 +90,14 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: '/favicon.ico?v=2' },
-      { url: '/favicon.png?v=2', type: 'image/png' },
+      { url: '/favicon.ico?v=3' },
+      { url: '/favicon.png?v=3', type: 'image/png' },
     ],
-    shortcut: '/favicon.ico?v=2',
-    apple: '/favicon.png?v=2',
+    shortcut: '/favicon.ico?v=3',
+    apple: '/favicon.png?v=3',
   },
   other: {
-    'theme-color': '#090A0F',
+    'theme-color': '#0A1020',
     'apple-mobile-web-app-capable': 'yes',
     'apple-mobile-web-app-status-bar-style': 'black-translucent',
   },
@@ -110,10 +110,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable}`}
     >
       <head>
-        <link rel="icon" type="image/png" href="/favicon.png?v=2" />
-        <link rel="icon" type="image/x-icon" href="/favicon.ico?v=2" />
-        <link rel="shortcut icon" href="/favicon.ico?v=2" />
-        <link rel="apple-touch-icon" href="/favicon.png?v=2" />
+        <link rel="icon" type="image/png" href="/favicon.png?v=3" />
+        <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" />
+        <link rel="shortcut icon" href="/favicon.ico?v=3" />
+        <link rel="apple-touch-icon" href="/favicon.png?v=3" />
         <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context Specification" />
         <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Full LLM Architecture Specification" />
         {/* ── AI & Search Engine Structured Data (JSON-LD) ── */}

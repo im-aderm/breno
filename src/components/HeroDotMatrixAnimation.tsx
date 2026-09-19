@@ -14,7 +14,7 @@ import React, { useEffect, useRef } from 'react';
  * 3. Spatial distribution: Concentrated on the right side of the hero,
  *    smoothly fading out to zero on the left so headline, description,
  *    and waitlist form maintain 100% clarity and legibility.
- * 4. Palette: Breno brand accent #6B6556, deep charcoal #22201B, and neutral stone.
+ * 4. Palette: Breno Blue family, from deep midnight through highlight blue.
  * 5. Performance: Canvas 2D with batch drawing, DPR retina support, and
  *    automatic pause when off-screen or tab is hidden.
  */
@@ -72,10 +72,10 @@ export default function HeroDotMatrixAnimation() {
     const spacing = 18; // Dot center-to-center distance in CSS pixels
 
     // Palette RGB tuples
-    const COLOR_STONE = [171, 169, 173]; // #ABA9AD
-    const COLOR_ACCENT = [107, 101, 86]; // #6B6556 (Breno brand accent)
-    const COLOR_DEEP = [34, 32, 27];     // #22201B (Deep charcoal)
-    const COLOR_LIGHT = [140, 133, 115]; // #8C8573 (Accent light)
+    const COLOR_STONE = [36, 87, 214];   // #2457D6 Breno Blue
+    const COLOR_ACCENT = [75, 123, 255]; // #4B7BFF Intelligence Blue
+    const COLOR_DEEP = [10, 16, 32];     // #0A1020 Breno Midnight
+    const COLOR_LIGHT = [142, 168, 255]; // #8EA8FF Highlight Blue
 
     let startTime = performance.now();
 
@@ -180,9 +180,9 @@ export default function HeroDotMatrixAnimation() {
         const normalizedLevel = b / (BUCKET_COUNT - 1); // 0.0 to 1.0
 
         // Smooth color interpolation across levels:
-        // - Levels 0.0 to 0.28: warm neutral stone #8C8573
-        // - Levels 0.28 to 0.68: Breno brand accent #6B6556
-        // - Levels 0.68 to 1.00: deep charcoal #22201B at wave crests
+        // - Levels 0.0 to 0.28: Breno Blue foundation
+        // - Levels 0.28 to 0.68: Intelligence Blue interaction
+        // - Levels 0.68 to 1.00: Breno Midnight depth at wave crests
         let rVal: number, gVal: number, bVal: number;
         let alpha: number;
 
@@ -192,21 +192,21 @@ export default function HeroDotMatrixAnimation() {
           rVal = Math.round(COLOR_STONE[0] + (COLOR_LIGHT[0] - COLOR_STONE[0]) * factor);
           gVal = Math.round(COLOR_STONE[1] + (COLOR_LIGHT[1] - COLOR_STONE[1]) * factor);
           bVal = Math.round(COLOR_STONE[2] + (COLOR_LIGHT[2] - COLOR_STONE[2]) * factor);
-          alpha = 0.20 + factor * 0.14; // 0.20 to 0.34
+          alpha = 0.15 + factor * 0.10; // 0.15 to 0.25
         } else if (normalizedLevel < 0.68) {
-          // Dynamic wave bodies: signature #6B6556
+          // Dynamic wave bodies: Intelligence Blue
           const factor = (normalizedLevel - 0.28) / 0.40;
           rVal = Math.round(COLOR_LIGHT[0] + (COLOR_ACCENT[0] - COLOR_LIGHT[0]) * factor);
           gVal = Math.round(COLOR_LIGHT[1] + (COLOR_ACCENT[1] - COLOR_LIGHT[1]) * factor);
           bVal = Math.round(COLOR_LIGHT[2] + (COLOR_ACCENT[2] - COLOR_LIGHT[2]) * factor);
-          alpha = 0.34 + factor * 0.30; // 0.34 to 0.64
+          alpha = 0.25 + factor * 0.40; // 0.25 to 0.65
         } else {
           // Peak wave crests: deep charcoal #22201B
           const factor = (normalizedLevel - 0.68) / 0.32;
           rVal = Math.round(COLOR_ACCENT[0] + (COLOR_DEEP[0] - COLOR_ACCENT[0]) * factor);
           gVal = Math.round(COLOR_ACCENT[1] + (COLOR_DEEP[1] - COLOR_ACCENT[1]) * factor);
           bVal = Math.round(COLOR_ACCENT[2] + (COLOR_DEEP[2] - COLOR_ACCENT[2]) * factor);
-          alpha = 0.64 + factor * 0.24; // 0.64 to 0.88
+          alpha = 0.65 + factor * 0.20; // 0.65 to 0.85
         }
 
         ctx.fillStyle = `rgba(${rVal}, ${gVal}, ${bVal}, ${alpha.toFixed(3)})`;
@@ -273,7 +273,7 @@ export default function HeroDotMatrixAnimation() {
           width: '100%',
           height: '100%',
           pointerEvents: 'none',
-          background: 'linear-gradient(to right, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.75) 50%, rgba(255, 255, 255, 0) 100%)',
+          background: 'linear-gradient(to right, rgba(247, 249, 252, 0.93) 0%, rgba(247, 249, 252, 0.76) 50%, rgba(247, 249, 252, 0) 100%)',
         }}
       />
     </div>

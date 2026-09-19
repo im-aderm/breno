@@ -31,10 +31,10 @@ export default function Header() {
         left: 0,
         right: 0,
         zIndex: 1000,
-        backgroundColor: isScrolled ? 'rgba(250, 250, 250, 0.92)' : 'rgba(250, 250, 250, 0.82)',
+        backgroundColor: isScrolled ? 'rgba(245, 247, 250, 0.97)' : 'rgba(245, 247, 250, 0.94)',
         backdropFilter: 'blur(16px)',
         WebkitBackdropFilter: 'blur(16px)',
-        borderBottom: isScrolled ? '1px solid rgba(0, 0, 0, 0.08)' : '1px solid rgba(0, 0, 0, 0.05)',
+        borderBottom: isScrolled ? '1px solid var(--breno-border)' : '1px solid rgba(226, 231, 239, 0.72)',
         transition: 'all 0.25s ease',
       }}
     >
@@ -59,7 +59,7 @@ export default function Header() {
             }}
           >
             <img
-              src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/header-logo.png"
+              src="/brand/header-logo.png"
               alt="Breno Logo"
               width="132"
               height="32"
@@ -87,15 +87,15 @@ export default function Header() {
                 key={link.label}
                 href={link.href}
                 style={{
-                  color: '#4B5563',
+                  color: 'var(--breno-text-secondary)',
                   fontSize: '14px',
                   fontWeight: 500,
                   textDecoration: 'none',
                   letterSpacing: '-0.01em',
                   transition: 'color 0.18s ease',
                 }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = '#6B6556')}
-                onMouseLeave={(e) => (e.currentTarget.style.color = '#4B5563')}
+                onMouseEnter={(e) => (e.currentTarget.style.color = '#2457D6')}
+                onMouseLeave={(e) => (e.currentTarget.style.color = 'var(--breno-text-secondary)')}
               >
                 {link.label}
               </a>
@@ -119,11 +119,11 @@ export default function Header() {
                 gap: '8px',
                 padding: '6px 12px',
                 borderRadius: '9999px',
-                backgroundColor: 'rgba(0, 0, 0, 0.04)',
-                border: '1px solid rgba(0, 0, 0, 0.08)',
+                backgroundColor: 'var(--breno-surface-soft)',
+                border: '1px solid var(--breno-border)',
                 fontSize: '12px',
                 fontWeight: 500,
-                color: '#374151',
+                color: 'var(--breno-text-secondary)',
                 userSelect: 'none',
               }}
             >
@@ -132,8 +132,8 @@ export default function Header() {
                   width: '6px',
                   height: '6px',
                   borderRadius: '50%',
-                  backgroundColor: '#10B981',
-                  boxShadow: '0 0 8px rgba(16, 185, 129, 0.6)',
+                  backgroundColor: '#4B7BFF',
+                  boxShadow: '0 0 8px rgba(75, 123, 255, 0.28)',
                 }}
               />
               Private Alpha
@@ -152,21 +152,21 @@ export default function Header() {
                 whiteSpace: 'nowrap',
                 alignItems: 'center',
                 gap: '6px',
-                backgroundColor: '#0F0F10',
+                backgroundColor: '#2457D6',
                 color: '#FFFFFF',
-                boxShadow: '0 2px 8px rgba(0, 0, 0, 0.12)',
+                boxShadow: '0 2px 8px rgba(36, 87, 214, 0.22)',
                 transition: 'all 0.2s ease',
                 textDecoration: 'none',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = '#6B6556';
+                e.currentTarget.style.backgroundColor = '#2457D6';
                 e.currentTarget.style.transform = 'translateY(-1px)';
-                e.currentTarget.style.boxShadow = '0 4px 16px rgba(107, 101, 86, 0.35)';
+                e.currentTarget.style.boxShadow = '0 4px 16px rgba(75, 123, 255, 0.28)';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.backgroundColor = '#0F0F10';
+                e.currentTarget.style.backgroundColor = '#2457D6';
                 e.currentTarget.style.transform = 'translateY(0)';
-                e.currentTarget.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.12)';
+                e.currentTarget.style.boxShadow = '0 2px 8px rgba(36, 87, 214, 0.22)';
               }}
             >
               Request Access
@@ -183,11 +183,11 @@ export default function Header() {
               aria-expanded={mobileMenuOpen}
               style={{
                 background: 'none',
-                border: '1px solid rgba(0, 0, 0, 0.12)',
+                border: '1px solid rgba(36, 87, 214, 0.22)',
                 borderRadius: '8px',
                 padding: '8px',
                 cursor: 'pointer',
-                color: '#0F0F10',
+                color: 'var(--breno-text)',
               }}
             >
               {mobileMenuOpen ? (
@@ -211,7 +211,7 @@ export default function Header() {
           <div
             style={{
               padding: '16px 0 24px 0',
-              borderTop: '1px solid rgba(0, 0, 0, 0.06)',
+              borderTop: '1px solid var(--breno-border)',
               display: 'flex',
               flexDirection: 'column',
               gap: '16px',
@@ -224,7 +224,7 @@ export default function Header() {
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
                 style={{
-                  color: '#1F2937',
+                  color: 'var(--breno-text)',
                   fontSize: '16px',
                   fontWeight: 500,
                   textDecoration: 'none',
@@ -243,7 +243,7 @@ export default function Header() {
                   width: '100%',
                   textAlign: 'center',
                   padding: '12px',
-                  backgroundColor: '#0F0F10',
+                  backgroundColor: '#2457D6',
                   color: '#FFFFFF',
                   borderRadius: '8px',
                   display: 'block',

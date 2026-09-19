@@ -66,13 +66,13 @@ export default function HeroWaitlistForm() {
             border: error
               ? '1.5px solid #EF4444'
               : focused
-              ? '1.5px solid #6B6556'
-              : '1px solid rgba(0, 0, 0, 0.12)',
+              ? '1.5px solid #2457D6'
+              : '1px solid rgba(36, 87, 214, 0.18)',
             borderRadius: '12px',
             padding: '5px 6px 5px 16px',
             boxShadow: focused
-              ? '0 0 0 3px rgba(107, 101, 86, 0.15), 0 4px 20px -2px rgba(0, 0, 0, 0.08)'
-              : '0 4px 20px -2px rgba(0, 0, 0, 0.06)',
+              ? '0 0 0 3px rgba(75, 123, 255, 0.15), 0 4px 20px -2px rgba(10, 16, 32, 0.08)'
+              : '0 4px 20px -2px rgba(10, 16, 32, 0.06)',
             transition: 'border-color 0.2s, box-shadow 0.2s',
           }}
         >
@@ -82,7 +82,7 @@ export default function HeroWaitlistForm() {
               height="18"
               viewBox="0 0 24 24"
               fill="none"
-              stroke={focused ? '#6B6556' : '#9CA3AF'}
+              stroke={focused ? '#2457D6' : '#596273'}
               strokeWidth="1.8"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -108,7 +108,7 @@ export default function HeroWaitlistForm() {
                 border: 'none',
                 outline: 'none',
                 background: 'transparent',
-                color: '#111827',
+                color: '#0D1320',
                 fontSize: '15px',
                 lineHeight: 1.4,
                 minWidth: 0,
@@ -129,21 +129,21 @@ export default function HeroWaitlistForm() {
               display: 'inline-flex',
               alignItems: 'center',
               gap: '8px',
-              backgroundColor: '#0F1117',
-              boxShadow: '0 2px 8px rgba(0, 0, 0, 0.12)',
+              backgroundColor: '#2457D6',
+              boxShadow: '0 2px 8px rgba(36, 87, 214, 0.22)',
               transition: 'all 0.2s ease',
               flexShrink: 0,
             }}
             onMouseEnter={(e) => {
               if (!loading) {
-                e.currentTarget.style.backgroundColor = '#6B6556';
-                e.currentTarget.style.boxShadow = '0 4px 16px rgba(107, 101, 86, 0.32)';
+                e.currentTarget.style.backgroundColor = '#2457D6';
+                e.currentTarget.style.boxShadow = '0 4px 16px rgba(75, 123, 255, 0.32)';
               }
             }}
             onMouseLeave={(e) => {
               if (!loading) {
-                e.currentTarget.style.backgroundColor = '#0F1117';
-                e.currentTarget.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.12)';
+                e.currentTarget.style.backgroundColor = '#2457D6';
+                e.currentTarget.style.boxShadow = '0 2px 8px rgba(36, 87, 214, 0.18)';
               }
             }}
           >
@@ -165,8 +165,8 @@ export default function HeroWaitlistForm() {
           </p>
         )}
         <div className="hero-waitlist-batch-note" style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '10px' }}>
-          <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#6B6556', display: 'inline-block' }} />
-          <span style={{ fontSize: '12px', color: '#6B7280' }}>
+          <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#2457D6', display: 'inline-block' }} />
+          <span style={{ fontSize: '12px', color: '#596273' }}>
             Private Alpha • Batch invitations onboarding weekly
           </span>
         </div>
@@ -193,8 +193,8 @@ export default function HeroWaitlistForm() {
               background: #ffffff !important;
               border-radius: 12px !important;
               padding: 13px 16px !important;
-              border: 1px solid rgba(0, 0, 0, 0.14) !important;
-              box-shadow: 0 4px 16px -2px rgba(0, 0, 0, 0.06) !important;
+              border: 1px solid rgba(226, 231, 239, 0.95) !important;
+              box-shadow: 0 4px 16px -2px rgba(10, 16, 32, 0.06) !important;
               box-sizing: border-box !important;
             }
             .hero-waitlist-btn {
@@ -258,10 +258,10 @@ export default function HeroWaitlistForm() {
             onClick={(e) => e.stopPropagation()}
             style={{
               backgroundColor: '#FFFFFF',
-              color: '#0F1117',
+              color: '#0D1320',
               borderRadius: '20px',
-              border: '1px solid rgba(0, 0, 0, 0.08)',
-              boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(0, 0, 0, 0.04)',
+              border: '1px solid rgba(10, 16, 32, 0.08)',
+              boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(10, 16, 32, 0.04)',
               padding: '36px 32px',
               maxWidth: '440px',
               width: '100%',
@@ -278,9 +278,9 @@ export default function HeroWaitlistForm() {
                 position: 'absolute',
                 top: '16px',
                 right: '16px',
-                background: 'rgba(0, 0, 0, 0.04)',
+                background: 'rgba(10, 16, 32, 0.04)',
                 border: 'none',
-                color: '#6B7280',
+                color: '#596273',
                 borderRadius: '50%',
                 width: '32px',
                 height: '32px',
@@ -292,12 +292,12 @@ export default function HeroWaitlistForm() {
                 transition: 'all 0.15s ease',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.color = '#111827';
-                e.currentTarget.style.background = 'rgba(0, 0, 0, 0.08)';
+                e.currentTarget.style.color = '#0D1320';
+                e.currentTarget.style.background = 'rgba(10, 16, 32, 0.08)';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.color = '#6B7280';
-                e.currentTarget.style.background = 'rgba(0, 0, 0, 0.04)';
+                e.currentTarget.style.color = '#596273';
+                e.currentTarget.style.background = 'rgba(10, 16, 32, 0.04)';
               }}
             >
               ✕
@@ -310,13 +310,13 @@ export default function HeroWaitlistForm() {
                   width: '56px',
                   height: '56px',
                   borderRadius: '50%',
-                  backgroundColor: 'rgba(107, 101, 86, 0.12)',
-                  border: '1.5px solid rgba(107, 101, 86, 0.35)',
+                  backgroundColor: 'rgba(75, 123, 255, 0.12)',
+                  border: '1.5px solid rgba(75, 123, 255, 0.35)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   margin: '0 auto 20px auto',
-                  color: '#6B6556',
+                  color: '#2457D6',
                 }}
               >
                 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
@@ -353,7 +353,7 @@ export default function HeroWaitlistForm() {
               style={{
                 fontSize: '1.45rem',
                 fontWeight: 700,
-                color: '#0F1117',
+                color: '#0D1320',
                 margin: '0 0 10px 0',
                 letterSpacing: '-0.025em',
               }}
@@ -364,7 +364,7 @@ export default function HeroWaitlistForm() {
             {/* Popup Description */}
             <p
               style={{
-                color: '#4B5563',
+                color: '#596273',
                 fontSize: '0.95rem',
                 lineHeight: 1.6,
                 margin: '0 0 26px 0',
@@ -372,11 +372,11 @@ export default function HeroWaitlistForm() {
             >
               {alreadyExists ? (
                 <>
-                  The email <strong style={{ color: '#0F1117' }}>{submittedEmail}</strong> has already been registered for early access. Your spot in the queue is confirmed, and our engineering team will send onboarding details as soon as your batch is ready.
+                  The email <strong style={{ color: '#0D1320' }}>{submittedEmail}</strong> has already been registered for early access. Your spot in the queue is confirmed, and our engineering team will send onboarding details as soon as your batch is ready.
                 </>
               ) : (
                 <>
-                  Thank you for requesting early access to Breno. A confirmation email has been dispatched, and an invitation link will be sent to <strong style={{ color: '#0F1117' }}>{submittedEmail}</strong> once approved.
+                  Thank you for requesting early access to Breno. A confirmation email has been dispatched, and an invitation link will be sent to <strong style={{ color: '#0D1320' }}>{submittedEmail}</strong> once approved.
                 </>
               )}
             </p>
@@ -388,7 +388,7 @@ export default function HeroWaitlistForm() {
                 width: '100%',
                 padding: '13px 20px',
                 borderRadius: '10px',
-                backgroundColor: '#0F1117',
+                backgroundColor: '#2457D6',
                 color: '#FFFFFF',
                 fontSize: '14px',
                 fontWeight: 600,
@@ -398,11 +398,11 @@ export default function HeroWaitlistForm() {
                 boxShadow: '0 4px 12px rgba(0, 0, 0, 0.15)',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = '#6B6556';
+                e.currentTarget.style.backgroundColor = '#2457D6';
                 e.currentTarget.style.transform = 'translateY(-1px)';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.backgroundColor = '#0F1117';
+                e.currentTarget.style.backgroundColor = '#2457D6';
                 e.currentTarget.style.transform = 'none';
               }}
             >

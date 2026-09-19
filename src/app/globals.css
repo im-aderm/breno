@@ -1198,3 +1198,88 @@ footer a:hover {
   }
 }
 
+
+
+/* Breno AI official color-system migration: visual language only. */
+:root {
+  --breno-midnight: #0A1020;
+  --breno-blue: #2457D6;
+  --breno-intelligence: #4B7BFF;
+  --breno-highlight: #8EA8FF;
+  --breno-bg: #F7F9FC;
+  --breno-surface: #FFFFFF;
+  --breno-surface-soft: #F1F4F8;
+  --breno-text: #0D1320;
+  --breno-text-secondary: #596273;
+  --breno-border: #E2E7EF;
+  --breno-gradient: linear-gradient(135deg, #0A1020 0%, #2457D6 45%, #4B7BFF 75%, #8EA8FF 100%);
+  --charcoal: var(--breno-text);
+  --ivory: var(--breno-bg);
+  --slate: var(--breno-text-secondary);
+  --stone: var(--breno-border);
+  --stone-light: var(--breno-surface-soft);
+  --breno-accent: var(--breno-blue);
+  --breno-accent-light: var(--breno-intelligence);
+  --breno-accent-dark: var(--breno-midnight);
+  --breno-cobalt: var(--breno-blue);
+  --breno-electric-blue: var(--breno-intelligence);
+  --breno-ice-blue: var(--breno-highlight);
+  --breno-deep-navy: var(--breno-midnight);
+  --breno-gradient-ribbon: linear-gradient(135deg, #2457D6 0%, #4B7BFF 60%, #8EA8FF 100%);
+  --breno-gradient-depth: var(--breno-gradient);
+  --breno-gradient-glow: radial-gradient(circle, rgba(75, 123, 255, 0.18) 0%, rgba(75, 123, 255, 0.05) 50%, transparent 70%);
+}
+
+html, body, .page-wrapper, body.new-body, .main-wrapper { background-color: var(--breno-bg) !important; color: var(--breno-text) !important; }
+h1, h2, h3, h4, h5, h6, .homeexp-hero_heading, .homeexp_whyitmatters-heading, .heading-medium-new { color: var(--breno-text) !important; }
+p, .body-regular-new, .medium_para, .homeexp-hero_eyebrow { color: var(--breno-text-secondary); }
+
+.button-24:not(.is-link):not(.is-secondary), .cta-button:not(.ghost), .w-button:not(.is-secondary):not(.is-link), .hero-waitlist-btn, .header-request-access-btn {
+  background: var(--breno-blue) !important; color: #FFFFFF !important; border-color: transparent !important;
+  box-shadow: 0 2px 8px rgba(36, 87, 214, 0.22) !important;
+}
+.button-24:not(.is-link):not(.is-secondary):hover, .cta-button:not(.ghost):hover, .w-button:not(.is-secondary):not(.is-link):hover, .hero-waitlist-btn:hover, .header-request-access-btn:hover {
+  background: #1D46B5 !important; box-shadow: 0 4px 16px rgba(75, 123, 255, 0.28) !important;
+}
+.homeexp_hero-btn-container > .button-24, .section_homeexp_cta .hero-waitlist-btn { background: linear-gradient(135deg, #2457D6 0%, #4B7BFF 100%) !important; }
+.button-24.is-secondary, .cta-button.ghost { background: #FFFFFF !important; color: var(--breno-text) !important; border-color: var(--breno-border) !important; }
+.button-24.is-secondary:hover, .cta-button.ghost:hover { color: var(--breno-blue) !important; border-color: var(--breno-intelligence) !important; background: #FFFFFF !important; }
+
+.section_homeexp_hero { background: var(--breno-bg) !important; }
+.homeexp_hero-search-wrapper::before { content: ""; position: absolute; inset: -16%; z-index: -1; background: var(--breno-gradient); filter: blur(46px); opacity: .14; pointer-events: none; }
+.homeexp_hero-glass, .homeexp_hero-card { border-color: rgba(75, 123, 255, 0.22) !important; }
+.homeexp_hero-search { border-color: rgba(75, 123, 255, 0.35) !important; box-shadow: 0 10px 28px rgba(75, 123, 255, 0.12) !important; }
+.homeexp_hero-btn-voice { color: var(--breno-intelligence) !important; }
+.homeexp_hero-cursor { background: var(--breno-intelligence) !important; }
+.homeexp_hero-pill { border-color: var(--breno-border) !important; background: var(--breno-surface) !important; }
+
+.section_homeexp_bfe, .section_homeexp_cta { background: var(--breno-bg) !important; }
+.homeexp_bfe_gradient-card-container { background: linear-gradient(180deg, rgba(142, 168, 255, .18), rgba(255, 255, 255, .5)) !important; border-color: rgba(75, 123, 255, .28) !important; box-shadow: 0 20px 48px -10px rgba(75, 123, 255, .18) !important; }
+.homeexp_bfe_gradient-card { background: var(--breno-surface) !important; }
+.homeexp_bfe_gradient-card-itemwrap { border-color: var(--breno-border) !important; }
+.homeexp_bfe_gradient-card .homeexp_icon-middle { color: var(--breno-blue) !important; }
+.homeexp_cta-wrapper { border-color: var(--breno-border) !important; box-shadow: 0 20px 48px -12px rgba(10, 16, 32, .08) !important; }
+
+.homeexp_hero-search-wrapper:focus-within, input:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid rgba(75, 123, 255, .45); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .homeexp_hero-btn-container::before, .nav-demo-cta-wrapper::before { animation: none !important; } }
+
+
+/* Luminous convergence drawn from the supplied Breno logo. */
+:root {
+  --breno-logo-glow: radial-gradient(circle at 61% 48%, rgba(243, 215, 181, .68) 0 2%, rgba(142, 168, 255, .48) 11%, rgba(75, 123, 255, .24) 29%, rgba(36, 87, 214, .08) 48%, transparent 70%);
+  --breno-logo-gradient: linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #F3D7B5 100%);
+}
+.header-request-access-btn, .section_homeexp_cta .hero-waitlist-btn {
+  background: var(--breno-logo-gradient) !important;
+  box-shadow: 0 5px 18px rgba(75, 123, 255, .22), inset 0 1px 0 rgba(255, 255, 255, .24) !important;
+}
+.header-request-access-btn:hover, .section_homeexp_cta .hero-waitlist-btn:hover {
+  background: linear-gradient(135deg, #2457D6 0%, #4B7BFF 48%, #8EA8FF 82%, #F3D7B5 120%) !important;
+  box-shadow: 0 7px 22px rgba(75, 123, 255, .30), inset 0 1px 0 rgba(255, 255, 255, .30) !important;
+}
+.homeexp_hero-search-wrapper::before {
+  background: var(--breno-logo-glow) !important;
+  filter: blur(28px) !important;
+  opacity: .86 !important;
+}
+.footer-brand-col .brand-link img { width: 140px; height: 34px; object-fit: contain; object-position: left center; }

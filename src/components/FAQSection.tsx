@@ -47,22 +47,22 @@ const AI_MODELS = [
   {
     name: 'Gemini',
     label: 'Ask Gemini',
-    gradient: 'linear-gradient(135deg, #6B6556 0%, #8C8573 55%, #B5AE9D 100%)',
-    hoverShadow: '0 6px 28px rgba(107, 101, 86, 0.55)',
+    gradient: 'linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #F3D7B5 100%)',
+    hoverShadow: '0 6px 28px rgba(75, 123, 255, 0.55)',
     webUrl: `https://gemini.google.com/app?q=${encodedPrompt}`,
   },
   {
     name: 'ChatGPT',
     label: 'Ask ChatGPT',
-    gradient: 'linear-gradient(135deg, #0D8F6F 0%, #10A37F 60%, #1AC59D 100%)',
-    hoverShadow: '0 6px 28px rgba(16, 163, 127, 0.55)',
+    gradient: 'linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #F3D7B5 100%)',
+    hoverShadow: '0 6px 28px rgba(75, 123, 255, 0.55)',
     webUrl: `https://chatgpt.com/?q=${encodedPrompt}`,
   },
   {
     name: 'Claude',
     label: 'Ask Claude',
-    gradient: 'linear-gradient(135deg, #B05335 0%, #C96442 60%, #E07A55 100%)',
-    hoverShadow: '0 6px 28px rgba(201, 100, 66, 0.55)',
+    gradient: 'linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #F3D7B5 100%)',
+    hoverShadow: '0 6px 28px rgba(75, 123, 255, 0.55)',
     webUrl: `https://claude.ai/new?q=${encodedPrompt}`,
   },
 ];
@@ -85,7 +85,7 @@ export default function FAQSection() {
       style={{
         padding: '96px 0',
         borderTop: '1px solid rgba(0, 0, 0, 0.07)',
-        backgroundColor: '#FAFAFA',
+        backgroundColor: '#F7F9FC',
       }}
     >
       <div className="page-padding">
@@ -98,7 +98,7 @@ export default function FAQSection() {
                 fontSize: 'clamp(1.9rem, 3vw, 2.75rem)',
                 fontWeight: 700,
                 letterSpacing: '-0.03em',
-                color: '#0F1117',
+                color: '#0D1320',
                 margin: '0 0 12px 0',
                 lineHeight: 1.1,
               }}
@@ -107,7 +107,7 @@ export default function FAQSection() {
             </h2>
             <p
               style={{
-                color: '#6B7280',
+                color: '#596273',
                 fontSize: '1.05rem',
                 lineHeight: 1.6,
                 maxWidth: '520px',
@@ -140,7 +140,7 @@ export default function FAQSection() {
                     borderBottom: isLast ? 'none' : '1px solid rgba(0, 0, 0, 0.07)',
                     backgroundColor:
                       isOpen
-                        ? 'rgba(107, 101, 86, 0.05)'
+                        ? 'rgba(75, 123, 255, 0.05)'
                         : isHovered
                           ? 'rgba(248, 250, 252, 0.9)'
                           : '#FFFFFF',
@@ -175,10 +175,10 @@ export default function FAQSection() {
                         minWidth: '30px',
                         borderRadius: '50%',
                         border: isOpen
-                          ? '1.5px solid #6B6556'
+                          ? '1.5px solid #2457D6'
                           : '1.5px solid rgba(0, 0, 0, 0.18)',
-                        backgroundColor: isOpen ? '#6B6556' : 'transparent',
-                        color: isOpen ? '#FFFFFF' : '#6B7280',
+                        backgroundColor: isOpen ? '#2457D6' : 'transparent',
+                        color: isOpen ? '#FFFFFF' : '#596273',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -199,7 +199,7 @@ export default function FAQSection() {
                       style={{
                         fontSize: '1.05rem',
                         fontWeight: isOpen ? 600 : 500,
-                        color: isOpen ? '#6B6556' : '#374151',
+                        color: isOpen ? '#2457D6' : '#0D1320',
                         lineHeight: 1.4,
                         transition: 'color 0.15s',
                         flex: 1,
@@ -224,7 +224,7 @@ export default function FAQSection() {
                       style={{
                         margin: 0,
                         padding: '0 28px 24px 76px',
-                        color: '#4B5563',
+                        color: '#596273',
                         fontSize: '0.97rem',
                         lineHeight: 1.7,
                       }}
@@ -243,9 +243,9 @@ export default function FAQSection() {
               marginTop: '56px',
               padding: 'clamp(28px, 5vw, 48px) clamp(20px, 4vw, 40px)',
               borderRadius: '20px',
-              background: 'radial-gradient(ellipse 85% 85% at 100% 100%, rgba(107, 101, 86, 0.6) 0%, rgba(107, 101, 86, 0.32) 42%, rgba(35, 33, 29, 0.85) 75%), linear-gradient(145deg, #2A2824 0%, #1F1E1B 55%, #141311 100%)',
-              border: '1px solid rgba(107, 101, 86, 0.45)',
-              boxShadow: '0 16px 48px -12px rgba(0, 0, 0, 0.35), 0 0 32px -4px rgba(107, 101, 86, 0.35)',
+              background: 'radial-gradient(circle at 63% 48%, rgba(243, 215, 181, 0.74) 0 2%, rgba(142, 168, 255, 0.52) 12%, rgba(75, 123, 255, 0.24) 33%, transparent 64%), linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #F3D7B5 100%)',
+              border: '1px solid rgba(255, 255, 255, 0.48)',
+              boxShadow: '0 16px 48px -12px rgba(36, 87, 214, 0.28), 0 0 32px -4px rgba(142, 168, 255, 0.24)',
               position: 'relative' as const,
               overflow: 'hidden',
             }}
@@ -260,7 +260,7 @@ export default function FAQSection() {
                 width: '460px',
                 height: '460px',
                 borderRadius: '50%',
-                background: 'radial-gradient(circle, rgba(107, 101, 86, 0.55) 0%, rgba(107, 101, 86, 0.25) 50%, transparent 75%)',
+                background: 'radial-gradient(circle, rgba(243, 215, 181, 0.46) 0%, rgba(142, 168, 255, 0.24) 48%, transparent 75%)',
                 pointerEvents: 'none',
                 filter: 'blur(30px)',
               }}
@@ -275,7 +275,7 @@ export default function FAQSection() {
                 width: '280px',
                 height: '280px',
                 borderRadius: '50%',
-                background: 'radial-gradient(circle, rgba(107, 101, 86, 0.15) 0%, transparent 70%)',
+                background: 'radial-gradient(circle, rgba(75, 123, 255, 0.15) 0%, transparent 70%)',
                 pointerEvents: 'none',
               }}
             />
@@ -298,9 +298,9 @@ export default function FAQSection() {
                     gap: '6px',
                     padding: '4px 10px',
                     borderRadius: '9999px',
-                    background: 'rgba(107, 101, 86, 0.3)',
-                    border: '1px solid rgba(107, 101, 86, 0.55)',
-                    color: '#F5F2EB',
+                    background: 'rgba(75, 123, 255, 0.3)',
+                    border: '1px solid rgba(75, 123, 255, 0.55)',
+                    color: '#F1F4F8',
                     fontSize: '11px',
                     fontWeight: 700,
                     letterSpacing: '0.07em',

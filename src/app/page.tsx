@@ -37,7 +37,7 @@ export default function Home() {
                             fontWeight: 700,
                             letterSpacing: '0.06em',
                             textTransform: 'uppercase',
-                            color: '#6B6556',
+                            color: '#2457D6',
                             userSelect: 'none',
                             whiteSpace: 'nowrap',
                           }}
@@ -69,7 +69,7 @@ export default function Home() {
                           style={{
                             marginTop: '16px',
                             maxWidth: '680px',
-                            color: '#4B5563',
+                            color: '#596273',
                             fontSize: 'clamp(1rem, 2vw, 1.15rem)',
                             lineHeight: 1.5,
                             textAlign: 'left',
@@ -176,7 +176,7 @@ export default function Home() {
                       <h2 data-anim-end="bottom 55%" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.4" data-anim-start="top 65%" className="homeexp_whyitmatters-heading is-muted">
                         Knowledge is scattered, and spoken context evaporates.
                       </h2>
-                      <p style={{ color: '#4B5563', fontSize: '1.05rem', lineHeight: 1.6, marginTop: '16px', maxWidth: '520px' }}>
+                      <p style={{ color: '#596273', fontSize: '1.05rem', lineHeight: 1.6, marginTop: '16px', maxWidth: '520px' }}>
                         Teams lose hours re-typing background for AI tools and digging through tabs, while critical decisions made in meetings disappear the moment calls end.
                       </p>
                     </div>
@@ -425,25 +425,25 @@ export default function Home() {
               </div>
 
               {/* Architectural Principles Strip */}
-              <div className="container-large is-bordered-inline architectural-principles-strip" style={{ padding: '24px 0', borderTop: '1px solid rgba(0, 0, 0, 0.08)' }}>
+              <div className="container-large is-bordered-inline architectural-principles-strip" style={{ padding: '24px 0', borderTop: '1px solid rgba(10, 16, 32, 0.08)' }}>
                 <div className="architectural-principles-container" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '32px', alignItems: 'center' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#4B5563', fontSize: '13px', fontWeight: 500 }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
                     Isolated Tenant Storage
                   </div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#4B5563', fontSize: '13px', fontWeight: 500 }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
                     Zero Data Training Guarantee
                   </div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#4B5563', fontSize: '13px', fontWeight: 500 }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
                     VPC / On-Prem Deployment Option
                   </div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#4B5563', fontSize: '13px', fontWeight: 500 }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
                     Granular Human-in-the-Loop Signoff
                   </div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#4B5563', fontSize: '13px', fontWeight: 500 }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
                     Model Context Protocol (MCP) Ready
                   </div>
@@ -475,8 +475,8 @@ export default function Home() {
                   display: 'flex',
                   alignItems: 'center',
                   borderRadius: '16px',
-                  border: '1px solid rgba(0, 0, 0, 0.08)',
-                  boxShadow: '0 20px 48px -12px rgba(0, 0, 0, 0.06)',
+                  border: '1px solid rgba(10, 16, 32, 0.08)',
+                  boxShadow: '0 20px 48px -12px rgba(10, 16, 32, 0.06)',
                 }}
               >
                 <div className="container-xmedium" style={{ width: '100%' }}>
@@ -489,7 +489,7 @@ export default function Home() {
                         margin: 0,
                         minWidth: '260px',
                         flexShrink: 0,
-                        color: '#0F1117',
+                        color: '#0D1320',
                       }}
                     >
                       <span style={{ whiteSpace: 'nowrap' }}>Be the first</span>
@@ -498,7 +498,7 @@ export default function Home() {
                     </h2>
                     <p
                       style={{
-                        color: '#4B5563',
+                        color: '#596273',
                         fontSize: '1.15rem',
                         lineHeight: 1.5,
                         width: '100%',
