@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 
-export default function HeroWaitlistForm() {
+export default function HeroWaitlistForm({ source = 'hero-inline' }: { source?: string }) {
   const [email, setEmail] = useState('');
   const [showModal, setShowModal] = useState(false);
   const [alreadyExists, setAlreadyExists] = useState(false);
@@ -28,7 +28,7 @@ export default function HeroWaitlistForm() {
       setError('Please enter a valid work email');
       return;
     }
-    const currentEmail = email.trim();
+    const currentEmail = email.trim().toLowerCase();
     setError('');
     setLoading(true);
 
@@ -36,7 +36,7 @@ export default function HeroWaitlistForm() {
       const res = await fetch('/api/waitlist', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: currentEmail, source: 'hero-inline' }),
+        body: JSON.stringify({ email: currentEmail, source }),
       });
       const data = await res.json();
       if (!res.ok) {
@@ -100,7 +100,7 @@ export default function HeroWaitlistForm() {
               }}
               onFocus={() => setFocused(true)}
               onBlur={() => setFocused(false)}
-              placeholder="Enter your work email..."
+              placeholder="you.com" aria-label="Work email" autoComplete="email" inputMode="email"
               required
               disabled={loading}
               style={{
@@ -151,7 +151,7 @@ export default function HeroWaitlistForm() {
               <span>Submitting...</span>
             ) : (
               <>
-                <span>Request Early Access</span>
+                <span>Join the private alpha</span>
                 <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
                   <path d="M3.3335 8H12.6668M12.6668 8L8.66683 4M12.6668 8L8.66683 12" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
@@ -160,14 +160,14 @@ export default function HeroWaitlistForm() {
           </button>
         </div>
         {error && (
-          <p style={{ color: '#EF4444', fontSize: '12px', marginTop: '6px', textAlign: 'left' }}>
+          <p role="alert" aria-live="polite" style={{ color: '#EF4444', fontSize: '12px', marginTop: '6px', textAlign: 'left' }}>
             {error}
           </p>
         )}
         <div className="hero-waitlist-batch-note" style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '10px' }}>
           <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#2457D6', display: 'inline-block' }} />
-          <span style={{ fontSize: '12px', color: '#596273' }}>
-            Private Alpha • Batch invitations onboarding weekly
+          <span style={{ fontSize: '12px', fontWeight: 600, color: '#000000' }}>
+            No demo request or spam. We’ll confirm your access window by email.
           </span>
         </div>
 
@@ -358,7 +358,7 @@ export default function HeroWaitlistForm() {
                 letterSpacing: '-0.025em',
               }}
             >
-              {alreadyExists ? 'Already on the Waitlist' : 'Request Received'}
+              {alreadyExists ? 'Already on the list' : 'You’re on the list'}
             </h3>
 
             {/* Popup Description */}
@@ -372,11 +372,11 @@ export default function HeroWaitlistForm() {
             >
               {alreadyExists ? (
                 <>
-                  The email <strong style={{ color: '#0D1320' }}>{submittedEmail}</strong> has already been registered for early access. Your spot in the queue is confirmed, and our engineering team will send onboarding details as soon as your batch is ready.
+                  The email <strong style={{ color: '#0D1320' }}>{submittedEmail}</strong> is already registered. Your place is confirmed, and we’ll email you when your access window opens.
                 </>
               ) : (
                 <>
-                  Thank you for requesting early access to Breno. A confirmation email has been dispatched, and an invitation link will be sent to <strong style={{ color: '#0D1320' }}>{submittedEmail}</strong> once approved.
+                  We’ll confirm your place by email and contact <strong style={{ color: '#0D1320' }}>{submittedEmail}</strong> when the next private-alpha batch opens.
                 </>
               )}
             </p>

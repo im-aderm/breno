@@ -1267,14 +1267,14 @@ p, .body-regular-new, .medium_para, .homeexp-hero_eyebrow { color: var(--breno-t
 /* Luminous convergence drawn from the supplied Breno logo. */
 :root {
   --breno-logo-glow: radial-gradient(circle at 61% 48%, rgba(243, 215, 181, .68) 0 2%, rgba(142, 168, 255, .48) 11%, rgba(75, 123, 255, .24) 29%, rgba(36, 87, 214, .08) 48%, transparent 70%);
-  --breno-logo-gradient: linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #F3D7B5 100%);
+  --breno-logo-gradient: linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #8EA8FF 100%);
 }
 .header-request-access-btn, .section_homeexp_cta .hero-waitlist-btn {
   background: var(--breno-logo-gradient) !important;
   box-shadow: 0 5px 18px rgba(75, 123, 255, .22), inset 0 1px 0 rgba(255, 255, 255, .24) !important;
 }
 .header-request-access-btn:hover, .section_homeexp_cta .hero-waitlist-btn:hover {
-  background: linear-gradient(135deg, #2457D6 0%, #4B7BFF 48%, #8EA8FF 82%, #F3D7B5 120%) !important;
+  background: linear-gradient(135deg, #2457D6 0%, #4B7BFF 48%, #8EA8FF 82%, #8EA8FF 120%) !important;
   box-shadow: 0 7px 22px rgba(75, 123, 255, .30), inset 0 1px 0 rgba(255, 255, 255, .30) !important;
 }
 .homeexp_hero-search-wrapper::before {
@@ -1283,3 +1283,36 @@ p, .body-regular-new, .medium_para, .homeexp-hero_eyebrow { color: var(--breno-t
   opacity: .86 !important;
 }
 .footer-brand-col .brand-link img { width: 140px; height: 34px; object-fit: contain; object-position: left center; }
+
+/* Clean blue image-aligned interaction treatment */
+.header-request-access-btn,
+.ask-ai-card button {
+  border: 1px solid transparent !important;
+  background: linear-gradient(#2457D6, #2457D6) padding-box,
+    linear-gradient(135deg, #2457D6 0%, #4B7BFF 55%, #8EA8FF 100%) border-box !important;
+  box-shadow: 0 6px 20px rgba(36, 87, 214, 0.22) !important;
+}
+.header-request-access-btn:hover,
+.ask-ai-card button:hover {
+  background: linear-gradient(#1D46B5, #1D46B5) padding-box,
+    linear-gradient(135deg, #4B7BFF 0%, #8EA8FF 100%) border-box !important;
+  box-shadow: 0 8px 24px rgba(75, 123, 255, 0.28) !important;
+}
+.ask-ai-card {
+  background: linear-gradient(135deg, #0A1020 0%, #2457D6 42%, #4B7BFF 72%, #8EA8FF 100%) padding-box, linear-gradient(135deg, #2457D6 0%, #4B7BFF 55%, #8EA8FF 100%) border-box !important;
+  border: 1px solid transparent !important;
+  box-shadow: 0 18px 52px rgba(36, 87, 214, 0.26), 0 0 0 1px rgba(142, 168, 255, 0.34) !important;
+}
+
+/* White type treatment for image-backed product cards */
+.product-card-contrast { position: relative !important; isolation: isolate; overflow: hidden; }
+.product-card-contrast .homeexp_products-card-heading {
+  position: relative;
+  z-index: 2;
+  color: #FFFFFF !important;
+  text-shadow: none;
+}
+.product-card-contrast .homeexp_products-card-heading.is-muted {
+  color: #FFFFFF !important;
+}
+.product-card-contrast .homeexp_product-card-bg { z-index: 0; }

@@ -18,9 +18,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Breno: Voice-First Context Preservation & Knowledge Portability',
+  title: 'Breno: A memory that never loses the thread',
   description:
-    'Breno is a voice-first context preservation and knowledge portability platform by Brainers Labs. It connects to Slack, GitHub, Jira, Google Workspace, Notion, and more, creating a persistent memory layer that keeps your decisions and context ready wherever you work. Currently in Private Alpha.',
+    'Breno gives your team a memory that never loses the thread. It connects the tools where work happens, remembers decisions and context, and brings the right history into any AI workflow. Currently in Private Alpha.',
   keywords: [
     'Breno',
     'Breno AI',
@@ -48,24 +48,24 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://breno.ai',
     siteName: 'Breno',
-    title: 'Breno: Voice-First Context Preservation & Knowledge Portability',
+    title: 'Breno: A memory that never loses the thread',
     description:
-      'Breno is a voice-first context preservation and knowledge portability platform by Brainers Labs. It connects to Slack, GitHub, Jira, Google Workspace, Notion, and more, creating a persistent memory layer that keeps your decisions and context ready wherever you work. Currently in Private Alpha.',
+      'Breno gives your team a memory that never loses the thread. It connects the tools where work happens, remembers decisions and context, and brings the right history into any AI workflow. Currently in Private Alpha.',
     images: [
       {
         url: '/brand/social-media-card.png',
         width: 1200,
         height: 630,
         type: 'image/png',
-        alt: 'Breno: Voice-First Context Preservation & Knowledge Portability by Brainers Labs',
+        alt: 'Breno: A memory that never loses the thread',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Breno: Voice-First Context Preservation & Knowledge Portability',
+    title: 'Breno: A memory that never loses the thread',
     description:
-      'Breno connects Slack, GitHub, Jira, Google Workspace and more into a single persistent memory layer. Voice-first in any language with human-in-the-loop signoff. Private Alpha now open.',
+      'Breno remembers your team’s decisions and context, then brings it into any AI workflow with human approval. Private Alpha now open.',
     creator: '@BrainersLabs',
     site: '@BrainersLabs',
     images: [
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
         url: '/brand/social-media-card.png',
         width: 1200,
         height: 630,
-        alt: 'Breno: Voice-First Context Preservation & Knowledge Portability by Brainers Labs',
+        alt: 'Breno: A memory that never loses the thread',
       },
     ],
   },

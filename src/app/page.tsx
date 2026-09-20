@@ -42,7 +42,7 @@ export default function Home() {
                             whiteSpace: 'nowrap',
                           }}
                         >
-                          VOICE-FIRST CONTEXT PRESERVATION &amp; PORTABILITY
+                          PERSISTENT CONTEXT FOR AI-NATIVE TEAMS
                         </div>
 
                         <h1
@@ -58,7 +58,7 @@ export default function Home() {
                             margin: 0,
                           }}
                         >
-                          <span>Breno preserves the knowledge that matters and makes it available anywhere, anytime.</span>
+                          <span>Breno gives your team a memory that never loses the thread.</span>
                         </h1>
 
                         <p
@@ -76,7 +76,7 @@ export default function Home() {
                             marginLeft: 0,
                           }}
                         >
-                          Speak naturally in your own language with zero typing. Breno updates continuously from your connected tools, keeping your context ready wherever you work.
+                          Breno connects the tools where work happens, remembers decisions and context, and brings the right history into any AI workflow—by voice or text.
                         </p>
 
                         <div
@@ -98,7 +98,7 @@ export default function Home() {
 
                     {/* Interactive Hero Stage */}
                     <div data-anim-duration="1.2" data-anim="fade-up" data-anim-on="load" data-anim-delay="0.18" className="homeexp_hero-image_wrapper">
-                      <img className="homeexp_hero-image-bg" src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/homepage/hero-glow.png" width="1032" height="384" alt="Hero background" sizes="100vw" loading="eager" fetchPriority="high" />
+                      <img className="homeexp_hero-image-bg" src="/landing/hero-org.png" width="1032" height="384" alt="Hero background" sizes="100vw" loading="eager" fetchPriority="high" />
                       <div className="homeexp_hero-search-wrapper">
                         <div className="homeexp_hero-glass">
                           <div className="homeexp_hero-card">
@@ -174,10 +174,10 @@ export default function Home() {
                   <div className="homeexp_whymattersnow-wrapper">
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5122b4-6dcb2ea3" className="homeexp_whymattersnow-leftcontainer">
                       <h2 data-anim-end="bottom 55%" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.4" data-anim-start="top 65%" className="homeexp_whyitmatters-heading is-muted">
-                        Knowledge is scattered, and spoken context evaporates.
+                        Every AI session starts from zero. Every meeting leaves context behind.
                       </h2>
-                      <p style={{ color: '#596273', fontSize: '1.05rem', lineHeight: 1.6, marginTop: '16px', maxWidth: '520px' }}>
-                        Teams lose hours re-typing background for AI tools and digging through tabs, while critical decisions made in meetings disappear the moment calls end.
+                      <p style={{ color: '#596273', fontSize: '1.05rem', lineHeight: 1.6, marginTop: '16px', maxWidth: '600px' }}>
+                        Teams repeat project background, search across disconnected tools, and lose important decisions as soon as a meeting ends. Breno keeps that context available.
                       </p>
                     </div>
 
@@ -245,14 +245,14 @@ export default function Home() {
         <section id="solution" className="section_homeexp_whyitmatters">
           <div className="page-padding">
             <div className="container-large is-bordered-inline is-relative">
-              <img className="homeexp_bfe-middle-gleem" src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/homepage/hero.png" alt="Breno Intelligence Platform" data-anim-distance="-16" sizes="(max-width: 1376px) 100vw, 1376px" data-anim="parallax" data-anim-smoothing="1.5" loading="lazy" />
+              <img className="homeexp_bfe-middle-gleem" src="/landing/platform.png" alt="Breno Intelligence Platform" data-anim-distance="-16" sizes="(max-width: 1376px) 100vw, 1376px" data-anim="parallax" data-anim-smoothing="1.5" loading="lazy" />
               <div className="homeexp_bfe-divider"></div>
               <div className="padding-section-medium">
                 <div className="homeexp_whyitmatters-wrapper">
                   <div id="w-node-f50111eb-33db-49ec-7568-fc014f5122e1-6dcb2ea3" className="homeexp_whyitmatter-leftcontainer">
                     <div className="homeexp_bfe-leftcontainer-line"></div>
                     <h2 data-anim-end="bottom 65%" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.4" data-anim-start="top 75%" className="homeexp_whyitmatters-heading is-muted">
-                      One unified memory layer. Preserving what matters, accessible by voice anywhere, anytime.
+                      Connect once. Breno builds the memory layer behind your work.
                     </h2>
                   </div>
 
@@ -328,38 +328,38 @@ export default function Home() {
                   <div className="container-xmedium">
                     <div className="homeexp_product-topcontainer">
                       <h2 data-anim-smoothing="0.8" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.15" data-anim-start="top 80%" data-anim-end="bottom 70%" className="homeexp_whyitmatters-heading is-muted is-max-width-sm">
-                        Preserve your knowledge. Access it anywhere, anytime.
+                        Connect your tools. Remember what matters. Use it anywhere.
                       </h2>
                     </div>
                   </div>
 
                   <div data-anim-start="top 80%" data-anim="stagger" data-anim-stagger="0.18" className="w-layout-grid homeexp_products-grid">
-                    <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125b8-6dcb2ea3" className="homeexp_products-card is-large">
+                    <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125b8-6dcb2ea3" className="homeexp_products-card is-large product-card-contrast">
                       <div className="homeexp_products-card-heading">
-                        Preserve knowledge. <span className="homeexp_products-card-heading is-muted">Continuously updated across every doc, chat, and team.</span>
+                        Connect your tools. <span className="homeexp_products-card-heading is-muted">Breno stays current across every doc, chat, and team.</span>
                       </div>
-                      <img src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/search.png" loading="lazy" width="684" alt="Connect knowledge" className="homeexp_product-card-bg" style={{ objectFit: 'cover' }}/>
+                      <img src="/landing/search-org.png" loading="lazy" width="684" alt="Connect knowledge" className="homeexp_product-card-bg" style={{ objectFit: 'cover' }}/>
                     </div>
 
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125bf-6dcb2ea3" className="homeexp_products-card">
                       <div className="homeexp_products-card-heading">
-                        Speak naturally. <span className="homeexp_products-card-heading is-muted">Voice-first in your native language with zero typing.</span>
+                        Remember decisions. <span className="homeexp_products-card-heading is-muted">Important context stays available after the meeting ends.</span>
                       </div>
                       <img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/6a0cc508a20e0d09cd94efa0_e00e9a548ce63527b1c6c6352e9b47b8_Product-agrnts-bg.webp" loading="lazy" width="336" alt="Take action" className="homeexp_product-card-bg is-lower"/>
                     </div>
 
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125c6-6dcb2ea3" className="homeexp_products-card">
                       <div className="homeexp_products-card-heading">
-                        Portable memory. <span className="homeexp_products-card-heading is-muted">Carry context into Claude, ChatGPT, Cursor, and IDEs.</span>
+                        Retrieve anywhere. <span className="homeexp_products-card-heading is-muted">Ask naturally and bring trusted context into any AI workflow.</span>
                       </div>
                       <img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/6a0d934fb80b0109b840c74d_Product-search-bg.webp" loading="lazy" width="336" alt="Understand context" className="homeexp_product-card-bg"/>
                     </div>
 
-                    <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125cd-6dcb2ea3" className="homeexp_products-card is-large">
+                    <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125cd-6dcb2ea3" className="homeexp_products-card is-large product-card-contrast">
                       <div className="homeexp_products-card-heading">
-                        Verified execution. <span className="homeexp_products-card-heading is-muted">Draft follow-ups and tickets with explicit human sign-off.</span>
+                        Act with approval. <span className="homeexp_products-card-heading is-muted">Draft follow-ups and tickets without losing human control.</span>
                       </div>
-                      <img src="https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/fragmented-tools.png" loading="lazy" width="682.5" alt="Work everywhere" className="homeexp_product-card-bg" style={{ objectFit: 'cover' }}/>
+                      <img src="/landing/fragmented.png" loading="lazy" width="682.5" alt="Work everywhere" className="homeexp_product-card-bg" style={{ objectFit: 'cover' }}/>
                     </div>
                   </div>
                 </div>
@@ -414,10 +414,10 @@ export default function Home() {
 
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f512326-6dcb2ea3" className="homeexp_bfe-leftcontainer">
                       <h2 data-anim-end="bottom 55%" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.4" data-anim-start="top 65%" className="homeexp_whyitmatters-heading is-muted">
-                        Built for trust from day one. Knowledge is preserved securely, permissions are strictly respected, and actions always require your approval.
+                        Built for trust from day one. Breno cites its sources, respects your permissions, and never sends or changes anything without your approval.
                       </h2>
                       <a href="#waitlist" className="button-24 is-black w-button">
-                        Join the Private Alpha
+                        Join the private alpha
                       </a>
                     </div>
                   </div>
@@ -429,23 +429,23 @@ export default function Home() {
                 <div className="architectural-principles-container" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '32px', alignItems: 'center' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
-                    Isolated Tenant Storage
+                    Permission-based connectors
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
-                    Zero Data Training Guarantee
+                    No training on customer data
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
-                    VPC / On-Prem Deployment Option
+                    VPC / On-Prem available
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
-                    Granular Human-in-the-Loop Signoff
+                    No silent actions
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
-                    Model Context Protocol (MCP) Ready
+                    Open MCP connectivity
                   </div>
                 </div>
               </div>
@@ -464,7 +464,7 @@ export default function Home() {
                 className="homeexp_cta-wrapper"
                 style={{
                   backgroundColor: '#FFFFFF',
-                  backgroundImage: 'linear-gradient(90deg, #FFFFFF 0%, #FFFFFF 48%, rgba(255, 255, 255, 0) 72%), url(https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/cta.png)',
+                  backgroundImage: 'linear-gradient(90deg, #FFFFFF 0%, #FFFFFF 48%, rgba(255, 255, 255, 0) 72%), url(/landing/cta-og.png)',
                   backgroundPosition: 'right bottom',
                   backgroundRepeat: 'no-repeat',
                   backgroundSize: 'contain',
@@ -492,9 +492,8 @@ export default function Home() {
                         color: '#0D1320',
                       }}
                     >
-                      <span style={{ whiteSpace: 'nowrap' }}>Be the first</span>
-                      <span style={{ display: 'block', whiteSpace: 'nowrap' }}>to experience</span>
-                      <span style={{ display: 'block', whiteSpace: 'nowrap' }}>Breno</span>
+                      <span style={{ whiteSpace: 'nowrap' }}>Join the</span>
+                      <span style={{ display: 'block', whiteSpace: 'nowrap' }}>private alpha</span>
                     </h2>
                     <p
                       style={{
@@ -502,14 +501,14 @@ export default function Home() {
                         fontSize: '1.15rem',
                         lineHeight: 1.5,
                         width: '100%',
-                        maxWidth: '375px',
-                        flex: '0 1 375px',
+                        maxWidth: '520px',
+                        flex: '0 1 600px',
                         margin: '8px 0 20px 0',
                       }}
                     >
-                      We are onboarding engineering and operations teams into our Private Alpha in weekly batches. Reserve your priority spot today.
+                      For engineering and operations teams. Join the private alpha, connect your approved tools, and start with one workflow. We’ll email you when access opens. Built by Brainers Labs.
                     </p>
-                    <HeroWaitlistForm />
+                    <HeroWaitlistForm source="final-cta" />
                   </div>
                 </div>
               </div>
@@ -549,7 +548,7 @@ export default function Home() {
               gap: 16px !important;
             }
             .homeexp_cta-wrapper {
-              background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.88) 50%, rgba(255, 255, 255, 0.95) 100%), url(https://nnse8g4vrxaritke.public.blob.vercel-storage.com/images/cta.png) !important;
+              background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.88) 50%, rgba(255, 255, 255, 0.95) 100%), url(/landing/cta-og.png) !important;
               background-size: cover !important;
               background-position: center bottom !important;
               padding: 48px 20px !important;

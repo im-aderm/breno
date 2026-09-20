@@ -36,8 +36,9 @@ export default function HeroDotMatrixAnimation() {
     let height = 0;
     let dpr = 1;
 
-    // Check prefers-reduced-motion
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Respect motion preferences dynamically.
+    const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let prefersReducedMotion = motionQuery.matches;
 
     // Handle responsive sizing
     const updateSize = () => {
@@ -56,6 +57,7 @@ export default function HeroDotMatrixAnimation() {
 
     const resizeObserver = new ResizeObserver(() => {
       updateSize();
+      if (prefersReducedMotion) render(0);
     });
     resizeObserver.observe(container);
 
@@ -63,32 +65,38 @@ export default function HeroDotMatrixAnimation() {
     const intersectionObserver = new IntersectionObserver(
       ([entry]) => {
         isVisible = entry.isIntersecting;
+        if (isVisible && !prefersReducedMotion && !document.hidden) startAnimation();
+        else if (!isVisible) stopAnimation();
       },
       { threshold: 0.05 }
     );
     intersectionObserver.observe(container);
 
-    // Grid configuration
-    const spacing = 18; // Dot center-to-center distance in CSS pixels
 
     // Palette RGB tuples
     const COLOR_STONE = [36, 87, 214];   // #2457D6 Breno Blue
     const COLOR_ACCENT = [75, 123, 255]; // #4B7BFF Intelligence Blue
-    const COLOR_DEEP = [10, 16, 32];     // #0A1020 Breno Midnight
     const COLOR_LIGHT = [142, 168, 255]; // #8EA8FF Highlight Blue
 
     let startTime = performance.now();
+    const loadStart = performance.now();
+    let typingPulse = 0;
+    const typingElement = document.querySelector('.homeexp_hero-text');
+    const typingObserver = typingElement ? new MutationObserver(() => { typingPulse = 1; }) : null;
+    typingObserver?.observe(typingElement as Node, { childList: true, characterData: true, subtree: true });
 
     const render = (now: number) => {
-      if (!isVisible || document.hidden) {
-        animationFrameId = requestAnimationFrame(render);
-        return;
-      }
+      animationFrameId = 0;
+      if (!isVisible || document.hidden) return;
 
       const elapsed = (now - startTime) * 0.001;
       const t = prefersReducedMotion ? 0 : elapsed;
+      const entrance = prefersReducedMotion ? 1 : Math.min(1, (now - loadStart) / 700);
+      typingPulse *= 0.94;
+      const spacing = width < 640 ? 26 : width < 1024 ? 22 : 18;
 
       ctx.save();
+      ctx.globalAlpha = entrance;
       ctx.scale(dpr, dpr);
       ctx.clearRect(0, 0, width, height);
 
@@ -118,29 +126,23 @@ export default function HeroDotMatrixAnimation() {
           // ================= MOTION MECHANICS (RIGHT TO LEFT) =================
           // Waves propagating from right to left across the field
           
-          // 1. Primary broad traveling wave front moving leftward
-          const wave1 = Math.sin((x + t * 80) * 0.012 + Math.cos(y * 0.01 + t * 0.35) * 1.5);
-
-          // 2. Secondary diagonal ripple traveling right-to-left
-          const wave2 = Math.sin((x * 0.85 + y * 0.45 + t * 115) * 0.018);
-
-          // 3. Periodic generative creation packet sweeping across
-          const packetPeriod = width * 1.2;
-          const packetTravel = ((width - x) + t * 85) % packetPeriod;
-          const packetDist = Math.abs(packetTravel - width * 0.45);
-          const wavePacket = Math.exp(-Math.pow(packetDist / (width * 0.28), 2));
-
-          // 4. Ambient breathing ripple
-          const waveBreathe = Math.sin(y * 0.016 - t * 0.5) * Math.cos(x * 0.008 + t * 0.25);
+          // One readable packet gathers signals toward the hero query card.
+          const packetPeriod = Math.max(width * 1.15, 720);
+          const packetTravel = (t * 72) % packetPeriod;
+          const packetCenter = width * 0.92 - packetTravel;
+          const packetDist = Math.abs(x - packetCenter + (ny - 0.5) * 70);
+          const wavePacket = Math.exp(-Math.pow(packetDist / Math.max(width * 0.12, 110), 2));
+          const waveBreathe = Math.sin(y * 0.012 - t * 0.35) * Math.cos(x * 0.006 + t * 0.18);
+          const convergence = Math.exp(-Math.pow((x / width - 0.82) / 0.2, 2)) * (0.55 + 0.45 * wavePacket + typingPulse * 0.25);
 
           // Combine wave energy normalized to [0, 1]
           const rawEnergy = Math.max(
             0,
             Math.min(
               1,
-              0.34 * (wave1 * 0.5 + 0.5) +
-              0.26 * (wave2 * 0.5 + 0.5) +
-              0.28 * wavePacket +
+              0.58 * wavePacket +
+              0.24 * convergence +
+              0.06 +
               0.12 * (waveBreathe * 0.5 + 0.5)
             )
           );
@@ -182,12 +184,12 @@ export default function HeroDotMatrixAnimation() {
         // Smooth color interpolation across levels:
         // - Levels 0.0 to 0.28: Breno Blue foundation
         // - Levels 0.28 to 0.68: Intelligence Blue interaction
-        // - Levels 0.68 to 1.00: Breno Midnight depth at wave crests
+        // - Levels 0.68 to 1.00: Highlight Blue at the convergence crest
         let rVal: number, gVal: number, bVal: number;
         let alpha: number;
 
         if (normalizedLevel < 0.28) {
-          // Visible baseline: warm neutral stone
+          // Visible baseline: restrained Breno Blue
           const factor = normalizedLevel / 0.28;
           rVal = Math.round(COLOR_STONE[0] + (COLOR_LIGHT[0] - COLOR_STONE[0]) * factor);
           gVal = Math.round(COLOR_STONE[1] + (COLOR_LIGHT[1] - COLOR_STONE[1]) * factor);
@@ -201,11 +203,11 @@ export default function HeroDotMatrixAnimation() {
           bVal = Math.round(COLOR_LIGHT[2] + (COLOR_ACCENT[2] - COLOR_LIGHT[2]) * factor);
           alpha = 0.25 + factor * 0.40; // 0.25 to 0.65
         } else {
-          // Peak wave crests: deep charcoal #22201B
+          // Peak wave crests: bright intelligence/highlight blue
           const factor = (normalizedLevel - 0.68) / 0.32;
-          rVal = Math.round(COLOR_ACCENT[0] + (COLOR_DEEP[0] - COLOR_ACCENT[0]) * factor);
-          gVal = Math.round(COLOR_ACCENT[1] + (COLOR_DEEP[1] - COLOR_ACCENT[1]) * factor);
-          bVal = Math.round(COLOR_ACCENT[2] + (COLOR_DEEP[2] - COLOR_ACCENT[2]) * factor);
+          rVal = Math.round(COLOR_ACCENT[0] + (COLOR_LIGHT[0] - COLOR_ACCENT[0]) * factor);
+          gVal = Math.round(COLOR_ACCENT[1] + (COLOR_LIGHT[1] - COLOR_ACCENT[1]) * factor);
+          bVal = Math.round(COLOR_ACCENT[2] + (COLOR_LIGHT[2] - COLOR_ACCENT[2]) * factor);
           alpha = 0.65 + factor * 0.20; // 0.65 to 0.85
         }
 
@@ -220,15 +222,51 @@ export default function HeroDotMatrixAnimation() {
       }
 
       ctx.restore();
+      if (!prefersReducedMotion && isVisible && !document.hidden) {
+        animationFrameId = requestAnimationFrame(render);
+      }
+    };
+
+    const startAnimation = () => {
+      if (prefersReducedMotion || !isVisible || document.hidden || animationFrameId) return;
+      startTime = performance.now();
       animationFrameId = requestAnimationFrame(render);
     };
 
-    animationFrameId = requestAnimationFrame(render);
+    const stopAnimation = () => {
+      if (animationFrameId) {
+        cancelAnimationFrame(animationFrameId);
+        animationFrameId = 0;
+      }
+    };
+
+    const handleMotionPreference = (event: MediaQueryListEvent) => {
+      prefersReducedMotion = event.matches;
+      if (prefersReducedMotion) {
+        stopAnimation();
+        render(0);
+      } else {
+        startAnimation();
+      }
+    };
+
+    const handleVisibilityChange = () => {
+      if (document.hidden) stopAnimation();
+      else startAnimation();
+    };
+
+    motionQuery.addEventListener('change', handleMotionPreference);
+    document.addEventListener('visibilitychange', handleVisibilityChange);
+    if (prefersReducedMotion) render(0);
+    else startAnimation();
 
     return () => {
-      cancelAnimationFrame(animationFrameId);
+      stopAnimation();
       resizeObserver.disconnect();
       intersectionObserver.disconnect();
+      typingObserver?.disconnect();
+      motionQuery.removeEventListener('change', handleMotionPreference);
+      document.removeEventListener('visibilitychange', handleVisibilityChange);
     };
   }, []);
 

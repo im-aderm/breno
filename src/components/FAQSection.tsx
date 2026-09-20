@@ -31,6 +31,10 @@ const FAQS = [
     a: 'Breno does not execute side effects silently. Whenever Breno drafts an email, updates a Jira ticket, creates a pull request, or triggers any workflow based on your preserved context, it surfaces a transparent diff and requires one-click human authorisation before executing. You stay in control at every step.',
   },
   {
+    q: 'Can Breno show where an answer came from?',
+    a: 'Yes. Breno keeps source context with each answer, including the meeting, document, or conversation it came from. Before any follow-up is sent or changed, you can review the proposed action and approve it yourself.',
+  },
+  {
     q: 'What are the benefits for early cohort members?',
     a: 'Founding cohort members receive complimentary access throughout the private alpha, a dedicated Slack channel with our core engineering team, priority influence over the product roadmap, and grandfathered pricing locked in at founder rates upon general availability.',
   },
@@ -47,21 +51,21 @@ const AI_MODELS = [
   {
     name: 'Gemini',
     label: 'Ask Gemini',
-    gradient: 'linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #F3D7B5 100%)',
+    gradient: 'linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #8EA8FF 100%)',
     hoverShadow: '0 6px 28px rgba(75, 123, 255, 0.55)',
     webUrl: `https://gemini.google.com/app?q=${encodedPrompt}`,
   },
   {
     name: 'ChatGPT',
     label: 'Ask ChatGPT',
-    gradient: 'linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #F3D7B5 100%)',
+    gradient: 'linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #8EA8FF 100%)',
     hoverShadow: '0 6px 28px rgba(75, 123, 255, 0.55)',
     webUrl: `https://chatgpt.com/?q=${encodedPrompt}`,
   },
   {
     name: 'Claude',
     label: 'Ask Claude',
-    gradient: 'linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #F3D7B5 100%)',
+    gradient: 'linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #8EA8FF 100%)',
     hoverShadow: '0 6px 28px rgba(75, 123, 255, 0.55)',
     webUrl: `https://claude.ai/new?q=${encodedPrompt}`,
   },
@@ -239,11 +243,12 @@ export default function FAQSection() {
 
           {/* ── Ask AI about Breno CTA ── */}
           <div
+            className="ask-ai-card"
             style={{
               marginTop: '56px',
               padding: 'clamp(28px, 5vw, 48px) clamp(20px, 4vw, 40px)',
               borderRadius: '20px',
-              background: 'radial-gradient(circle at 63% 48%, rgba(243, 215, 181, 0.74) 0 2%, rgba(142, 168, 255, 0.52) 12%, rgba(75, 123, 255, 0.24) 33%, transparent 64%), linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #F3D7B5 100%)',
+              background: 'radial-gradient(circle at 63% 48%, rgba(142, 168, 255, 0.52) 0 2%, rgba(142, 168, 255, 0.40) 12%, rgba(75, 123, 255, 0.24) 33%, transparent 64%), linear-gradient(135deg, #2457D6 0%, #4B7BFF 46%, #8EA8FF 76%, #8EA8FF 100%)',
               border: '1px solid rgba(255, 255, 255, 0.48)',
               boxShadow: '0 16px 48px -12px rgba(36, 87, 214, 0.28), 0 0 32px -4px rgba(142, 168, 255, 0.24)',
               position: 'relative' as const,
@@ -260,7 +265,7 @@ export default function FAQSection() {
                 width: '460px',
                 height: '460px',
                 borderRadius: '50%',
-                background: 'radial-gradient(circle, rgba(243, 215, 181, 0.46) 0%, rgba(142, 168, 255, 0.24) 48%, transparent 75%)',
+                background: 'radial-gradient(circle, rgba(142, 168, 255, 0.40) 0%, rgba(75, 123, 255, 0.24) 48%, transparent 75%)',
                 pointerEvents: 'none',
                 filter: 'blur(30px)',
               }}
@@ -322,7 +327,7 @@ export default function FAQSection() {
                     lineHeight: 1.2,
                   }}
                 >
-                  Ask an AI about Breno.
+                  See how AI describes Breno.
                 </h3>
                 <p
                   className="ask-ai-card-desc"
@@ -334,7 +339,7 @@ export default function FAQSection() {
                     maxWidth: '640px',
                   }}
                 >
-                  Curious what AI models know about Breno? Pick your favorite assistant below and ask away!
+                  Try a real question: “What did we decide about the API migration last week?” Breno should connect the answer to its sources and keep the next action approval-based.
                 </p>
               </div>
 
