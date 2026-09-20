@@ -1170,7 +1170,12 @@ footer a:hover {
 
   .homeexp_bfe-middle-gleem {
     width: 100% !important;
-    opacity: 0.6 !important;
+    height: 100% !important;
+    top: 0 !important;
+    transform: none !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    opacity: 0.32 !important;
   }
 }
 
@@ -1316,3 +1321,25 @@ p, .body-regular-new, .medium_para, .homeexp-hero_eyebrow { color: var(--breno-t
   color: #FFFFFF !important;
 }
 .product-card-contrast .homeexp_product-card-bg { z-index: 0; }
+
+@media (max-width: 767px) {
+  .homeexp_products-grid {
+    grid-template-columns: 1fr !important;
+    display: grid !important;
+    gap: 14px !important;
+  }
+  .homeexp_products-grid .homeexp_products-card {
+    width: 100% !important;
+    margin-left: 0 !important;
+  }
+  .homeexp_products-grid .homeexp_products-card:not(:first-child) {
+    width: calc(100% - 14px) !important;
+    margin-left: 14px !important;
+  }
+
+  .product-card-contrast .homeexp_products-card-heading,
+  .product-card-contrast .homeexp_products-card-heading.is-muted {
+    color: #0D1320 !important;
+    text-shadow: none !important;
+  }
+}

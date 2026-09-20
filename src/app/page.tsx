@@ -548,9 +548,9 @@ export default function Home() {
               gap: 16px !important;
             }
             .homeexp_cta-wrapper {
-              background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.88) 50%, rgba(255, 255, 255, 0.95) 100%), url(/landing/cta-og.png) !important;
-              background-size: cover !important;
-              background-position: center bottom !important;
+              background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.38) 0%, rgba(255, 255, 255, 0.22) 52%, rgba(255, 255, 255, 0.42) 100%), url(/landing/cta-og.png) !important;
+              background-size: 145% auto !important;
+              background-position: 78% center !important;
               padding: 48px 20px !important;
             }
             .homeexp_cta_heading-wrapper {
