@@ -98,12 +98,12 @@ export default function Footer() {
                 />
               </Link>
               <p style={{ color: 'rgba(255, 255, 255, 0.70)', fontSize: '14px', lineHeight: 1.65, maxWidth: '380px', margin: '0 0 20px 0' }}>
-                Autonomous intelligence for high-velocity teams. Understands institutional context, preserves commitments, and moves work forward with strict human sign-off.
+                Breno AI is an intelligence platform in private alpha, built to help people and teams preserve knowledge and carry context across their work.
               </p>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                 <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#4B7BFF', display: 'inline-block', boxShadow: '0 0 8px rgba(75, 123, 255, 0.28)' }} />
                 <span style={{ fontSize: '13px', color: 'rgba(255, 255, 255, 0.85)' }}>
-                  Private Alpha Cohort 01 Active
+                  Private Alpha
                 </span>
               </div>
             </div>
@@ -131,7 +131,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <a href="#security" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
-                    Security &amp; Architecture
+                    Product principles
                   </a>
                 </li>
                 <li>
@@ -141,58 +141,22 @@ export default function Footer() {
                 </li>
                 <li>
                   <a href="#waitlist" style={{ color: '#4B7BFF', textDecoration: 'none', fontWeight: 600 }}>
-                    Join Waitlist →
+                    Request alpha access →
                   </a>
                 </li>
               </ul>
             </div>
 
-            {/* Column 3: Trust & Protocols */}
-            <div>
-              <h4 style={{ color: '#FFFFFF', fontSize: '14px', fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', marginBottom: '16px' }}>
-                Architecture
-              </h4>
-              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '12px', fontSize: '14px' }}>
-                <li>
-                  <Link href="/trust" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
-                    Trust &amp; Verification
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/security" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
-                    Zero-Training Policy
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/breno-for-desktop" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
-                    Desktop Client
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            {/* Column 4: Community & Direct Contact */}
+            {/* Company and contact */}
             <div>
               <h4 style={{ color: '#FFFFFF', fontSize: '14px', fontWeight: 600, letterSpacing: '0.05em', textTransform: 'uppercase', marginBottom: '16px' }}>
                 Company
               </h4>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '12px', fontSize: '14px' }}>
-                <li>
-                  <a href="https://brainerslabs.com" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s', display: 'inline-flex', alignItems: 'center', gap: '4px' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
-                    Brainers Labs ↗
-                  </a>
-                </li>
-                <li>
-                  <a href="https://github.com/im-aderm/breno" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
-                    GitHub
-                  </a>
-                </li>
-                <li>
-                  <a href="mailto:founders@breno.ai" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
-                    founders@breno.ai
-                  </a>
-                </li>
+                <li><a href="https://brainerslabs.com" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255, 255, 255, 0.8)', textDecoration: 'none' }}>Brainers Labs ↗</a></li>
+                <li><a href="mailto:info@brainerslabs.com" style={{ color: 'rgba(255, 255, 255, 0.8)', textDecoration: 'none' }}>Contact</a></li>
               </ul>
+              <p style={{ color: 'rgba(255, 255, 255, 0.60)', fontSize: '13px', lineHeight: 1.6, marginTop: '16px' }}>Breno AI is built by Brainers Labs.</p>
             </div>
           </div>
 
@@ -257,25 +221,11 @@ export default function Footer() {
             }}
           >
             <div>
-              © {currentYear} Breno Technologies, Inc. A product of{' '}
-              <a
-                href="https://brainerslabs.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{ color: 'rgba(255, 255, 255, 0.85)', textDecoration: 'underline', transition: 'color 0.2s' }}
-                onMouseEnter={(e) => (e.currentTarget.style.color = '#FFFFFF')}
-                onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.85)')}
-              >
-                Brainers Labs
-              </a>
-              . All rights reserved.
+              © {currentYear} Brainers Labs — Breno AI. All rights reserved.
             </div>
             <div style={{ display: 'flex', gap: '24px' }}>
               <Link href="/privacy" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.85)')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
-                Privacy Policy
-              </Link>
-              <Link href="/website-terms" style={{ color: 'rgba(255, 255, 255, 0.70)', textDecoration: 'none', transition: 'color 0.2s' }} onMouseEnter={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.85)')} onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.70)')}>
-                Terms of Service
+                Privacy notice
               </Link>
             </div>
           </div>

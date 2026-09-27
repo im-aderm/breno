@@ -151,7 +151,7 @@ export default function HeroWaitlistForm({ source = 'hero-inline' }: { source?: 
               <span>Submitting...</span>
             ) : (
               <>
-                <span>Join the private alpha</span>
+                <span>Request alpha access</span>
                 <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
                   <path d="M3.3335 8H12.6668M12.6668 8L8.66683 4M12.6668 8L8.66683 12" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
@@ -167,7 +167,7 @@ export default function HeroWaitlistForm({ source = 'hero-inline' }: { source?: 
         <div className="hero-waitlist-batch-note" style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '10px' }}>
           <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#2457D6', display: 'inline-block' }} />
           <span style={{ fontSize: '12px', fontWeight: 600, color: '#000000' }}>
-            No demo request or spam. We’ll confirm your access window by email.
+            Request private-alpha updates. Submitting the form does not confirm access.
           </span>
         </div>
 
@@ -358,7 +358,7 @@ export default function HeroWaitlistForm({ source = 'hero-inline' }: { source?: 
                 letterSpacing: '-0.025em',
               }}
             >
-              {alreadyExists ? 'Already on the list' : 'You’re on the list'}
+              {alreadyExists ? 'Request already received' : 'Request received'}
             </h3>
 
             {/* Popup Description */}
@@ -372,11 +372,11 @@ export default function HeroWaitlistForm({ source = 'hero-inline' }: { source?: 
             >
               {alreadyExists ? (
                 <>
-                  The email <strong style={{ color: '#0D1320' }}>{submittedEmail}</strong> is already registered. Your place is confirmed, and we’ll email you when your access window opens.
+                  A request from <strong style={{ color: '#0D1320' }}>{submittedEmail}</strong> is already on the early-access list. Access is not confirmed; Brainers Labs will share updates as the alpha develops.
                 </>
               ) : (
                 <>
-                  We’ll confirm your place by email and contact <strong style={{ color: '#0D1320' }}>{submittedEmail}</strong> when the next private-alpha batch opens.
+                  We received your early-access request for <strong style={{ color: '#0D1320' }}>{submittedEmail}</strong>. Brainers Labs will share updates as the private alpha develops. Submitting a request does not confirm access.
                 </>
               )}
             </p>

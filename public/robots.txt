@@ -1,5 +1,5 @@
-# Breno (breno.ai) — Robots & Agent Access Configuration
-# Voice-First Context Preservation & Knowledge Portability by Brainers Labs
+# Breno AI — Robots and Agent Access Configuration
+# Private-alpha AI intelligence platform by Brainers Labs
 
 User-agent: *
 Allow: /
@@ -53,6 +53,6 @@ User-agent: Amazonbot
 Allow: /
 
 # Agent & Crawler Sitemaps
-Sitemap: https://breno.ai/sitemap.xml
-# LLM Context Specification: https://breno.ai/llms.txt
-# Full LLM Architecture Specification: https://breno.ai/llms-full.txt
+Sitemap: https://breno.brainerslabs.com/sitemap.xml
+# LLM Context Specification: https://breno.brainerslabs.com/llms.txt
+# Product information: https://breno.brainerslabs.com/llms-full.txt

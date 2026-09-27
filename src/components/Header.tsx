@@ -19,7 +19,7 @@ export default function Header() {
     { label: 'Problem', href: '#problem-statement' },
     { label: 'Platform', href: '#solution' },
     { label: 'Capabilities', href: '#platform' },
-    { label: 'Security', href: '#security' },
+    { label: 'Principles', href: '#security' },
     { label: 'FAQ', href: '#faq' },
   ];
 
@@ -169,7 +169,7 @@ export default function Header() {
                 e.currentTarget.style.boxShadow = '0 2px 8px rgba(36, 87, 214, 0.22)';
               }}
             >
-              Join the private alpha
+              Request alpha access
               <svg width="12" height="12" viewBox="0 0 16 16" fill="none" style={{ marginLeft: '2px' }}>
                 <path d="M3.3335 8H12.6668M12.6668 8L8.66683 4M12.6668 8L8.66683 12" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
               </svg>

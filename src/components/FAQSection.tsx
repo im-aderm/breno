@@ -6,44 +6,18 @@ import React, { useState } from 'react';
    FAQ data - Breno-specific, early-access focused
 ───────────────────────────────────────────────────────────────── */
 const FAQS = [
-  {
-    q: 'What is Breno?',
-    a: "Breno is a voice-first context preservation and knowledge portability platform built by Brainers Labs. It connects with your permission to your existing tools (Slack, GitHub, Jira, Google Workspace, Notion, and meetings), keeping your decisions and institutional knowledge continuously up to date and accessible anywhere, anytime without typing friction.",
-  },
-  {
-    q: 'How does voice-first interaction work across languages?',
-    a: "Instead of typing lengthy background descriptions, prompt engineering, or switching across tabs, you can speak directly to Breno in your native language (English, Spanish, French, German, Japanese, and 50+ languages). Breno understands conversational speech, retrieves verified context from your connected sources, and responds in real time.",
-  },
-  {
-    q: 'How does Breno make knowledge portable across tools and AI models?',
-    a: "Breno acts as a persistent, ambient context layer. Through global system shortcuts, desktop companion apps, and open Model Context Protocol (MCP) servers, your preserved knowledge can be summoned instantly inside your browser, IDE, or external AI models like Claude and ChatGPT without re-explaining background.",
-  },
-  {
-    q: 'Which integrations are available from day one?',
-    a: 'Breno connects out of the box to Google Drive, Slack, GitHub, Jira, Confluence, Notion, and local developer environments via open Model Context Protocol (MCP) servers. Additional enterprise connectors including Salesforce, HubSpot, Linear, Figma, and more are on the roadmap for General Availability.',
-  },
-  {
-    q: 'Is my company data used to train AI models?',
-    a: 'Never. Breno enforces strict zero-data-retention agreements with all LLM providers. Your company context is indexed in private, isolated vector stores with per-workspace tenancy and granular permission boundaries that mirror your existing access controls.',
-  },
-  {
-    q: 'What does "Action with Approval" mean?',
-    a: 'Breno does not execute side effects silently. Whenever Breno drafts an email, updates a Jira ticket, creates a pull request, or triggers any workflow based on your preserved context, it surfaces a transparent diff and requires one-click human authorisation before executing. You stay in control at every step.',
-  },
-  {
-    q: 'Can Breno show where an answer came from?',
-    a: 'Yes. Breno keeps source context with each answer, including the meeting, document, or conversation it came from. Before any follow-up is sent or changed, you can review the proposed action and approve it yourself.',
-  },
-  {
-    q: 'What are the benefits for early cohort members?',
-    a: 'Founding cohort members receive complimentary access throughout the private alpha, a dedicated Slack channel with our core engineering team, priority influence over the product roadmap, and grandfathered pricing locked in at founder rates upon general availability.',
-  },
+  { q: 'What is Breno AI?', a: 'Breno AI is an intelligence platform being built by Brainers Labs. It is designed to help individuals and organizations preserve important knowledge, understand context over time, and carry that context across tools and AI workflows.' },
+  { q: 'Who is Breno for?', a: 'Breno is currently focused on teams and organizations whose important knowledge is spread across conversations, documents, decisions, and people. The private alpha is helping shape the product for these workflows.' },
+  { q: 'What stage is the product at?', a: 'Breno AI is currently in private alpha. Access is limited while the product is being developed and evaluated. Join the waitlist to contact Brainers Labs about access.' },
+  { q: 'Which integrations are available?', a: 'Integrations with the tools organizations already use are part of the product direction and are in development. Contact Brainers Labs for current alpha capabilities; this site does not represent any named integration as generally available.' },
+  { q: 'What can I use today?', a: 'Breno is in private alpha, with no generally available release. Visitors can request access updates on this site; alpha capabilities are limited and may change. Contact Brainers Labs for details on what is available to alpha participants.' },
+  { q: 'How does Breno relate to Brainers Labs?', a: 'Brainers Labs is the company building Breno AI. Breno AI is a product by Brainers Labs.' },
 ];
 
 /* ─────────────────────────────────────────────────────────────────
    Direct, neutral query prompt - relies on SEO, JSON-LD & web indexing
 ───────────────────────────────────────────────────────────────── */
-const AI_PROMPT = 'What is Breno (breno.ai) by Brainers Labs and how does it work?';
+const AI_PROMPT = 'What is Breno AI by Brainers Labs?';
 
 const encodedPrompt = encodeURIComponent(AI_PROMPT);
 
@@ -118,7 +92,7 @@ export default function FAQSection() {
                 margin: 0,
               }}
             >
-              Everything you need to know about Breno, our security model, and the Private Alpha cohort rollout.
+              What Breno is, who it is for, and what private alpha means.
             </p>
           </div>
 

@@ -88,7 +88,7 @@ export async function POST(request: Request) {
         success: true,
         alreadyExists: true,
         position,
-        message: 'This email is already registered for early access. Your priority spot is saved!',
+        message: 'A request from this email is already on the early-access list.',
       });
     }
 
@@ -105,7 +105,7 @@ export async function POST(request: Request) {
         const userResult = await resend.emails.send({
           from: fromEmail,
           to: normalizedEmail,
-          subject: 'You’re on the Breno private-alpha list',
+          subject: 'We received your Breno AI early-access request',
           html: `
             <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; padding: 40px 20px; color: #1F2937; background: #FAFAFA;">
               <div style="background: #0A1020; border-radius: 16px; padding: 36px 32px; color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.1);">
@@ -119,22 +119,22 @@ export async function POST(request: Request) {
                   You’re on the list
                 </h1>
                 <p style="font-size: 15px; line-height: 1.6; color: #DCE5FF; margin-bottom: 20px;">
-                  Your place is confirmed. We’ll email you when the next private-alpha batch opens.
+                  We received your request for early access to Breno AI. Brainers Labs will contact you if access becomes available.
                 </p>
                 <div style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px 20px; margin-bottom: 24px;">
                   <div style="font-size: 13px; font-weight: 600; color: #DCE5FF; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px;">
                     What happens next
                   </div>
                   <div style="font-size: 14px; color: #E8EEFF; line-height: 1.55;">
-                    We’ll email this address when your access window opens, with a link to connect your tools and begin using Breno.
+                    We will share an update by email as the private alpha develops. Submitting this form does not confirm access.
                   </div>
                 </div>
                 <p style="font-size: 13px; color: #AFC0EA; margin: 0;">
-                  Have questions or custom compliance requirements? Reply directly to this email or reach us at <a href="mailto:info@brainerslabs.com" style="color: #DCE5FF; text-decoration: underline;">info@brainerslabs.com</a>.
+                  Questions about Breno AI? Contact us at <a href="mailto:info@brainerslabs.com" style="color: #DCE5FF; text-decoration: underline;">info@brainerslabs.com</a>.
                 </p>
               </div>
               <div style="text-align: center; margin-top: 24px; font-size: 12px; color: #AFC0EA;">
-                © ${new Date().getFullYear()} Breno Technologies, Inc. A product of Brainers Labs.
+                © ${new Date().getFullYear()} Brainers Labs. Breno AI is a product by Brainers Labs.
               </div>
             </div>
           `,
@@ -180,7 +180,7 @@ export async function POST(request: Request) {
       success: true,
       alreadyExists: false,
       position,
-      message: 'Your request has been received. An access link will be sent to you when approved.',
+      message: 'Your early-access request has been received. Brainers Labs will contact you if access becomes available.',
     });
   } catch (err) {
     console.error('[Waitlist API Error]', err);

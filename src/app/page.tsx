@@ -42,7 +42,7 @@ export default function Home() {
                             whiteSpace: 'nowrap',
                           }}
                         >
-                          PERSISTENT CONTEXT FOR AI-NATIVE TEAMS
+                          PERSISTENT INTELLIGENCE · PRIVATE ALPHA
                         </div>
 
                         <h1
@@ -58,7 +58,7 @@ export default function Home() {
                             margin: 0,
                           }}
                         >
-                          <span>Breno gives your team a memory that never loses the thread.</span>
+                          <span>Persistent intelligence for people and teams.</span>
                         </h1>
 
                         <p
@@ -76,7 +76,7 @@ export default function Home() {
                             marginLeft: 0,
                           }}
                         >
-                          Breno connects the tools where work happens, remembers decisions and context, and brings the right history into any AI workflow—by voice or text.
+                          Breno AI is being built primarily for teams and organizations: to preserve important knowledge, understand context over time, and carry it across the tools they use.
                         </p>
 
                         <div
@@ -123,7 +123,8 @@ export default function Home() {
                               </div>
                             </div>
 
-                            <div className="homeexp_hero-pills">
+                            <div className="homeexp_hero-pills" aria-label="Illustrative concept; integrations are in development">
+                              <p style={{ flexBasis: '100%', margin: '0 0 8px', color: '#596273', fontSize: '12px' }}>Illustrative concept. Named integrations are in development; ask Brainers Labs about current alpha availability.</p>
                               <div className="homeexp_hero-pill">
                                 <img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/68db8e3409581eef79dba08d_slack-icon.svg" loading="lazy" width="24" height="24" alt="Slack" className="homeexp_hero_pill-logo"/>
                                 <div className="homeexp_hero-pill is-text">Slack</div>
@@ -177,7 +178,7 @@ export default function Home() {
                         Every AI session starts from zero. Every meeting leaves context behind.
                       </h2>
                       <p style={{ color: '#596273', fontSize: '1.05rem', lineHeight: 1.6, marginTop: '16px', maxWidth: '600px' }}>
-                        Teams repeat project background, search across disconnected tools, and lose important decisions as soon as a meeting ends. Breno keeps that context available.
+                        Important knowledge is scattered across tools, conversations, documents, decisions, and people’s heads. When context is fragmented, teams and AI workflows have to reconstruct it from scratch. Breno is being built to preserve that context and make it useful over time.
                       </p>
                     </div>
 
@@ -190,7 +191,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_whymattersnow-card-itemwrap">
                           <div className="homeexp_whymattersnow-card-heading">
-                            Continuous knowledge preservation. <span className="homeexp_whymattersnow-card-heading is-muted">Breno securely connects to your tools to preserve project history, decisions, and context with your permission.</span>
+                            Continuous knowledge preservation. <span className="homeexp_whymattersnow-card-heading is-muted">Breno is being built to connect organizational knowledge and preserve project history, decisions, and context.</span>
                           </div>
                         </div>
                       </div>
@@ -203,7 +204,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_whymattersnow-card-itemwrap">
                           <div className="homeexp_whymattersnow-card-heading">
-                            Voice-first in any language. <span className="homeexp_whymattersnow-card-heading is-muted">Talk naturally in your native language. Zero typing, zero prompt engineering: just ask and retrieve instantly.</span>
+                            Voice-first in any language. <span className="homeexp_whymattersnow-card-heading is-muted">Voice interaction is part of the product direction; availability and supported languages will be shared as the alpha develops.</span>
                           </div>
                         </div>
                       </div>
@@ -216,7 +217,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_whymattersnow-card-itemwrap">
                           <div className="homeexp_whymattersnow-card-heading">
-                            Available anywhere, anytime. <span className="homeexp_whymattersnow-card-heading is-muted">Carry your verified context across apps, meetings, IDEs, and AI tools via shortcuts and MCP.</span>
+                            Portable context across tools (in development). <span className="homeexp_whymattersnow-card-heading is-muted">Portable context across connected tools and AI workflows is in development.</span>
                           </div>
                         </div>
                       </div>
@@ -229,7 +230,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_whymattersnow-card-itemwrap">
                           <div className="homeexp_whymattersnow-card-heading">
-                            Verified action with your approval. <span className="homeexp_whymattersnow-card-heading is-muted">Breno drafts follow-ups, tickets, and summaries based on your history with your sign-off.</span>
+                            Human-controlled actions (in development). <span className="homeexp_whymattersnow-card-heading is-muted">Human-controlled actions are part of the product direction; workflow actions are not generally available.</span>
                           </div>
                         </div>
                       </div>
@@ -252,7 +253,7 @@ export default function Home() {
                   <div id="w-node-f50111eb-33db-49ec-7568-fc014f5122e1-6dcb2ea3" className="homeexp_whyitmatter-leftcontainer">
                     <div className="homeexp_bfe-leftcontainer-line"></div>
                     <h2 data-anim-end="bottom 65%" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.4" data-anim-start="top 75%" className="homeexp_whyitmatters-heading is-muted">
-                      Connect once. Breno builds the memory layer behind your work.
+                      A living memory for work, designed to connect knowledge over time.
                     </h2>
                   </div>
 
@@ -266,7 +267,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_bfe_gradient-card-itemwrap">
                           <div className="homeexp_bfe_gradient-card-num">01</div>
-                          <div className="homeexp_bfe-card-heading">Living context &amp; memory. <span className="homeexp_bfe-card-heading is-muted">Preserves what matters with provenance.</span></div>
+                          <div className="homeexp_bfe-card-heading">Living context &amp; memory. <span className="homeexp_bfe-card-heading is-muted">Designed to preserve important knowledge and its context.</span></div>
                         </div>
                       </div>
                     </div>
@@ -280,7 +281,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_bfe_gradient-card-itemwrap">
                           <div className="homeexp_bfe_gradient-card-num">02</div>
-                          <div className="homeexp_bfe-card-heading">Voice-first in your language. <span className="homeexp_bfe-card-heading is-muted">Speak naturally without typing.</span></div>
+                          <div className="homeexp_bfe-card-heading">Voice-first in your language. <span className="homeexp_bfe-card-heading is-muted">Voice interaction is in development.</span></div>
                         </div>
                       </div>
                     </div>
@@ -294,7 +295,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_bfe_gradient-card-itemwrap">
                           <div className="homeexp_bfe_gradient-card-num">03</div>
-                          <div className="homeexp_bfe-card-heading">Portable across all tools. <span className="homeexp_bfe-card-heading is-muted">Usable in any AI or workflow.</span></div>
+                          <div className="homeexp_bfe-card-heading">Portable across all tools. <span className="homeexp_bfe-card-heading is-muted">Portable context across AI workflows is in development.</span></div>
                         </div>
                       </div>
                     </div>
@@ -308,7 +309,7 @@ export default function Home() {
                         </div>
                         <div className="homeexp_bfe_gradient-card-itemwrap">
                           <div className="homeexp_bfe_gradient-card-num">04</div>
-                          <div className="homeexp_bfe-card-heading">Enterprise-grade security. <span className="homeexp_bfe-card-heading is-muted">Zero model training, strict privacy.</span></div>
+                          <div className="homeexp_bfe-card-heading">Security is part of the product design. <span className="homeexp_bfe-card-heading is-muted">Specific data handling and security details will be shared as the alpha develops.</span></div>
                         </div>
                       </div>
                     </div>
@@ -328,7 +329,7 @@ export default function Home() {
                   <div className="container-xmedium">
                     <div className="homeexp_product-topcontainer">
                       <h2 data-anim-smoothing="0.8" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.15" data-anim-start="top 80%" data-anim-end="bottom 70%" className="homeexp_whyitmatters-heading is-muted is-max-width-sm">
-                        Connect your tools. Remember what matters. Use it anywhere.
+                        Connect knowledge across tools. Preserve what matters. Carry context forward.
                       </h2>
                     </div>
                   </div>
@@ -336,28 +337,28 @@ export default function Home() {
                   <div data-anim-start="top 80%" data-anim="stagger" data-anim-stagger="0.18" className="w-layout-grid homeexp_products-grid">
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125b8-6dcb2ea3" className="homeexp_products-card is-large product-card-contrast">
                       <div className="homeexp_products-card-heading">
-                        Connect your tools. <span className="homeexp_products-card-heading is-muted">Breno stays current across every doc, chat, and team.</span>
+                        Planned integrations. <span className="homeexp_products-card-heading is-muted">Breno is being built to connect knowledge across the tools organizations already use.</span>
                       </div>
                       <img src="/landing/search-org.png" loading="lazy" width="684" alt="Connect knowledge" className="homeexp_product-card-bg" style={{ objectFit: 'cover' }}/>
                     </div>
 
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125bf-6dcb2ea3" className="homeexp_products-card">
                       <div className="homeexp_products-card-heading">
-                        Remember decisions. <span className="homeexp_products-card-heading is-muted">Important context stays available after the meeting ends.</span>
+                        Remember decisions. <span className="homeexp_products-card-heading is-muted">The product is designed to preserve decisions and context over time.</span>
                       </div>
                       <img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/6a0cc508a20e0d09cd94efa0_e00e9a548ce63527b1c6c6352e9b47b8_Product-agrnts-bg.webp" loading="lazy" width="336" alt="Take action" className="homeexp_product-card-bg is-lower"/>
                     </div>
 
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125c6-6dcb2ea3" className="homeexp_products-card">
                       <div className="homeexp_products-card-heading">
-                        Retrieve anywhere. <span className="homeexp_products-card-heading is-muted">Ask naturally and bring trusted context into any AI workflow.</span>
+                        Retrieve anywhere. <span className="homeexp_products-card-heading is-muted">Portable context across AI workflows is in development.</span>
                       </div>
                       <img src="https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/6a0d934fb80b0109b840c74d_Product-search-bg.webp" loading="lazy" width="336" alt="Understand context" className="homeexp_product-card-bg"/>
                     </div>
 
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f5125cd-6dcb2ea3" className="homeexp_products-card is-large product-card-contrast">
                       <div className="homeexp_products-card-heading">
-                        Act with approval. <span className="homeexp_products-card-heading is-muted">Draft follow-ups and tickets without losing human control.</span>
+                        Act with approval. <span className="homeexp_products-card-heading is-muted">Human-controlled workflow actions are in development.</span>
                       </div>
                       <img src="/landing/fragmented.png" loading="lazy" width="682.5" alt="Work everywhere" className="homeexp_product-card-bg" style={{ objectFit: 'cover' }}/>
                     </div>
@@ -385,7 +386,7 @@ export default function Home() {
                           </svg>
                         </div>
                         <div className="homeexp_bfe-card-heading">
-                          Zero training on customer data <span className="homeexp_bfe-card-heading is-muted">Isolated vector indexes with zero LLM fine-tuning retainment</span>
+                          Data handling details are being established during private alpha <span className="homeexp_bfe-card-heading is-muted">Contact Brainers Labs for current alpha data handling information.</span>
                         </div>
                       </div>
 
@@ -396,7 +397,7 @@ export default function Home() {
                           </svg>
                         </div>
                         <div className="homeexp_bfe-card-heading">
-                          Human-in-the-loop control <span className="homeexp_bfe-card-heading is-muted is-left-2px">Actions wait for your approval before anything is sent or changed</span>
+                          Human-in-the-loop control <span className="homeexp_bfe-card-heading is-muted is-left-2px">Human-controlled actions are a product design goal.</span>
                         </div>
                       </div>
 
@@ -407,17 +408,17 @@ export default function Home() {
                           </svg>
                         </div>
                         <div className="homeexp_bfe-card-heading">
-                          Total transparency &amp; citations <span className="homeexp_bfe-card-heading is-muted">See exact meeting quotes, docs, and steps behind every action</span>
+                          Total transparency &amp; citations <span className="homeexp_bfe-card-heading is-muted">Source context and transparent actions are being developed.</span>
                         </div>
                       </div>
                     </div>
 
                     <div id="w-node-f50111eb-33db-49ec-7568-fc014f512326-6dcb2ea3" className="homeexp_bfe-leftcontainer">
                       <h2 data-anim-end="bottom 55%" data-anim="scrub-words" data-anim-to="#000000" data-anim-from="#727272" data-anim-stagger="0.4" data-anim-start="top 65%" className="homeexp_whyitmatters-heading is-muted">
-                        Built for trust from day one. Breno cites its sources, respects your permissions, and never sends or changes anything without your approval.
+                        Breno is being built with a focus on useful context and human control. Specific product and security capabilities are being validated during private alpha.
                       </h2>
                       <a href="#waitlist" className="button-24 is-black w-button">
-                        Join the private alpha
+                        Request alpha access
                       </a>
                     </div>
                   </div>
@@ -429,23 +430,23 @@ export default function Home() {
                 <div className="architectural-principles-container" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '32px', alignItems: 'center' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
-                    Permission-based connectors
+                    Integrations in development
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
-                    No training on customer data
+                    Data handling details available on request
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
-                    VPC / On-Prem available
+                    Deployment options under evaluation
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
-                    No silent actions
+                    Human control is a design goal
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#596273', fontSize: '13px', fontWeight: 500 }}>
                     <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#10B981' }} />
-                    Open MCP connectivity
+                    MCP support under evaluation
                   </div>
                 </div>
               </div>
@@ -506,7 +507,7 @@ export default function Home() {
                         margin: '8px 0 20px 0',
                       }}
                     >
-                      For engineering and operations teams. Join the private alpha, connect your approved tools, and start with one workflow. We’ll email you when access opens. Built by Brainers Labs.
+                      Breno AI is in private alpha for teams and organizations. Request updates while integrations and product capabilities are being developed. Built by Brainers Labs.
                     </p>
                     <HeroWaitlistForm source="final-cta" />
                   </div>

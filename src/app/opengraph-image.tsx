@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const alt = 'Breno: Voice-First Context Preservation & Knowledge Portability';
+export const alt = 'Breno AI — Intelligence that stays with you.';
 export const size = {
   width: 1200,
   height: 630,
@@ -17,7 +17,7 @@ export default async function Image() {
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          backgroundColor: '#090A0F',
+          backgroundColor: '#0A1020',
           padding: '64px 72px',
           fontFamily: 'sans-serif',
           position: 'relative',
@@ -33,7 +33,7 @@ export default async function Image() {
             width: '600px',
             height: '600px',
             borderRadius: '50%',
-            background: 'radial-gradient(circle, rgba(107, 101, 86, 0.28) 0%, rgba(107, 101, 86, 0.05) 50%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(36, 87, 214, 0.28) 0%, rgba(36, 87, 214, 0.05) 50%, transparent 70%)',
           }}
         />
         <div
@@ -111,7 +111,7 @@ export default async function Image() {
                 textTransform: 'uppercase',
               }}
             >
-              Private Alpha • Cohort 01
+              Private Alpha
             </span>
           </div>
         </div>
@@ -135,10 +135,10 @@ export default async function Image() {
               fontWeight: 700,
               letterSpacing: '0.1em',
               textTransform: 'uppercase',
-              color: '#8C8573',
+              color: '#8EA8FF',
             }}
           >
-            VOICE-FIRST CONTEXT PRESERVATION &amp; PORTABILITY
+            PERSISTENT INTELLIGENCE FOR PEOPLE AND TEAMS
           </div>
 
           <h1
@@ -151,7 +151,7 @@ export default async function Image() {
               margin: 0,
             }}
           >
-            Breno preserves the knowledge that matters and makes it available anywhere, anytime.
+            Breno AI is being built to preserve important knowledge and carry context across the tools teams use.
           </h1>
 
           <p
@@ -163,7 +163,7 @@ export default async function Image() {
               maxWidth: '880px',
             }}
           >
-            Speak naturally in your native language. Connect Slack, GitHub, Jira, and Drive into a living memory layer that executes with your approval.
+            The product is in private alpha. Integrations and workflow capabilities are in development.
           </p>
         </div>
 
@@ -181,13 +181,13 @@ export default async function Image() {
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '28px' }}>
             <span style={{ fontSize: '14px', color: '#D1D5DB', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              🔒 Zero Data Training Guarantee
+              Organizational knowledge
             </span>
             <span style={{ fontSize: '14px', color: '#D1D5DB', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              ⚡ Model Context Protocol (MCP)
+              Portable context
             </span>
             <span style={{ fontSize: '14px', color: '#D1D5DB', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              🛡️ Human-in-the-Loop Signoff
+              Built by Brainers Labs
             </span>
           </div>
 
@@ -200,7 +200,7 @@ export default async function Image() {
                 letterSpacing: '-0.01em',
               }}
             >
-              breno.ai
+              breno.brainerslabs.com
             </span>
           </div>
         </div>
